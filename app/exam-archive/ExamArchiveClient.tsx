@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { ChevronDown, Download, BookOpen, Loader2, FileWarning } from "lucide-react";
+import localArchiveData from "./local-archive";
 
 // ============================================================
 // نوع داده آرشیو (از Google Sheet «آرشیو کنکور»)
@@ -15,6 +16,15 @@ type ArchiveItem = {
   title: string;
   link: string;
 };
+
+// آرشیو پیوست‌شده به‌صورت فایل‌های محلی در پوشه public نگهداری می‌شود.
+const LOCAL_ARCHIVE: ArchiveItem[] = localArchiveData.map((item) => ({
+  year: item.year,
+  field: item.field,
+  fileType: item.fileType,
+  title: item.title,
+  link: item.link,
+}));
 
 const ALL_FIELDS_LABEL = "همه رشته‌ها";
 
@@ -38,7 +48,9 @@ async function fetchArchive(): Promise<ArchiveItem[]> {
     const data = await response.json();
     const items: ArchiveItem[] = Array.isArray(data?.archive) ? data.archive : [];
 
-    return items.filter((item) => item.year && item.title && item.link);
+    return items.filter(
+      (item) => item.year && item.title && item.link && !isExcludedArchiveYear(item.year)
+    );
   } catch (error) {
     console.error("خطا در دریافت آرشیو سوالات:", error);
     return [];
@@ -51,7 +63,44 @@ async function fetchArchive(): Promise<ArchiveItem[]> {
 
 function toEnglishDigits(value: string) {
   const persian = "۰۱۲۳۴۵۶۷۸۹";
-  return value.replace(/[۰-۹]/g, (digit) => String(persian.indexOf(digit)));
+  const arabic = "٠١٢٣٤٥٦٧٨٩";
+  return value.replace(/[۰-۹٠-٩]/g, (digit) => {
+    const persianIndex = persian.indexOf(digit);
+    return String(persianIndex >= 0 ? persianIndex : arabic.indexOf(digit));
+  });
+}
+
+// سال ۱۴۰۶ فقط از همین صفحه آرشیو حذف می‌شود؛ سایر بخش‌های سایت تغییر نمی‌کنند.
+function isExcludedArchiveYear(year: string) {
+  return /(^|\D)1406(\D|$)/.test(toEnglishDigits(year));
+}
+
+function mergeArchiveItems(remoteItems: ArchiveItem[]): ArchiveItem[] {
+  const merged: ArchiveItem[] = [];
+  const seen = new Set<string>();
+
+  for (const rawItem of [...LOCAL_ARCHIVE, ...remoteItems]) {
+    const item: ArchiveItem = {
+      year: String(rawItem.year || "").trim(),
+      field: String(rawItem.field || "").trim(),
+      fileType: String(rawItem.fileType || "").trim(),
+      title: String(rawItem.title || "").trim(),
+      link: String(rawItem.link || "").trim(),
+    };
+
+    if (!item.year || !item.title || !item.link || isExcludedArchiveYear(item.year)) {
+      continue;
+    }
+
+    // بر اساس لینک یکتا‌سازی می‌کنیم تا فایل‌هایی با عنوان مشابه حذف نشوند.
+    const key = item.link;
+    if (seen.has(key)) continue;
+
+    seen.add(key);
+    merged.push(item);
+  }
+
+  return merged;
 }
 
 function ArchiveAccordionItem({
@@ -137,10 +186,15 @@ export default function ExamArchiveClient() {
   useEffect(() => {
     let isMounted = true;
 
+    // ابتدا آرشیو محلی را آماده می‌کنیم تا حتی در صورت قطع بودن Google Sheet
+    // فایل‌های پیوست‌شده همچنان برای بازدیدکننده قابل مشاهده و دانلود باشند.
+    setArchive(mergeArchiveItems([]));
+    setIsLoading(false);
+
+    // داده‌های Google Sheet در صورت دسترس بودن به آرشیو محلی افزوده می‌شوند.
     fetchArchive().then((items) => {
       if (isMounted) {
-        setArchive(items);
-        setIsLoading(false);
+        setArchive(mergeArchiveItems(items));
       }
     });
 

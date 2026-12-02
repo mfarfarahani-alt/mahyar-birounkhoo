@@ -33,6 +33,16 @@ function normalizeArchiveItem(item: ArchiveItem): ArchiveItem {
   };
 }
 
+function isExcludedArchiveYear(year: string) {
+  const persian = "۰۱۲۳۴۵۶۷۸۹";
+  const arabic = "٠١٢٣٤٥٦٧٨٩";
+  const normalized = year.replace(/[۰-۹٠-٩]/g, (digit) => {
+    const persianIndex = persian.indexOf(digit);
+    return String(persianIndex >= 0 ? persianIndex : arabic.indexOf(digit));
+  });
+  return /(^|\D)1406(\D|$)/.test(normalized);
+}
+
 // ============================================================
 // GET
 // ============================================================
@@ -112,7 +122,9 @@ export async function GET() {
 
     const archive = rawArchive
       .map(normalizeArchiveItem)
-      .filter((item) => item.year && item.title && item.link);
+      .filter(
+        (item) => item.year && item.title && item.link && !isExcludedArchiveYear(item.year)
+      );
 
     return NextResponse.json(
       {
