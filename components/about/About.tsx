@@ -71,7 +71,7 @@ export default function About() {
             </h2>
 
             <p className="mt-6 leading-9 text-slate-600">
-              <strong className="font-bold">مشاور تحصیلی</strong> با بیش از ۷ سال سابقه در مدارس مطرح تهران.
+              <strong className="font-bold">مشاور تحصیلی</strong> با بیش از ۸ سال سابقه در مدارس مطرح تهران.
               دارای مدرک تخصصی زبان و مشاور رسمی آموزش و پرورش.
               متخصص در هدایت تحصیلی، برنامه‌ریزی درسی، مدیریت اضطراب
               امتحان و انتخاب رشته.
