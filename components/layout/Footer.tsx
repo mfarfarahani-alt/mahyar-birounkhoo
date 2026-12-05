@@ -102,6 +102,10 @@ export default function Footer() {
             <ul className="mt-3 space-y-3">
               <li className="flex items-start gap-2 text-sm leading-6 text-slate-400">
                 <MapPin size={16} className="mt-0.5 shrink-0 text-amber-400" />
+                <span>تهران — پیروزی — فلکه دوم نیروی هوایی</span>
+              </li>
+              <li className="flex items-start gap-2 text-sm leading-6 text-slate-400">
+                <MapPin size={16} className="mt-0.5 shrink-0 text-amber-400" />
                 <span>تهران — شهرری — خیابان ۲۴ متری — روبروی اداره پست</span>
               </li>
               <li className="flex items-start gap-2 text-sm leading-6 text-slate-400">
