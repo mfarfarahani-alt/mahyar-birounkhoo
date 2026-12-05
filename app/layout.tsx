@@ -6,6 +6,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import AdminShortcut from "@/components/common/AdminShortcut";
 import SocialLinks from "@/components/common/SocialLinks";
+import CarrotButton from "@/components/common/CarrotButton";
 
 const vazir = Vazirmatn({
   subsets: ["arabic"],
@@ -184,6 +185,7 @@ export default function RootLayout({
         <Footer />
         <AdminShortcut />
         <SocialLinks />
+        <CarrotButton />
       </body>
     </html>
   );
