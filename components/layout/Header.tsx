@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Menu, X, Phone, ChevronDown, Percent, Timer, BookOpen } from "lucide-react";
+import { Menu, X, Phone, ChevronDown, Percent, Timer, BookOpen, Newspaper } from "lucide-react";
 import { useState } from "react";
 
 const menuItems = [
@@ -40,6 +40,12 @@ const konkurTools = [
     href: "/final-exam-archive",
     icon: BookOpen,
     description: "دانلود سوالات امتحانات نهایی پایه یازدهم و دوازدهم",
+  },
+  {
+    title: "مجلات",
+    href: "/magazines",
+    icon: Newspaper,
+    description: "دسترسی به آرشیو مجلات آموزشی و کنکوری",
   },
 ];
 
