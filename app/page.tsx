@@ -119,7 +119,7 @@ function formatDate(value?: string) {
   }
 
   const normalized =
-    value.replace(/\\//g, "-");
+    value.replaceAll("/", "-");
 
   const date =
     new Date(normalized);
