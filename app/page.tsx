@@ -119,7 +119,7 @@ function formatDate(value?: string) {
   }
 
   const normalized =
-    value.replace(/\//g, "-");
+    value.replace(/\\//g, "-");
 
   const date =
     new Date(normalized);
@@ -166,6 +166,17 @@ export default async function Home() {
 
       <Hero />
 
+      {/* دکمه نمایشی اناناس در صفحه اصلی */}
+      <div className="flex justify-center px-5 py-6">
+        <button
+          type="button"
+          className="inline-flex items-center gap-2 rounded-xl border border-amber-300 bg-amber-50 px-6 py-3 font-bold text-amber-800 shadow-sm transition hover:bg-amber-100"
+        >
+          <span aria-hidden="true">🍍</span>
+          اناناس
+        </button>
+      </div>
+
       {/* =====================================================
           About
          ===================================================== */}
@@ -176,8 +187,8 @@ export default async function Home() {
           شمارش معکوس کنکور
          ===================================================== */}
 
-<ExamCountdown title="کنکور 1406" />
-     {/* <ExamCountdown /> */}
+      <ExamCountdown title="کنکور 1406" />
+      {/* <ExamCountdown /> */}
 
       {/* =====================================================
           Services
