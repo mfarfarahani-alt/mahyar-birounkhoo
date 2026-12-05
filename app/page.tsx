@@ -166,14 +166,24 @@ export default async function Home() {
 
       <Hero />
 
-      {/* دکمه نمایشی اناناس در صفحه اصلی */}
-      <div className="flex justify-center px-5 py-6">
+      {/* دکمه تصویری اناناس؛ در صفحه اصلی، بلافاصله بعد از بخش Hero */}
+      <div className="flex justify-center px-5 py-8">
         <button
           type="button"
-          className="inline-flex items-center gap-2 rounded-xl border border-amber-300 bg-amber-50 px-6 py-3 font-bold text-amber-800 shadow-sm transition hover:bg-amber-100"
+          className="group inline-flex min-w-[230px] items-center justify-center gap-4 rounded-2xl border border-amber-200 bg-gradient-to-l from-amber-50 via-white to-yellow-50 px-7 py-4 text-amber-950 shadow-lg shadow-amber-900/10 transition duration-300 hover:-translate-y-1 hover:border-amber-400 hover:shadow-xl focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-300"
+          aria-label="اناناس"
         >
-          <span aria-hidden="true">🍍</span>
-          اناناس
+          <span className="text-right">
+            <span className="block text-xl font-black">اناناس</span>
+            <span className="mt-1 block text-xs font-medium text-amber-700">برای مشاهده کلیک کنید</span>
+          </span>
+          <img
+            src="/images/pineapple-button.svg"
+            alt="تصویر آناناس"
+            width="76"
+            height="76"
+            className="h-[76px] w-[76px] object-contain transition-transform duration-300 group-hover:rotate-6 group-hover:scale-110"
+          />
         </button>
       </div>
 
