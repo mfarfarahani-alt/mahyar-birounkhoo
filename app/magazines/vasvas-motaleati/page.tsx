@@ -1,7 +1,18 @@
-"use client";
-
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BookOpen, CheckCircle2, Clock3, GraduationCap, Lightbulb, ShieldCheck } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "وسواس مطالعاتی چیست؟ علائم، علت‌ها و ۱۰ راهکار مدیریت آن",
+  description: "وسواس مطالعاتی چیست و چگونه آن را مدیریت کنیم؟ با نشانه‌ها، علت‌ها، تفاوت مطالعه دقیق و وسواس و ۱۰ راهکار کاربردی برای دانش‌آموزان آشنا شوید.",
+  alternates: { canonical: "/magazines/vasvas-motaleati" },
+  openGraph: {
+    title: "وسواس مطالعاتی چیست؟ علائم، علت‌ها و راهکارها",
+    description: "راهنمای کاربردی مدیریت وسواس مطالعاتی برای دانش‌آموزان و داوطلبان کنکور.",
+    url: "/magazines/vasvas-motaleati",
+    type: "article",
+  },
+};
 
 const signs = [
   "چندین بار خواندن یک مطلب، حتی پس از فهمیدن آن",
