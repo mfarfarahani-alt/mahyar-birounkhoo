@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Menu, X, Phone, ChevronDown, Percent, Timer, BookOpen, Newspaper } from "lucide-react";
+import { Menu, X, Phone, ChevronDown, Percent, Timer, BookOpen } from "lucide-react";
 import { useState } from "react";
 
 const menuItems = [
@@ -10,6 +10,7 @@ const menuItems = [
   { title: "درباره من", href: "/#about" },
   { title: "برنامه‌ریزی", href: "/planning" },
   { title: "انتخاب رشته", href: "/major-selection" },
+  { title: "مجلات", href: "/magazines" },
   { title: "آزمون‌ها", href: "/assessments" },
   { title: "اخبار", href: "/news" },
   { title: "مقالات", href: "/articles" },
@@ -40,12 +41,6 @@ const konkurTools = [
     href: "/final-exam-archive",
     icon: BookOpen,
     description: "دانلود سوالات امتحانات نهایی پایه یازدهم و دوازدهم",
-  },
-  {
-    title: "مجلات",
-    href: "/magazines",
-    icon: Newspaper,
-    description: "دسترسی به آرشیو مجلات آموزشی و کنکوری",
   },
 ];
 
@@ -89,7 +84,7 @@ export default function Header() {
 
         <div className="hidden items-center gap-1 xl:flex">
           <nav className="flex items-center gap-1">
-            {menuItems.slice(0, 4).map((item) => (
+            {menuItems.slice(0, 5).map((item) => (
               <Link
                 key={item.title}
                 href={item.href}
@@ -149,7 +144,7 @@ export default function Header() {
               )}
             </div>
 
-            {menuItems.slice(4).map((item) => (
+            {menuItems.slice(5).map((item) => (
               <Link
                 key={item.title}
                 href={item.href}
@@ -183,7 +178,7 @@ export default function Header() {
       {isOpen && (
         <div className="site-mobile-menu border-t px-5 py-4 xl:hidden">
           <nav className="mx-auto flex max-w-7xl flex-col gap-1">
-            {menuItems.slice(0, 4).map((item) => (
+            {menuItems.slice(0, 5).map((item) => (
               <Link
                 key={item.title}
                 href={item.href}
@@ -231,7 +226,7 @@ export default function Header() {
               </div>
             )}
 
-            {menuItems.slice(4).map((item) => (
+            {menuItems.slice(5).map((item) => (
               <Link
                 key={item.title}
                 href={item.href}
