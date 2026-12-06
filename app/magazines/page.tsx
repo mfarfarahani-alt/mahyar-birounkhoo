@@ -1,17 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BookOpen, LibraryBig } from "lucide-react";
+import { ArrowLeft, BookOpen, Clock3, LibraryBig } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "مجلات آموزشی و کنکوری",
   description:
-    "آرشیو مجلات آموزشی و کنکوری مهیار بیرون‌خو؛ دسترسی به شماره‌ها و مطالب کاربردی برای دانش‌آموزان.",
-  alternates: {
-    canonical: "/magazines",
-  },
+    "مجلات و مقاله‌های آموزشی مهیار بیرون‌خو؛ مطالب کاربردی درباره مطالعه، برنامه‌ریزی، کنکور و مهارت‌های تحصیلی.",
+  alternates: { canonical: "/magazines" },
   openGraph: {
     title: "مجلات آموزشی و کنکوری | مهیار بیرون‌خو",
-    description: "آرشیو مجلات آموزشی و کنکوری",
+    description: "مطالب کاربردی برای مطالعه بهتر و موفقیت تحصیلی",
     url: "/magazines",
     type: "website",
   },
@@ -19,37 +17,62 @@ export const metadata: Metadata = {
 
 export default function MagazinesPage() {
   return (
-    <main dir="rtl" className="min-h-[65vh] bg-gradient-to-b from-slate-50 via-white to-amber-50/40 px-5 py-14">
-      <div className="mx-auto max-w-5xl">
-        <div className="overflow-hidden rounded-[2rem] border border-amber-200/70 bg-white shadow-xl shadow-slate-200/50">
-          <div className="bg-gradient-to-l from-[#111d36] to-[#243c61] px-7 py-10 text-center sm:px-12">
-            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl border border-amber-300/30 bg-amber-400/10 text-amber-300">
-              <LibraryBig size={32} />
+    <main dir="rtl" className="min-h-screen bg-gradient-to-b from-slate-50 via-white to-amber-50/40 px-5 py-12 sm:py-16">
+      <div className="mx-auto max-w-6xl">
+        <section className="relative overflow-hidden rounded-[2rem] bg-gradient-to-l from-[#101d35] via-[#172b4c] to-[#263f65] px-7 py-10 text-white shadow-xl shadow-slate-300/40 sm:px-12 sm:py-14">
+          <div className="absolute -left-16 -top-24 h-64 w-64 rounded-full bg-amber-300/10 blur-3xl" />
+          <div className="absolute -bottom-28 right-1/3 h-64 w-64 rounded-full bg-blue-300/10 blur-3xl" />
+          <div className="relative">
+            <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-amber-300/30 bg-amber-300/10 text-amber-300">
+              <LibraryBig size={29} />
             </div>
-            <p className="mt-5 text-sm font-bold text-amber-300">ابزار کنکور</p>
-            <h1 className="mt-2 text-3xl font-black text-white sm:text-4xl">مجلات</h1>
-            <p className="mx-auto mt-4 max-w-2xl text-sm leading-8 text-slate-200 sm:text-base">
-              آرشیو مجلات آموزشی و کنکوری؛ شماره‌ها و مطالب منتخب در این بخش قرار می‌گیرند.
+            <p className="mt-5 text-sm font-bold text-amber-300">دانش، تجربه و مسیر بهتر</p>
+            <h1 className="mt-2 text-3xl font-black sm:text-4xl">مجلات آموزشی و کنکوری</h1>
+            <p className="mt-4 max-w-2xl text-sm leading-8 text-slate-200 sm:text-base">
+              مجموعه‌ای از مقاله‌ها و راهنماهای کاربردی برای بهبود مهارت مطالعه، برنامه‌ریزی درسی و آمادگی برای کنکور.
             </p>
           </div>
+        </section>
 
-          <div className="px-6 py-10 text-center sm:px-12">
-            <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-amber-50 text-amber-600">
-              <BookOpen size={27} />
-            </div>
-            <h2 className="mt-5 text-xl font-black text-slate-900">
-              آرشیو مجلات در حال آماده‌سازی است
-            </h2>
-            <p className="mx-auto mt-3 max-w-xl text-sm leading-8 text-slate-600">
-              پس از بارگذاری فایل‌ها، مجلات در همین صفحه برای مطالعه و دریافت در دسترس قرار می‌گیرند.
-            </p>
-            <Link
-              href="/"
-              className="mt-7 inline-flex items-center justify-center rounded-xl bg-[#172744] px-6 py-3 font-bold text-white transition hover:bg-amber-600"
-            >
-              بازگشت به صفحه اصلی
-            </Link>
+        <div className="mt-10 flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <p className="text-sm font-bold text-amber-700">تازه‌ترین مطالب</p>
+            <h2 className="mt-1 text-2xl font-black text-[#14233e]">از مجله مهیار بخوانید</h2>
           </div>
+          <span className="rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-slate-500">۱ مقاله منتشرشده</span>
+        </div>
+
+        <Link
+          href="/magazines/vasvas-motaleati"
+          className="group mt-6 grid overflow-hidden rounded-[1.75rem] border border-slate-100 bg-white shadow-lg shadow-slate-200/50 transition duration-300 hover:-translate-y-1 hover:shadow-xl md:grid-cols-[0.9fr_1.1fr]"
+        >
+          <div className="relative flex min-h-64 items-center justify-center overflow-hidden bg-gradient-to-br from-[#101d35] via-[#213a60] to-[#345477] p-8">
+            <div className="absolute -right-12 -top-12 h-48 w-48 rounded-full border border-white/10" />
+            <div className="absolute -bottom-20 -left-8 h-56 w-56 rounded-full border border-amber-300/15" />
+            <div className="relative flex h-36 w-36 items-center justify-center rounded-[2rem] border border-amber-200/30 bg-amber-300/10 text-amber-200 shadow-2xl">
+              <BookOpen size={68} strokeWidth={1.2} />
+            </div>
+            <span className="absolute bottom-5 right-5 rounded-full bg-white/10 px-3 py-1.5 text-xs font-bold text-amber-200 backdrop-blur">مهارت‌های مطالعه</span>
+          </div>
+          <div className="flex flex-col justify-center p-6 sm:p-9">
+            <div className="flex flex-wrap items-center gap-3 text-xs font-bold text-slate-400">
+              <span className="rounded-full bg-amber-50 px-3 py-1.5 text-amber-800">روان‌شناسی مطالعه</span>
+              <span className="inline-flex items-center gap-1"><Clock3 size={14}/> ۸ دقیقه مطالعه</span>
+            </div>
+            <h2 className="mt-4 text-2xl font-black leading-[1.7] text-[#14233e] transition group-hover:text-amber-700 sm:text-3xl">
+              وسواس مطالعاتی چیست؟ علائم، علت‌ها و راهکارهای رهایی از آن
+            </h2>
+            <p className="mt-3 text-sm leading-8 text-slate-600">
+              چرا بعضی دانش‌آموزان یک مطلب را بارها می‌خوانند و باز هم احساس می‌کنند آن را کامل یاد نگرفته‌اند؟ در این مقاله نشانه‌ها، علت‌ها و ۱۰ راهکار کاربردی برای مدیریت این الگوی مطالعاتی را بخوانید.
+            </p>
+            <span className="mt-6 inline-flex items-center gap-2 text-sm font-black text-amber-700">
+              مطالعه مقاله <ArrowLeft size={17} className="transition group-hover:-translate-x-1"/>
+            </span>
+          </div>
+        </Link>
+
+        <div className="mt-8 rounded-2xl border border-amber-100 bg-amber-50/70 p-5 text-sm leading-8 text-slate-600">
+          مطالب این بخش با هدف افزایش آگاهی و تقویت مهارت‌های تحصیلی منتشر می‌شوند. محتوای آموزشی جایگزین تشخیص یا درمان تخصصی پزشکی و روان‌شناختی نیست.
         </div>
       </div>
     </main>
