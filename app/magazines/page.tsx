@@ -49,9 +49,13 @@ export default function MagazinesPage() {
           <div className="relative flex min-h-64 items-center justify-center overflow-hidden bg-gradient-to-br from-[#101d35] via-[#213a60] to-[#345477] p-8">
             <div className="absolute -right-12 -top-12 h-48 w-48 rounded-full border border-white/10" />
             <div className="absolute -bottom-20 -left-8 h-56 w-56 rounded-full border border-amber-300/15" />
-            <div className="relative flex h-36 w-36 items-center justify-center rounded-[2rem] border border-amber-200/30 bg-amber-300/10 text-amber-200 shadow-2xl">
-              <BookOpen size={68} strokeWidth={1.2} />
-            </div>
+            <img
+              src="/images/vasvas-motaleati.jpg"
+              alt="تصویر مقاله وسواس مطالعاتی؛ دانش‌آموز در حال مطالعه"
+              width="672"
+              height="378"
+              className="relative z-10 block h-auto w-full max-w-[420px] rounded-2xl object-cover shadow-2xl ring-1 ring-white/20"
+            />
             <span className="absolute bottom-5 right-5 rounded-full bg-white/10 px-3 py-1.5 text-xs font-bold text-amber-200 backdrop-blur">مهارت‌های مطالعه</span>
           </div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
