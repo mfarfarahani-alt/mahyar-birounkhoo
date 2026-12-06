@@ -73,6 +73,12 @@ export default function StudyPerfectionismArticle() {
         </div>
       </div>
 
+      <div className="mx-auto max-w-5xl px-5 pt-7 sm:px-8">
+        <figure className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-lg">
+          <img src="/images/vasvas-motaleati.jpg" alt="تصویر مفهومی وسواس مطالعاتی؛ دانش‌آموزی درگیر تکرار مطالعه و نگرانی از یادگیری" className="h-auto w-full object-cover" width="320" height="180" fetchPriority="high" />
+        </figure>
+      </div>
+
       <div className="mx-auto grid max-w-5xl gap-8 px-5 pt-8 sm:px-8 lg:grid-cols-[minmax(0,1fr)_250px] lg:gap-10">
         <article className="min-w-0">
           <section className="rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
