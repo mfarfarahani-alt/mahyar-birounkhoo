@@ -73,24 +73,26 @@ export default function StudyPerfectionismArticle() {
         </div>
       </div>
 
-      <div className="mx-auto max-w-5xl px-5 pt-7 sm:px-8">
-        <figure className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-lg">
-          <img src="/images/vasvas-motaleati.jpg" alt="تصویر مفهومی وسواس مطالعاتی؛ دانش‌آموزی درگیر تکرار مطالعه و نگرانی از یادگیری" className="h-auto w-full object-cover" width="320" height="180" fetchPriority="high" />
-        </figure>
-      </div>
-
       <div className="mx-auto grid max-w-5xl gap-8 px-5 pt-8 sm:px-8 lg:grid-cols-[minmax(0,1fr)_250px] lg:gap-10">
         <article className="min-w-0">
           <section className="rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
-            <p className="text-base leading-9 text-slate-700">
-              آیا تا به حال هنگام درس خواندن احساس کرده‌اید که باید یک مطلب را چندین بار بخوانید تا کاملاً مطمئن شوید آن را یاد گرفته‌اید؟ آیا با وجود مطالعه طولانی، باز هم تصور می‌کنید مطالب را به اندازه کافی بلد نیستید؟
-            </p>
-            <p className="mt-4 text-sm leading-9 text-slate-600">
-              این وضعیت ممکن است به نوعی وسواس مطالعاتی یا کمال‌گرایی افراطی در مطالعه مربوط باشد. در چنین شرایطی، دانش‌آموز به جای تمرکز بر یادگیری و پیشرفت، زمان زیادی را صرف تکرار مطالب، بررسی جزئیات و اطمینان پیدا کردن از میزان یادگیری خود می‌کند.
-            </p>
-            <p className="mt-4 text-sm leading-9 text-slate-600">
-              وسواس مطالعاتی می‌تواند باعث اتلاف وقت، کاهش سرعت مطالعه، خستگی ذهنی و افزایش اضطراب تحصیلی شود. در این مقاله با مفهوم وسواس مطالعاتی، نشانه‌ها، علت‌ها و راهکارهای مدیریت آن آشنا می‌شویم.
-            </p>
+            <div className="grid items-start gap-5 sm:grid-cols-[minmax(0,1fr)_220px]">
+              <div>
+                <p className="text-base leading-9 text-slate-700">
+                  آیا تا به حال هنگام درس خواندن احساس کرده‌اید که باید یک مطلب را چندین بار بخوانید تا کاملاً مطمئن شوید آن را یاد گرفته‌اید؟ آیا با وجود مطالعه طولانی، باز هم تصور می‌کنید مطالب را به اندازه کافی بلد نیستید؟
+                </p>
+                <p className="mt-4 text-sm leading-9 text-slate-600">
+                  این وضعیت ممکن است به نوعی وسواس مطالعاتی یا کمال‌گرایی افراطی در مطالعه مربوط باشد. در چنین شرایطی، دانش‌آموز به جای تمرکز بر یادگیری و پیشرفت، زمان زیادی را صرف تکرار مطالب، بررسی جزئیات و اطمینان پیدا کردن از میزان یادگیری خود می‌کند.
+                </p>
+                <p className="mt-4 text-sm leading-9 text-slate-600">
+                  وسواس مطالعاتی می‌تواند باعث اتلاف وقت، کاهش سرعت مطالعه، خستگی ذهنی و افزایش اضطراب تحصیلی شود. در این مقاله با مفهوم وسواس مطالعاتی، نشانه‌ها، علت‌ها و راهکارهای مدیریت آن آشنا می‌شویم.
+                </p>
+              </div>
+              <figure className="mx-auto w-full max-w-[220px] overflow-hidden rounded-2xl border border-slate-100 bg-slate-50">
+                <img src="/images/vasvas-motaleati.jpg" alt="تصویر مفهومی وسواس مطالعاتی" className="block h-auto w-full object-cover" width="320" height="180" fetchPriority="high" />
+                <figcaption className="px-3 py-2 text-center text-xs text-slate-500">وسواس مطالعاتی و تکرار بیش از حد</figcaption>
+              </figure>
+            </div>
           </section>
 
           <section id="definition" className="mt-7 scroll-mt-24 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
@@ -179,6 +181,13 @@ export default function StudyPerfectionismArticle() {
             <nav className="mt-4 space-y-1 text-sm">
               {[["definition","وسواس مطالعاتی چیست؟"],["signs","نشانه‌ها"],["causes","علت‌ها"],["difference","تفاوت مطالعه دقیق و وسواس"],["effects","پیامدها"],["solutions","۱۰ راهکار کاربردی"],["counselor","نقش مشاور تحصیلی"],["help","زمان مراجعه به متخصص"]].map(([id,label])=><a key={id} href={`#${id}`} className="block rounded-xl px-3 py-2.5 text-slate-600 transition hover:bg-amber-50 hover:text-amber-800">{label}</a>)}
             </nav>
+          </div>
+          <div className="mt-4 overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm">
+            <img src="/images/vasvas-motaleati.jpg" alt="تصویر مرتبط با مقاله وسواس مطالعاتی" className="block h-auto w-full object-cover" width="320" height="180" loading="lazy" />
+            <div className="p-4">
+              <p className="font-black text-[#14233e]">وسواس مطالعاتی</p>
+              <p className="mt-2 text-sm leading-7 text-slate-600">یادگیری مؤثر با تکرار بی‌هدف تفاوت دارد؛ با برنامه‌ریزی درست، با اطمینان بیشتری پیش بروید.</p>
+            </div>
           </div>
           <div className="mt-4 rounded-3xl bg-[#14233e] p-5 text-white">
             <p className="text-xs font-bold text-amber-300">یادآوری مهم</p>
