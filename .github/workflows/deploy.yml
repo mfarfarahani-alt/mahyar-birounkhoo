@@ -1,0 +1,103 @@
+name: Build and deploy Mahyar to Upweb
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: upweb-deploy-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build Next.js standalone package
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build application
+        run: npm run build
+
+      - name: Prepare Passenger deployment package
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          rm -rf deploy
+          mkdir -p deploy/.next/standalone
+
+          # Copy the generated standalone server and its traced dependencies.
+          cp -a .next/standalone/. deploy/.next/standalone/
+
+          # Keep the existing server-side public symlink on Upweb.
+          # The live project already has .next/standalone/public -> ../../public.
+          rm -rf deploy/.next/standalone/public
+
+          # The existing standalone static symlink points to ../../static.
+          # Upload its target directory, so the existing server symlink remains valid.
+          rm -rf deploy/.next/standalone/.next/static
+          mkdir -p deploy/.next/standalone/static
+          cp -a .next/static/. deploy/.next/standalone/static/
+
+          # Passenger starts this wrapper from the project root.
+          cat > deploy/server.js <<'EOF'
+          process.env.NODE_ENV = 'production';
+          process.env.HOSTNAME = '0.0.0.0';
+          require('./.next/standalone/server.js');
+          EOF
+
+          # Passenger watches this file and restarts on the next request.
+          mkdir -p deploy/tmp
+          printf 'GitHub Actions deployment %s\n' "$GITHUB_SHA" > deploy/tmp/restart.txt
+
+          test -f deploy/server.js
+          test -f deploy/.next/standalone/server.js
+          test -d deploy/.next/standalone/node_modules
+          test -d deploy/.next/standalone/static
+          test -f deploy/tmp/restart.txt
+
+          echo "Deployment package prepared."
+          du -sh deploy
+
+      # The first main-branch run is deliberately a dry run.
+      # Review its file-change list before enabling real uploads.
+      - name: Preview FTPS deployment (no files changed)
+        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_HOST }}
+          port: ${{ secrets.FTP_PORT }}
+          protocol: ftps
+          security: strict
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          local-dir: ./deploy/
+          server-dir: ./
+          state-name: .github-actions-ftp-state.json
+          dry-run: true
+          dangerous-clean-slate: false
+          timeout: 180000
+          log-level: standard
+          exclude: |
+            **/.git*
+            **/.git*/**
