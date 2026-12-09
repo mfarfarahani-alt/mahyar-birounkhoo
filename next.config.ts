@@ -1,7 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Required for the Upweb cPanel / Passenger standalone deployment.
+  output: "standalone",
+  experimental: {
+    cpus: 1,
+  },
 };
 
 export default nextConfig;
