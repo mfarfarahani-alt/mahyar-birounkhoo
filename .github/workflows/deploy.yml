@@ -94,7 +94,7 @@ jobs:
           local-dir: ./deploy/
           server-dir: ./
           state-name: .github-actions-ftp-state.json
-          dry-run: true
+          dry-run: false
           dangerous-clean-slate: false
           timeout: 180000
           log-level: standard
