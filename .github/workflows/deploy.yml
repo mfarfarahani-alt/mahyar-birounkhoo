@@ -13,7 +13,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: upweb-build-\${{ github.ref }}
+  group: upweb-build-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -53,8 +53,7 @@ jobs:
           mkdir -p deploy/.next/static
           cp -a .next/static/. deploy/.next/static/
 
-          # Do not package public: the existing Upweb public directory contains
-          # user files (including PDFs) and must remain untouched.
+          # Preserve the existing public directory on Upweb, including PDFs.
           rm -rf deploy/public
 
           # Passenger watches this file and restarts on the next request.
@@ -73,7 +72,7 @@ jobs:
       - name: Upload deployment artifact
         uses: actions/upload-artifact@v4
         with:
-          name: mahyar-upweb-\${{ github.sha }}
+          name: mahyar-upweb-build
           path: deploy/
           if-no-files-found: error
           retention-days: 7
