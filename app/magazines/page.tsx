@@ -39,7 +39,7 @@ export default function MagazinesPage() {
             <p className="text-sm font-bold text-amber-700">تازه‌ترین مطالب</p>
             <h2 className="mt-1 text-2xl font-black text-[#14233e]">از مجله مهیار بخوانید</h2>
           </div>
-          <span className="rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-slate-500">۴ مقاله منتشرشده</span>
+          <span className="rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-slate-500">۵ مقاله منتشرشده</span>
         </div>
 
         <Link
