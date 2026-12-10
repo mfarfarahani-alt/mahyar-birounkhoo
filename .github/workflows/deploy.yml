@@ -1,4 +1,4 @@
-name: Build Next.js package for Upweb
+name: Build and deploy Mahyar to Upweb
 
 on:
   push:
@@ -13,12 +13,12 @@ permissions:
   contents: read
 
 concurrency:
-  group: upweb-build-${{ github.ref }}
+  group: upweb-deploy-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
   build:
-    name: Build standalone package
+    name: Build and deploy standalone package
     runs-on: ubuntu-latest
     timeout-minutes: 30
 
@@ -58,7 +58,7 @@ jobs:
 
           # Passenger watches this file and restarts on the next request.
           mkdir -p deploy/tmp
-          printf 'GitHub Actions build %s\n' "$GITHUB_SHA" > deploy/tmp/restart.txt
+          printf 'GitHub Actions build %s\\n' "$GITHUB_SHA" > deploy/tmp/restart.txt
 
           test -f deploy/server.js
           test -f deploy/.next/BUILD_ID
@@ -77,3 +77,27 @@ jobs:
           if-no-files-found: error
           include-hidden-files: true
           retention-days: 7
+
+      # Deploy only from main, never from pull-request builds.
+      - name: Deploy to Upweb over FTPS
+        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_HOST }}
+          port: ${{ secrets.FTP_PORT }}
+          protocol: ftps
+          security: loose
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          local-dir: ./deploy/
+          server-dir: ./
+          state-name: .github-actions-ftp-state.json
+          dangerous-clean-slate: false
+          timeout: 180000
+          log-level: standard
+          exclude: |
+            **/.git*
+            **/.git*/**
+            public/**
+            .htaccess
+            nodevenv/**
