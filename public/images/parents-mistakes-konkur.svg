@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101d35"/><stop offset="1" stop-color="#314e70"/></linearGradient>
+ <linearGradient id="desk" x2="0" y2="1"><stop stop-color="#c9945d"/><stop offset="1" stop-color="#80502f"/></linearGradient>
+ <linearGradient id="warm" x2="0" y2="1"><stop stop-color="#f8d7a2"/><stop offset="1" stop-color="#d89a61"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1536" height="1024" fill="url(#bg)"/>
+<circle cx="250" cy="170" r="220" fill="#eab85b" opacity=".12"/>
+<circle cx="1320" cy="850" r="270" fill="#6ba6c8" opacity=".12"/>
+<rect x="70" y="65" width="1396" height="894" rx="44" fill="#f7f4ed"/>
+<rect x="100" y="95" width="1336" height="834" rx="32" fill="#e9e3d8"/>
+<rect x="105" y="100" width="1326" height="450" rx="28" fill="#d9e3e5"/>
+<rect x="125" y="120" width="1286" height="410" rx="24" fill="#e7eef0"/>
+<path d="M125 430 Q400 350 700 420 T1410 400 V530 H125Z" fill="#b9c9c4"/>
+<rect x="150" y="150" width="280" height="250" rx="18" fill="#fff6df"/>
+<path d="M290 150V400M150 275H430" stroke="#b5a58e" stroke-width="14"/>
+<rect x="1120" y="145" width="245" height="275" rx="20" fill="#172944"/>
+<text x="1242" y="215" text-anchor="middle" fill="#f6c95e" font-size="35" font-family="sans-serif" font-weight="bold">حمایت، نه فشار</text>
+<text x="1242" y="272" text-anchor="middle" fill="#fff" font-size="24" font-family="sans-serif">کنکور یک مسیر است</text>
+<text x="1242" y="315" text-anchor="middle" fill="#fff" font-size="24" font-family="sans-serif">نه تمام زندگی</text>
+<path d="M1160 350h165" stroke="#f6c95e" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="760" cy="790" rx="560" ry="70" fill="#172944" opacity=".2" filter="url(#shadow)"/>
+<!-- father -->
+<path d="M260 660 Q270 440 450 430 Q620 450 630 670 L610 780 H280Z" fill="#345879"/>
+<circle cx="450" cy="365" r="112" fill="#dca77f"/>
+<path d="M340 345 Q350 225 470 250 Q560 255 570 350 Q510 310 450 315 Q390 315 340 345" fill="#4a423b"/>
+<path d="M375 390 Q450 440 525 390" stroke="#754c3c" stroke-width="10" fill="none" stroke-linecap="round"/>
+<!-- mother -->
+<path d="M880 670 Q900 420 1070 415 Q1240 430 1260 680 L1230 790 H900Z" fill="#6d5268"/>
+<path d="M955 360 Q940 220 1080 205 Q1220 230 1215 390 Q1195 510 1080 540 Q965 505 955 360" fill="#18243a"/>
+<ellipse cx="1080" cy="370" rx="88" ry="112" fill="#d9a17d"/>
+<path d="M995 345 Q1010 235 1090 250 Q1160 250 1170 350 Q1120 310 1080 315 Q1030 315 995 345" fill="#18243a"/>
+<path d="M1035 405 Q1080 430 1125 405" stroke="#8b5748" stroke-width="8" fill="none" stroke-linecap="round"/>
+<!-- student -->
+<path d="M510 800 Q520 570 760 545 Q1000 565 1015 800Z" fill="#203c5c"/>
+<circle cx="760" cy="495" r="125" fill="#dba47d"/>
+<path d="M640 470 Q620 330 760 330 Q890 330 885 465 Q830 420 760 425 Q690 425 640 470" fill="#302d2b"/>
+<path d="M700 520 Q760 550 820 520" stroke="#865846" stroke-width="9" fill="none" stroke-linecap="round"/>
+<!-- arms comforting -->
+<path d="M920 620 Q865 575 820 625 Q800 665 850 700" stroke="#d9a17d" stroke-width="36" fill="none" stroke-linecap="round"/>
+<path d="M570 630 Q620 590 655 640" stroke="#dca77f" stroke-width="34" fill="none" stroke-linecap="round"/>
+<!-- desk -->
+<path d="M120 790H1415L1365 875H170Z" fill="url(#desk)"/>
+<rect x="150" y="780" width="1240" height="32" rx="10" fill="#d8a56c"/>
+<rect x="590" y="730" width="340" height="60" rx="8" fill="#fffdf7" transform="rotate(-3 590 730)"/>
+<path d="M630 750h250M630 765h210" stroke="#9ba8b5" stroke-width="5" stroke-linecap="round"/>
+<rect x="180" y="675" width="180" height="105" rx="12" fill="#f5eee2"/>
+<path d="M200 710h140M200 735h110" stroke="#b7a58d" stroke-width="6" stroke-linecap="round"/>
+<rect x="1170" y="700" width="130" height="80" rx="12" fill="#f7f4ed"/>
+<path d="M1200 700v-55h70v55" stroke="#6b8d72" stroke-width="12" fill="none"/>
+<path d="M1235 645q-60-45-70-5q25 40 70 5q45-55 80-20q-15 45-80 20" fill="#6b9875"/>
+<rect x="125" y="135" width="1286" height="3" fill="#fff" opacity=".5"/>
+<rect x="180" y="835" width="1170" height="2" fill="#f8d9ad" opacity=".5"/>
+</svg>
