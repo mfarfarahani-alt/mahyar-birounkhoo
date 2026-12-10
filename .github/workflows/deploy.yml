@@ -20,7 +20,7 @@ jobs:
   build:
     name: Build and deploy standalone package
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
 
     steps:
       - name: Checkout repository
@@ -93,7 +93,7 @@ jobs:
           server-dir: ./
           state-name: .github-actions-ftp-state.json
           dangerous-clean-slate: false
-          timeout: 180000
+          timeout: 600000
           log-level: standard
           exclude: |
             **/.git*
