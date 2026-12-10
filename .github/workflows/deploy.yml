@@ -1,4 +1,4 @@
-name: Build and deploy Mahyar to Upweb
+name: Build Next.js package for Upweb
 
 on:
   push:
@@ -13,12 +13,12 @@ permissions:
   contents: read
 
 concurrency:
-  group: upweb-deploy-${{ github.ref }}
+  group: upweb-build-\${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
   build:
-    name: Build Next.js standalone package
+    name: Build standalone package
     runs-on: ubuntu-latest
     timeout-minutes: 30
 
@@ -38,66 +38,42 @@ jobs:
       - name: Build application
         run: npm run build
 
-      - name: Prepare Passenger deployment package
+      - name: Prepare deployment package
         shell: bash
         run: |
           set -euo pipefail
 
           rm -rf deploy
-          mkdir -p deploy/.next/standalone
+          mkdir -p deploy/.next
 
-          # Copy the generated standalone server and its traced dependencies.
-          cp -a .next/standalone/. deploy/.next/standalone/
+          # Put the standalone server at the project root, matching PassengerAppRoot.
+          cp -a .next/standalone/. deploy/
 
-          # Keep the existing server-side public symlink on Upweb.
-          # The live project already has .next/standalone/public -> ../../public.
-          rm -rf deploy/.next/standalone/public
+          # Next.js serves these build assets from .next/static.
+          mkdir -p deploy/.next/static
+          cp -a .next/static/. deploy/.next/static/
 
-          # The existing standalone static symlink points to ../../static.
-          # Upload its target directory, so the existing server symlink remains valid.
-          rm -rf deploy/.next/standalone/.next/static
-          mkdir -p deploy/.next/standalone/static
-          cp -a .next/static/. deploy/.next/standalone/static/
-
-          # Passenger starts this wrapper from the project root.
-          cat > deploy/server.js <<'EOF'
-          process.env.NODE_ENV = 'production';
-          process.env.HOSTNAME = '0.0.0.0';
-          require('./.next/standalone/server.js');
-          EOF
+          # Do not package public: the existing Upweb public directory contains
+          # user files (including PDFs) and must remain untouched.
+          rm -rf deploy/public
 
           # Passenger watches this file and restarts on the next request.
           mkdir -p deploy/tmp
-          printf 'GitHub Actions deployment %s\n' "$GITHUB_SHA" > deploy/tmp/restart.txt
+          printf 'GitHub Actions build %s\n' "$GITHUB_SHA" > deploy/tmp/restart.txt
 
           test -f deploy/server.js
-          test -f deploy/.next/standalone/server.js
-          test -d deploy/.next/standalone/node_modules
-          test -d deploy/.next/standalone/static
+          test -f deploy/.next/BUILD_ID
+          test -d deploy/node_modules
+          test -d deploy/.next/static
           test -f deploy/tmp/restart.txt
 
           echo "Deployment package prepared."
           du -sh deploy
 
-      # The first main-branch run is deliberately a dry run.
-      # Review its file-change list before enabling real uploads.
-      - name: Preview FTPS deployment (no files changed)
-        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
-        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+      - name: Upload deployment artifact
+        uses: actions/upload-artifact@v4
         with:
-          server: ${{ secrets.FTP_HOST }}
-          port: ${{ secrets.FTP_PORT }}
-          protocol: ftps
-          security: loose
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          local-dir: ./deploy/
-          server-dir: ./
-          state-name: .github-actions-ftp-state.json
-          dry-run: false
-          dangerous-clean-slate: false
-          timeout: 180000
-          log-level: standard
-          exclude: |
-            **/.git*
-            **/.git*/**
+          name: mahyar-upweb-\${{ github.sha }}
+          path: deploy/
+          if-no-files-found: error
+          retention-days: 7
