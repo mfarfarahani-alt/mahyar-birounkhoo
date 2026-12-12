@@ -55,15 +55,8 @@ async function getNewsEntries(): Promise<MetadataRoute.Sitemap> {
             ? item.slug.trim()
             : String(item.id);
 
-        const lastModified = item.date
-          ? new Date(item.date.replace(/\//g, "-"))
-          : null;
-
         return {
           url: `${BASE_URL}/news/${encodeURIComponent(value)}`,
-          ...(lastModified && !Number.isNaN(lastModified.getTime())
-            ? { lastModified }
-            : {}),
           changeFrequency: "monthly" as const,
           priority: 0.6,
         };
