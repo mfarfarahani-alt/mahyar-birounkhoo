@@ -55,15 +55,8 @@ async function getNewsEntries(): Promise<MetadataRoute.Sitemap> {
             ? item.slug.trim()
             : String(item.id);
 
-        const lastModified = item.date
-          ? new Date(item.date.replace(/\//g, "-"))
-          : new Date();
-
         return {
           url: `${BASE_URL}/news/${encodeURIComponent(value)}`,
-          lastModified: Number.isNaN(lastModified.getTime())
-            ? new Date()
-            : lastModified,
           changeFrequency: "monthly" as const,
           priority: 0.6,
         };
@@ -81,105 +74,113 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticRoutes: MetadataRoute.Sitemap = [
     {
       url: BASE_URL,
-      lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 1,
     },
     {
       url: `${BASE_URL}/about`,
-      lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.7,
     },
     {
       url: `${BASE_URL}/planning`,
-      lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
       url: `${BASE_URL}/major-selection`,
-      lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
       url: `${BASE_URL}/news`,
-      lastModified: new Date(),
       changeFrequency: "daily",
       priority: 0.9,
     },
     // ---- مقالات (جدید) ----
     {
       url: `${BASE_URL}/articles`,
-      lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 0.85,
     },
     {
       url: `${BASE_URL}/articles/tarahi-barname-moshavere-hamdeli-digital`,
-      lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.9,
     },
     // ------------------------
     {
       url: `${BASE_URL}/assessments`,
-      lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.7,
     },
     {
       url: `${BASE_URL}/assessments/holland`,
-      lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.5,
     },
     {
       url: `${BASE_URL}/assessments/mbti`,
-      lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.5,
     },
     {
       url: `${BASE_URL}/assessments/strong`,
-      lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.5,
     },
     {
       url: `${BASE_URL}/percentage`,
-      lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.5,
     },
     {
       url: `${BASE_URL}/exam-archive`,
-      lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.5,
     },
     {
       url: `${BASE_URL}/magazines`,
-      lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.6,
     },
     {
       url: `${BASE_URL}/final-exam-archive`,
-      lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/magazines/comparing-children-with-others`,
+      changeFrequency: "monthly",
+      priority: 0.6,
+    },
+    {
+      url: `${BASE_URL}/magazines/how-to-talk-to-concours-student`,
+      changeFrequency: "monthly",
+      priority: 0.6,
+    },
+    {
+      url: `${BASE_URL}/magazines/parents-mistakes-konkur`,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
+      url: `${BASE_URL}/magazines/time-management`,
+      changeFrequency: "monthly",
+      priority: 0.6,
+    },
+    {
+      url: `${BASE_URL}/magazines/vasvas-motaleati`,
+      changeFrequency: "monthly",
+      priority: 0.6,
+    },
+    {
       url: `${BASE_URL}/students`,
-      lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.5,
     },
     {
       url: `${BASE_URL}/moshaver-konkur-shahre-rey`,
-      lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.8,
     },
