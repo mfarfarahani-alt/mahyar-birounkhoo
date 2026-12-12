@@ -37,9 +37,6 @@ export const metadata: Metadata = {
   creator: "مهیار بیرون‌خو",
   publisher: "مهیار بیرون‌خو",
   category: "Education",
-  alternates: {
-    canonical: "/",
-  },
   openGraph: {
     title: "مشاوره کنکور و برنامه‌ریزی تحصیلی | مهیار بیرون‌خو",
     description:
