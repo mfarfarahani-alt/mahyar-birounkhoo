@@ -13,7 +13,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: upweb-deploy-${{ github.ref }}
+  group: upweb-archive-deploy-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
