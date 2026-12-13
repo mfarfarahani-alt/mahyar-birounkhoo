@@ -3,7 +3,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, Phone } from "lucide-react";
-import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
 
 
@@ -96,15 +95,8 @@ function Counter({
   }, [end, duration]);
 
   return (
-    <motion.span
-      animate={{
-        scale: finished ? [1, 1.12, 1] : 1,
-      }}
-      transition={{
-        duration: 0.45,
-        ease: "easeOut",
-      }}
-      className={`
+    
+    className={`
         inline-block
         font-black
         tracking-tight
@@ -120,7 +112,7 @@ function Counter({
       {prefix}
       {toPersianNumber(count)}
       {suffix}
-    </motion.span>
+    </span>
   );
 }
 
@@ -153,19 +145,8 @@ export default function Hero() {
             Text
            ==================================================== */}
 
-        <motion.div
-          initial={{
-            opacity: 0,
-            x: 40,
-          }}
-          animate={{
-            opacity: 1,
-            x: 0,
-          }}
-          transition={{
-            duration: 0.7,
-          }}
-          className="text-right"
+        <div
+className="text-right"
         >
 
           {/* Badge */}
@@ -276,20 +257,8 @@ export default function Hero() {
                 Experience
                ================================================= */}
 
-            <motion.div
-              initial={{
-                opacity: 0,
-                y: 20,
-              }}
-              animate={{
-                opacity: 1,
-                y: 0,
-              }}
-              transition={{
-                delay: 0.5,
-                duration: 0.5,
-              }}
-              className="
+            <div
+className="
                 group
                 rounded-2xl
                 border
@@ -320,27 +289,15 @@ export default function Hero() {
                 سال تجربه
               </div>
 
-            </motion.div>
+            </div>
 
 
             {/* =================================================
                 Students
                ================================================= */}
 
-            <motion.div
-              initial={{
-                opacity: 0,
-                y: 20,
-              }}
-              animate={{
-                opacity: 1,
-                y: 0,
-              }}
-              transition={{
-                delay: 0.65,
-                duration: 0.5,
-              }}
-              className="
+            <div
+className="
                 group
                 rounded-2xl
                 border
@@ -371,27 +328,15 @@ export default function Hero() {
                 دانش‌آموز
               </div>
 
-            </motion.div>
+            </div>
 
 
             {/* =================================================
                 Support
                ================================================= */}
 
-            <motion.div
-              initial={{
-                opacity: 0,
-                y: 20,
-              }}
-              animate={{
-                opacity: 1,
-                y: 0,
-              }}
-              transition={{
-                delay: 0.8,
-                duration: 0.5,
-              }}
-              className="
+            <div
+className="
                 group
                 rounded-2xl
                 border
@@ -423,30 +368,19 @@ export default function Hero() {
                 پیگیری و پشتیبانی
               </div>
 
-            </motion.div>
+            </div>
 
           </div>
 
-        </motion.div>
+        </div>
 
 
         {/* ====================================================
             Brand Image
            ==================================================== */}
 
-        <motion.div
-          initial={{
-            opacity: 0,
-            scale: 0.9,
-          }}
-          animate={{
-            opacity: 1,
-            scale: 1,
-          }}
-          transition={{
-            duration: 0.8,
-          }}
-          className="relative mx-auto w-full max-w-[420px]"
+        <div
+className="relative mx-auto w-full max-w-[420px]"
         >
 
           {/* Glow */}
@@ -484,7 +418,7 @@ export default function Hero() {
 
           </div>
 
-        </motion.div>
+        </div>
 
       </div>
 
