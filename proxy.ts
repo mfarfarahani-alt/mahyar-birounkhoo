@@ -10,9 +10,10 @@ const APEX_HOST = "mahyar-bironkhu.ir";
 export function proxy(request: NextRequest) {
   // Canonicalize the public host before serving pages or static assets.
   // Prefer the forwarded host because Passenger may run Next.js behind Apache.
-  const forwardedHost = request.headers.get("x-forwarded-host");
   const hostHeader =
-    forwardedHost ?? request.headers.get("host") ?? request.nextUrl.host;
+    request.headers.get("host") ??
+    request.headers.get("x-forwarded-host") ??
+    request.nextUrl.host;
   const incomingHost = hostHeader
     .split(",")[0]
     .trim()
