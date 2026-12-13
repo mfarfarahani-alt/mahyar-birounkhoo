@@ -116,6 +116,8 @@ export default function Reservation() {
           </h2>
           <p className="mt-5 leading-8 text-slate-600">
             اطلاعات خود را وارد کنید. سپس تاریخ و ساعت مناسب خود را انتخاب کنید تا درخواست شما برای بررسی و هماهنگی ثبت شود.
+            در فرم، نام، شماره تماس، پایه تحصیلی، رشته و شهر را وارد می‌کنید و در صورت تمایل می‌توانید نوع مشاوره و بسته
+            مورد نظر را نیز مشخص کنید. پس از ثبت درخواست، هماهنگی زمان مشاوره از طریق پیام‌رسان بله به شما اطلاع داده می‌شود.
           </p>
         </div>
 
@@ -124,10 +126,10 @@ export default function Reservation() {
           className="site-form mt-12 rounded-[2rem] border border-slate-200 bg-white p-5 shadow-2xl sm:p-8"
         >
           <div className="mb-8 rounded-2xl border border-amber-200 bg-amber-50 p-5">
-            <p className="text-xl font-black text-[#0b1f3a]">اطلاعات شما</p>
-            <p className="mt-2 text-sm leading-7 text-slate-600">
+            <h3 className="text-xl font-black text-[#0b1f3a]">اطلاعات شما</h3>
+            <div className="mt-2 text-sm leading-7 text-slate-600">
               موارد ستاره‌دار برای ثبت درخواست الزامی هستند.
-            </p>
+            </div>
           </div>
 
           <div className="grid gap-5 sm:grid-cols-2">
