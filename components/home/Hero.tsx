@@ -1,9 +1,6 @@
-"use client";
-
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, Phone } from "lucide-react";
-import { useEffect, useState } from "react";
 
 
 // ============================================================
@@ -31,7 +28,6 @@ function toPersianNumber(value: number | string) {
 
 function Counter({
   end,
-  duration = 1400,
   prefix = "",
   suffix = "",
 }: {
@@ -40,75 +36,10 @@ function Counter({
   prefix?: string;
   suffix?: string;
 }) {
-  // شروع از مقدار نهایی تا در HTML اولیه (SSR و کراولرهای AI) عدد واقعی دیده شود
-  // انیمیشن فقط روی کلاینت از ۰ شروع می‌شود
-  const [count, setCount] = useState(end);
-  const [finished, setFinished] = useState(false);
-
-  useEffect(() => {
-    setCount(0); // شروع انیمیشن از صفر فقط بعد از mount
-
-    let animationFrame: number;
-    let startTime: number | null = null;
-
-    const animate = (timestamp: number) => {
-      if (!startTime) {
-        startTime = timestamp;
-      }
-
-      const elapsed = timestamp - startTime;
-
-      const progress = Math.min(
-        elapsed / duration,
-        1
-      );
-
-      // حرکت نرم‌تر در شروع و پایان
-      const easedProgress =
-        1 - Math.pow(1 - progress, 3);
-
-      const currentValue = Math.floor(
-        easedProgress * end
-      );
-
-      setCount(currentValue);
-
-      if (progress < 1) {
-        animationFrame =
-          requestAnimationFrame(animate);
-      } else {
-        setCount(end);
-        setFinished(true);
-      }
-    };
-
-    animationFrame =
-      requestAnimationFrame(animate);
-
-    return () => {
-      cancelAnimationFrame(
-        animationFrame
-      );
-    };
-  }, [end, duration]);
-
   return (
-    <span
-      className={`
-        inline-block
-        font-black
-        tracking-tight
-        transition-all
-        duration-300
-        ${
-          finished
-            ? "text-3xl text-amber-400 drop-shadow-[0_0_12px_rgba(251,191,36,0.35)]"
-            : "text-3xl text-white"
-        }
-      `}
-    >
+    <span className="inline-block text-3xl font-black tracking-tight text-amber-400 drop-shadow-[0_0_12px_rgba(251,191,36,0.35)]">
       {prefix}
-      {toPersianNumber(count)}
+      {toPersianNumber(end)}
       {suffix}
     </span>
   );
