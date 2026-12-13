@@ -16,7 +16,7 @@ command -v tar >/dev/null 2>&1 || { echo "ERROR: tar is not installed"; exit 1; 
 command -v cp >/dev/null 2>&1 || { echo "ERROR: cp is not installed"; exit 1; }
 
 # Process the newest complete release archive; older pending archives are superseded.
-ARCHIVE="$(find "$INBOX" -maxdepth 1 -type f -name 'release-*.tar.gz' -printf '%T@ %p\\n' | sort -nr | head -n 1 | cut -d' ' -f2-)"
+ARCHIVE="$(find "$INBOX" -maxdepth 1 -type f -name 'release-*.tar.gz' -printf '%T@ %p\n' | sort -nr | head -n 1 | cut -d' ' -f2-)"
 [[ -n "${ARCHIVE:-}" ]] || { echo "No pending release archive found."; exit 0; }
 RELEASE="$(basename "$ARCHIVE")"
 [[ "$(cat "$STATE_FILE" 2>/dev/null || true)" != "$RELEASE" ]] || { echo "Release already installed: $RELEASE"; exit 0; }
@@ -28,7 +28,7 @@ cleanup() { rm -rf "$STAGE"; }
 trap cleanup EXIT
 
 # Reject unsafe archive paths before extraction.
-if tar -tzf "$ARCHIVE" | grep -Eq '(^/|(^|/)\\.\\.(/|$))'; then
+if tar -tzf "$ARCHIVE" | grep -Eq '(^/|(^|/)\.\.(/|$))'; then
   echo "ERROR: unsafe path found in release archive"
   exit 1
 fi
@@ -53,12 +53,12 @@ for item in .next node_modules package.json server.js; do
 done
 
 mkdir -p "$APP_ROOT/tmp"
-printf 'Automated deployment %s\\n' "$RELEASE" > "$APP_ROOT/tmp/restart.txt"
-printf '%s\\n' "$RELEASE" > "$STATE_FILE"
+printf 'Automated deployment %s\n' "$RELEASE" > "$APP_ROOT/tmp/restart.txt"
+printf '%s\n' "$RELEASE" > "$STATE_FILE"
 mv "$ARCHIVE" "$ARCHIVE_DIR/$RELEASE"
 
 # Keep the latest two release archives for recovery.
-find "$ARCHIVE_DIR" -maxdepth 1 -type f -name 'release-*.tar.gz' -printf '%T@ %p\\n' \\
+find "$ARCHIVE_DIR" -maxdepth 1 -type f -name 'release-*.tar.gz' -printf '%T@ %p\n' \
   | sort -nr | tail -n +3 | cut -d' ' -f2- | while IFS= read -r old; do
       [[ -n "$old" ]] && rm -f -- "$old"
     done
