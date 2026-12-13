@@ -1,5 +1,3 @@
-"use client";
-
 import { Phone } from "lucide-react";
 import { WhatsAppIcon, TelegramIcon, InstagramIcon, BaleIcon } from "./SocialIcons";
 
