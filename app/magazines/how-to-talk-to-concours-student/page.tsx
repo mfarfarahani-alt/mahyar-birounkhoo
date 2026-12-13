@@ -74,13 +74,13 @@ export default function HowToTalkToConcoursStudentArticle() {
     <figure className="mb-7 overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm"><img src="/images/how-to-talk-to-concours-student.svg" alt="گفت‌وگوی حمایتگرانه والدین با فرزند کنکوری" width="1200" height="675" fetchPriority="high" className="block h-auto w-full object-cover"/><figcaption className="px-5 py-3 text-xs leading-6 text-slate-500">گفت‌وگوی همدلانه به دانش‌آموز کمک می‌کند در مسیر کنکور احساس حمایت و امنیت بیشتری داشته باشد.</figcaption></figure>
     <section className="rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
      <h2 className="text-2xl font-black text-[#14233e]">مقدمه</h2>
-     <p className="mt-4 text-sm leading-9 text-slate-700">دوران کنکور یکی از دوره‌های مهم و پراسترس زندگی بسیاری از دانش‌آموزان است. در این دوران، دانش‌آموز علاوه بر فشار درس خواندن، آزمون‌های آزمایشی، رقابت و نگرانی درباره آینده، به حمایت عاطفی خانواده نیز نیاز دارد.</p>
+     <p className="mt-4 text-sm leading-9 text-slate-700">دوران کنکور یکی از دوره‌های مهم و پراسترس زندگی بسیاری از دانش‌آموزان است. در این دوران، دانش‌آموز با فشار درس خواندن و آزمون‌های آزمایشی روبه‌رو است. او در کنار رقابت و نگرانی درباره آینده، به حمایت عاطفی خانواده نیاز دارد.</p>
      <p className="mt-3 text-sm leading-9 text-slate-600">گاهی والدین با نیت خیر و برای تشویق فرزندشان صحبت می‌کنند؛ اما بعضی جمله‌ها ممکن است ناخواسته باعث افزایش اضطراب، احساس ناکافی بودن یا کاهش انگیزه دانش‌آموز شوند. نحوه صحبت کردن والدین می‌تواند بر احساس امنیت، آرامش و انگیزه فرزندشان تأثیر بگذارد.</p>
     </section>
     <section id="why" className="mt-7 scroll-mt-24 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
      <h2 className="text-2xl font-black text-[#14233e]">چرا نحوه صحبت کردن با دانش‌آموز کنکوری اهمیت دارد؟</h2>
-     <p className="mt-4 text-sm leading-9 text-slate-600">دانش‌آموز کنکوری ممکن است با ترس از نتیجه نگرفتن، نگرانی درباره آینده تحصیلی و شغلی، مقایسه شدن با دوستان، خستگی مطالعه طولانی، ناامیدی پس از آزمون و احساس فشار برای برآورده کردن انتظارات خانواده روبه‌رو باشد.</p>
-     <p className="mt-3 text-sm leading-9 text-slate-600">در چنین شرایطی، گفت‌وگوی آرام و حمایتگرانه می‌تواند به او یادآوری کند که تنها نیست و برای ارزشمند بودن، مجبور نیست همیشه بهترین نتیجه را به دست بیاورد.</p>
+     <p className="mt-4 text-sm leading-9 text-slate-600">دانش‌آموز کنکوری ممکن است از نتیجه نگرفتن بترسد یا نگران آینده تحصیلی و شغلی خود باشد. مقایسه شدن با دوستان نیز او را تحت فشار می‌گذارد. مطالعه طولانی، ناامیدی پس از آزمون و انتظارات خانواده هم می‌توانند خسته‌کننده باشند.</p>
+     <p className="mt-3 text-sm leading-9 text-slate-600">در چنین شرایطی، گفت‌وگوی آرام و حمایتگرانه اهمیت دارد. این گفت‌وگو به دانش‌آموز یادآوری می‌کند که تنها نیست. برای ارزشمند بودن، لازم نیست همیشه بهترین نتیجه را بگیرد.</p>
     </section>
     <section id="phrases" className="mt-7 scroll-mt-24 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
      <div className="flex items-center gap-3"><HeartHandshake className="text-amber-600" size={25}/><h2 className="text-2xl font-black text-[#14233e]">۱۵ جمله‌ای که والدین بهتر است به فرزند کنکوری خود بگویند</h2></div>
@@ -104,12 +104,12 @@ export default function HowToTalkToConcoursStudentArticle() {
     <section id="counselor" className="mt-7 scroll-mt-24 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
      <h2 className="text-2xl font-black text-[#14233e]">نقش مشاور تحصیلی در بهبود ارتباط خانواده و دانش‌آموز</h2>
      <p className="mt-4 text-sm leading-9 text-slate-600">گاهی والدین و دانش‌آموز درباره برنامه درسی، میزان مطالعه، انتخاب رشته یا انتظارات تحصیلی اختلاف نظر دارند. مشاور تحصیلی می‌تواند با بررسی شرایط دانش‌آموز، تعیین اهداف واقع‌بینانه و تنظیم برنامه مناسب، به کاهش تنش‌های خانوادگی کمک کند.</p>
-     <p className="mt-3 text-sm leading-9 text-slate-600">گفت‌وگو با مشاور همچنین می‌تواند به والدین کمک کند نیازهای واقعی فرزندشان را بهتر بشناسند و به جای کنترل و فشار بیش از اندازه، نقش حمایتی مؤثرتری داشته باشند.</p>
+     <p className="mt-3 text-sm leading-9 text-slate-600">گفت‌وگو با مشاور به والدین کمک می‌کند نیازهای واقعی فرزندشان را بهتر بشناسند. آن‌ها می‌توانند به جای کنترل و فشار بیش از اندازه، حمایت مؤثرتری ارائه دهند.</p>
     </section>
     <section id="summary" className="mt-7 scroll-mt-24 rounded-3xl bg-[#14233e] p-6 text-white shadow-lg sm:p-9">
      <h2 className="text-2xl font-black text-amber-300">جمع‌بندی</h2>
-     <p className="mt-4 text-sm leading-9 text-slate-200">دوران کنکور فقط دوره‌ای برای مطالعه و شرکت در آزمون نیست؛ فرصتی برای تقویت مسئولیت‌پذیری، اعتمادبه‌نفس و مهارت مدیریت چالش‌ها نیز هست. والدین در ایجاد فضای آرام و حمایتگرانه نقش مهمی دارند. گاهی یک جمله ساده مانند «من به تلاشت افتخار می‌کنم» یا «اگر به کمک نیاز داشتی، من هستم» می‌تواند تأثیری بیشتر از ساعت‌ها نصیحت و تذکر داشته باشد.</p>
-     <p className="mt-3 text-sm font-bold leading-9 text-white">فرزند شما پیش از آنکه یک داوطلب کنکور باشد، عضوی از خانواده است که به محبت، احترام، درک شدن و حمایت نیاز دارد.</p>
+     <p className="mt-4 text-sm leading-9 text-slate-200">دوران کنکور فقط دوره‌ای برای مطالعه و شرکت در آزمون نیست؛ فرصتی برای تقویت مسئولیت‌پذیری، اعتمادبه‌نفس و مهارت مدیریت چالش‌ها نیز هست. والدین در ایجاد فضای آرام و حمایتگرانه نقش مهمی دارند. گاهی یک جمله ساده اثر زیادی دارد. مثلاً بگویید: «من به تلاشت افتخار می‌کنم» یا «اگر به کمک نیاز داشتی، من هستم». این جملات از ساعت‌ها نصیحت مؤثرترند.</p>
+     <p className="mt-3 text-sm font-bold leading-9 text-white">فرزند شما پیش از هر چیز عضو خانواده است. او به محبت، احترام، درک شدن و حمایت نیاز دارد.</p>
     </section>
     <p className="mt-6 rounded-2xl border border-amber-100 bg-amber-50/70 p-5 text-xs leading-7 text-slate-600">این مقاله محتوایی آموزشی و عمومی است و جایگزین مشاوره تخصصی خانواده یا خدمات سلامت روان نیست.</p>
    </article>
