@@ -49,7 +49,7 @@ export default function ZarayebEmtehanatNahayiArticle() {
         <article className="rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
           <p className="text-base leading-9 text-slate-700">🎓 ضرایب دروس امتحانات نهایی؛ مسیر هوشمندانه برای موفقیت</p>
           <p className="mt-4 text-sm leading-9 text-slate-700">یکی از مهم‌ترین قدم‌ها برای موفقیت در کنکور، شناخت دقیق ضرایب امتحانات نهایی است.</p>
-          <p className="mt-3 text-sm leading-9 text-slate-700">دانستن اینکه هر درس چه ضریبی دارد، به شما کمک می‌کند برنامه‌ریزی دقیق‌تری داشته باشید و زمان مطالعه خود را هوشمندانه‌تر مدیریت کنید.</p>
+          <p className="mt-3 text-sm leading-9 text-slate-700">شناخت ضریب هر درس به برنامه‌ریزی دقیق‌تر کمک می‌کند. با این آگاهی، زمان مطالعه خود را هوشمندانه‌تر مدیریت می‌کنید.</p>
 
           <section className="mt-8">
             <h2 className="text-xl font-black leading-9 text-[#14233e]">📚 در این جدول، ضرایب دروس رشته‌های زیر را بررسی می‌کنیم:</h2>
