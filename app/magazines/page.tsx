@@ -39,7 +39,7 @@ export default function MagazinesPage() {
             <p className="text-sm font-bold text-amber-700">تازه‌ترین مطالب</p>
             <h2 className="mt-1 text-2xl font-black text-[#14233e]">از مجله مهیار بخوانید</h2>
           </div>
-          <span className="rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-slate-500">۵ مقاله منتشرشده</span>
+          <span className="rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-slate-500">۶ مقاله منتشرشده</span>
         </div>
 
         <Link
@@ -85,6 +85,38 @@ export default function MagazinesPage() {
             </h2>
             <p className="mt-3 text-sm leading-8 text-slate-600">
               مقایسه، کنترل بیش از حد و نگرانی درباره رتبه چگونه بر دانش‌آموز اثر می‌گذارد؟ با ۱۰ رفتار رایج و راه‌های حمایت مؤثر و بدون فشار آشنا شوید.
+            </p>
+            <span className="mt-6 inline-flex items-center gap-2 text-sm font-black text-amber-700">
+              مطالعه مقاله <ArrowLeft size={17} className="transition group-hover:-translate-x-1"/>
+            </span>
+          </div>
+        </Link>
+
+
+        <Link
+          href="/magazines/rumination"
+          className="group mt-6 grid overflow-hidden rounded-[1.75rem] border border-slate-100 bg-white shadow-lg shadow-slate-200/50 transition duration-300 hover:-translate-y-1 hover:shadow-xl md:grid-cols-[0.9fr_1.1fr]"
+        >
+          <div className="relative flex min-h-64 items-center justify-center overflow-hidden bg-gradient-to-br from-[#101d35] via-[#213a60] to-[#345477] p-8">
+            <div className="absolute -right-12 -top-12 h-48 w-48 rounded-full border border-white/10" />
+            <div className="absolute -bottom-20 -left-8 h-56 w-56 rounded-full border border-amber-300/15" />
+            <div className="relative z-10 flex h-full min-h-48 w-full max-w-[420px] flex-col items-center justify-center rounded-2xl border border-white/15 bg-[#172b4c]/80 p-6 text-center shadow-2xl">
+              <span className="text-5xl font-black text-amber-300">Rumination</span>
+              <span className="mt-4 text-xl font-black leading-9 text-white">نشخوار فکری</span>
+              <span className="mt-2 text-sm leading-7 text-slate-200">مدیریت افکار تکرارشونده</span>
+            </div>
+            <span className="absolute bottom-5 right-5 rounded-full bg-white/10 px-3 py-1.5 text-xs font-bold text-amber-200 backdrop-blur">روان‌شناسی و مهارت‌های مطالعه</span>
+          </div>
+          <div className="flex flex-col justify-center p-6 sm:p-9">
+            <div className="flex flex-wrap items-center gap-3 text-xs font-bold text-slate-400">
+              <span className="rounded-full bg-amber-50 px-3 py-1.5 text-amber-800">سلامت روان و تمرکز</span>
+              <span className="inline-flex items-center gap-1"><Clock3 size={14}/> ۱۰ دقیقه مطالعه</span>
+            </div>
+            <h2 className="mt-4 text-2xl font-black leading-[1.7] text-[#14233e] transition group-hover:text-amber-700 sm:text-3xl">
+              نشخوار فکری چیست؟ راهکارهای مؤثر برای مدیریت افکار تکرارشونده
+            </h2>
+            <p className="mt-3 text-sm leading-8 text-slate-600">
+              نشخوار فکری چگونه تمرکز و درس خواندن را تحت تأثیر قرار می‌دهد؟ با نشانه‌ها، علت‌ها و ۱۰ راهکار کاربردی برای مدیریت افکار تکرارشونده آشنا شوید.
             </p>
             <span className="mt-6 inline-flex items-center gap-2 text-sm font-black text-amber-700">
               مطالعه مقاله <ArrowLeft size={17} className="transition group-hover:-translate-x-1"/>
