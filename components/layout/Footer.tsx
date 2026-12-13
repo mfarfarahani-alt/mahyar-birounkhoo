@@ -53,14 +53,14 @@ export default function Footer() {
                 </div>
               </div>
             </div>
-            <p className="mt-4 text-sm leading-7 text-slate-400">
+            <div className="mt-4 text-sm leading-7 text-slate-400">
               برنامه‌ریزی شخصی، تحلیل آزمون و همراهی مستمر تا رسیدن به هدف کنکور.
-            </p>
+            </div>
           </div>
 
           {/* Links */}
           <div>
-            <p className="text-sm font-black text-white">دسترسی سریع</p>
+            <h3 className="text-sm font-black text-white">دسترسی سریع</h3>
             <ul className="mt-4 grid grid-cols-2 gap-2">
               {links.map((item) => (
                 <li key={item.href + item.title}>
@@ -77,7 +77,7 @@ export default function Footer() {
 
           {/* Contact + Email */}
           <div>
-            <p className="text-sm font-black text-white">تماس</p>
+            <h3 className="text-sm font-black text-white">تماس</h3>
             <a
               href="tel:+989380851505"
               dir="ltr"
@@ -94,11 +94,11 @@ export default function Footer() {
               <Mail size={16} className="shrink-0 text-amber-400" />
               <span className="break-all">Mahyar.Biroonkhu@gmail.com</span>
             </a>
-            <p className="mt-3 text-xs leading-6 text-slate-500">
+            <div className="mt-3 text-xs leading-6 text-slate-500">
               پاسخ‌گویی در ساعات کاری — رزرو آنلاین در هر ساعت از شبانه‌روز
-            </p>
+            </div>
 
-            <p className="mt-6 text-sm font-black text-white">آدرس</p>
+            <h3 className="mt-6 text-sm font-black text-white">آدرس</h3>
             <ul className="mt-3 space-y-3">
               <li className="flex items-start gap-2 text-sm leading-6 text-slate-400">
                 <MapPin size={16} className="mt-0.5 shrink-0 text-amber-400" />
@@ -117,7 +117,7 @@ export default function Footer() {
 
           {/* Social */}
           <div>
-            <p className="text-sm font-black text-white">شبکه‌های اجتماعی</p>
+            <h3 className="text-sm font-black text-white">شبکه‌های اجتماعی</h3>
             <div className="mt-4 flex flex-wrap gap-2">
               <a
                 href="https://wa.me/989380851505"
@@ -160,10 +160,10 @@ export default function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-center sm:flex-row sm:text-right">
-          <p className="text-xs text-slate-500">
+          <div className="text-xs text-slate-500">
             © {new Date().getFullYear()} مهیار بیرون‌خو — تمامی حقوق محفوظ است.
-          </p>
-          <p className="text-xs text-slate-600">مشاوره تخصصی کنکور و هدایت تحصیلی</p>
+          </div>
+          <div className="text-xs text-slate-600">مشاوره تخصصی کنکور و هدایت تحصیلی</div>
         </div>
       </div>
     </footer>
