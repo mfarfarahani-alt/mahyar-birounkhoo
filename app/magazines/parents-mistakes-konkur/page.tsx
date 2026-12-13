@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     description: "چطور بدون فشار آوردن، حامی فرزند کنکوری خود باشیم؟ ۱۰ رفتار رایج و جایگزین‌های سازنده آن‌ها.",
     url: "/magazines/parents-mistakes-konkur",
     type: "article",
-    images: [{ url: "/images/parents-mistakes-konkur.jpg", width: 1536, height: 1024, alt: "حمایت والدین از دانش‌آموز کنکوری و کاهش فشار روانی" }],
+    images: [{ url: "/images/parents-mistakes-konkur.png", width: 1536, height: 1024, alt: "حمایت والدین از دانش‌آموز کنکوری و کاهش فشار روانی" }],
   },
 };
 
@@ -85,7 +85,7 @@ export default function ParentsMistakesArticle() {
       <div className="mx-auto grid max-w-5xl gap-8 px-5 pt-8 sm:px-8 lg:grid-cols-[minmax(0,1fr)_250px] lg:gap-10">
         <article className="min-w-0">
           <figure className="mb-7 overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm">
-            <img src="/images/parents-mistakes-konkur.jpg" alt="فشار روانی والدین بر دانش‌آموز کنکوری و اهمیت حمایت خانواده" width="1536" height="1024" fetchPriority="high" className="block h-auto max-h-[520px] w-full object-cover"/>
+            <img src="/images/parents-mistakes-konkur.png" alt="فشار روانی والدین بر دانش‌آموز کنکوری و اهمیت حمایت خانواده" width="1536" height="1024" fetchPriority="high" className="block h-auto max-h-[520px] w-full object-cover"/>
             <figcaption className="px-5 py-3 text-xs leading-6 text-slate-500">حمایت عاطفی خانواده، در کنار برنامه‌ریزی و آموزش، بخش مهمی از تجربه سالم دوران کنکور است.</figcaption>
           </figure>
 
@@ -138,7 +138,7 @@ export default function ParentsMistakesArticle() {
 
         <aside className="h-fit lg:sticky lg:top-28">
           <div className="rounded-3xl border border-slate-100 bg-white p-5 shadow-sm"><div className="flex items-center gap-2 text-[#14233e]"><BookOpen size={19}/><h2 className="font-black">فهرست مقاله</h2></div><nav className="mt-4 space-y-1 text-sm">{toc.map(([id, label]) => <a key={id} href={`#${id}`} className="block rounded-xl px-3 py-2.5 text-slate-600 transition hover:bg-amber-50 hover:text-amber-800">{label}</a>)}</nav></div>
-          <div className="mt-4 overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm"><img src="/images/parents-mistakes-konkur.jpg" alt="حمایت خانواده از دانش‌آموز کنکوری" width="768" height="512" className="block h-auto w-full"/><div className="p-4"><p className="font-black text-[#14233e]">حمایت خانواده در دوران کنکور</p><p className="mt-2 text-sm leading-7 text-slate-600">محبت، احترام و گفت‌وگوی آرام می‌تواند فضای خانه را برای دانش‌آموز امن‌تر کند.</p></div></div>
+          <div className="mt-4 overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm"><img src="/images/parents-mistakes-konkur.png" alt="حمایت خانواده از دانش‌آموز کنکوری" width="768" height="512" className="block h-auto w-full"/><div className="p-4"><p className="font-black text-[#14233e]">حمایت خانواده در دوران کنکور</p><p className="mt-2 text-sm leading-7 text-slate-600">محبت، احترام و گفت‌وگوی آرام می‌تواند فضای خانه را برای دانش‌آموز امن‌تر کند.</p></div></div>
         </aside>
       </div>
     </main>
