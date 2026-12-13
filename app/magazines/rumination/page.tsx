@@ -12,6 +12,7 @@ export const metadata: Metadata = {
     description: "با مفهوم نشخوار فکری، دلایل شکل‌گیری آن و راهکارهای مدیریت افکار تکرارشونده آشنا شوید.",
     url: "/magazines/rumination",
     type: "article",
+    images: ["/images/rumination-study.svg"],
   },
 };
 
@@ -85,6 +86,10 @@ export default function RuminationArticle() {
           <div className="mt-8 flex items-center gap-3"><div className="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-400/15 text-amber-300"><GraduationCap size={23}/></div><div><p className="text-sm font-extrabold">مجله آموزشی مهیار بیرون‌خو</p><p className="mt-1 text-xs text-slate-400">راهنمای سلامت روان و مهارت‌های تحصیلی</p></div></div>
         </div>
       </header>
+
+      <div className="relative mx-auto -mt-6 max-w-5xl px-5 sm:px-8">
+        <img src="/images/rumination-study.svg" alt="تصویر مفهومی نشخوار فکری و افکار تکرارشونده هنگام مطالعه" width="1200" height="675" className="h-auto w-full rounded-3xl object-cover shadow-xl ring-1 ring-slate-200" />
+      </div>
 
       <div className="mx-auto grid max-w-5xl gap-8 px-5 pt-8 sm:px-8 lg:grid-cols-[minmax(0,1fr)_250px] lg:gap-10">
         <article className="min-w-0">
