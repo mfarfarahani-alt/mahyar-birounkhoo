@@ -44,10 +44,8 @@ function Counter({
   // انیمیشن فقط روی کلاینت از ۰ شروع می‌شود
   const [count, setCount] = useState(end);
   const [finished, setFinished] = useState(false);
-  const [hasMounted, setHasMounted] = useState(false);
 
   useEffect(() => {
-    setHasMounted(true);
     setCount(0); // شروع انیمیشن از صفر فقط بعد از mount
 
     let animationFrame: number;
