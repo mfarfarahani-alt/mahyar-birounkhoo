@@ -3097,7 +3097,7 @@ export default function FinalExamArchiveClient() {
         <div className="text-center">
           <span className="inline-flex items-center gap-2 rounded-full bg-amber-50 px-5 py-2 text-sm font-bold text-amber-700"><BookOpen size={16} />ابزار کنکور</span>
           <h1 className="mt-5 text-3xl font-black leading-tight text-slate-900 sm:text-4xl">آرشیو سوالات امتحانات نهایی</h1>
-          <p className="mx-auto mt-4 max-w-2xl text-sm leading-8 text-slate-600 sm:text-base">سوالات امتحانات نهایی پایه‌های یازدهم و دوازدهم را بر اساس درس و سال امتحانی انتخاب و فایل PDF را دریافت کنید.</p>
+          <p className="mx-auto mt-4 max-w-2xl text-sm leading-8 text-slate-600 sm:text-base">سوالات امتحانات نهایی پایه‌های یازدهم و دوازدهم را انتخاب کنید. درس و سال امتحانی را مشخص کنید. سپس فایل PDF را دریافت کنید.</p>
         </div>
 
         <div className="mt-10 grid grid-cols-2 gap-3 sm:gap-5">
