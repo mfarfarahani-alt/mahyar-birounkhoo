@@ -138,8 +138,10 @@ export default function Reviews() {
             تجربه دانش‌آموزان و خانواده‌ها
           </h2>
           <p className="mt-4 leading-8 text-slate-600">
-            اگر از خدمات مشاوره استفاده کرده‌اید، تجربه خود را با ما و سایر
-            دانش‌آموزان به اشتراک بگذارید.
+            اگر از خدمات مشاوره استفاده کرده‌اید، تجربه خود را با ما و سایر دانش‌آموزان به اشتراک بگذارید.
+            بازخورد شما می‌تواند به خانواده‌ها و داوطلبانی که در حال بررسی خدمات مشاوره هستند کمک کند تا با فضای همکاری
+            و تجربه مراجعان آشنا شوند. لطفاً هنگام نوشتن نظر، نکته‌های مشخصی از روند مشاوره، برنامه‌ریزی یا پیگیری را
+            بیان کنید و از درج اطلاعات خصوصی خودداری کنید.
           </p>
         </div>
 
@@ -160,10 +162,10 @@ export default function Reviews() {
                 <h3 className="mt-4 text-lg font-black text-slate-800">
                   هنوز نظری منتشر نشده است
                 </h3>
-                <p className="mt-2 text-sm leading-7 text-slate-500">
+                <div className="mt-2 text-sm leading-7 text-slate-500">
                   اولین تجربه خود را ثبت کنید تا پس از تأیید مدیریت در این بخش
                   نمایش داده شود.
-                </p>
+                </div>
               </div>
             ) : (
               <div className="space-y-3">
@@ -184,9 +186,9 @@ export default function Reviews() {
                             </span>
                           )}
                         </div>
-                        <p className="mt-2 line-clamp-2 text-sm leading-7 text-slate-600">
+                        <blockquote className="mt-2 line-clamp-2 text-sm leading-7 text-slate-600">
                           «{item.review}»
-                        </p>
+                        </blockquote>
                       </div>
                       <div
                         className="flex shrink-0 items-center gap-0.5 text-amber-500"
@@ -231,12 +233,12 @@ export default function Reviews() {
             onSubmit={submitReview}
             className="rounded-[2rem] border border-slate-200 bg-slate-50 p-6 shadow-sm sm:p-8"
           >
-            <p className="text-xl font-black text-[#0b1f3a]">
+            <h3 className="text-xl font-black text-[#0b1f3a]">
               نظر خود را ثبت کنید
-            </p>
-            <p className="mt-2 text-sm leading-7 text-slate-500">
+            </h3>
+            <div className="mt-2 text-sm leading-7 text-slate-500">
               نظرات قبل از انتشار توسط مدیریت بررسی می‌شوند.
-            </p>
+            </div>
 
             <label className="mt-6 block text-sm font-bold text-slate-700">
               نام و نام خانوادگی *
