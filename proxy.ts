@@ -4,7 +4,29 @@ const COOKIE_NAME = "admin_session";
 const ADMIN_SESSION_TOKEN =
   process.env.ADMIN_SESSION_TOKEN || "mahyar-admin-session-v1";
 
+const CANONICAL_HOST = "www.mahyar-bironkhu.ir";
+const APEX_HOST = "mahyar-bironkhu.ir";
+
 export function proxy(request: NextRequest) {
+  // Canonicalize the public host before serving pages or static assets.
+  // Prefer the forwarded host because Passenger may run Next.js behind Apache.
+  const forwardedHost = request.headers.get("x-forwarded-host");
+  const hostHeader =
+    forwardedHost ?? request.headers.get("host") ?? request.nextUrl.host;
+  const incomingHost = hostHeader
+    .split(",")[0]
+    .trim()
+    .replace(/:\d+$/, "")
+    .toLowerCase();
+
+  if (incomingHost === APEX_HOST) {
+    const canonicalUrl = request.nextUrl.clone();
+    canonicalUrl.protocol = "https:";
+    canonicalUrl.hostname = CANONICAL_HOST;
+    canonicalUrl.port = "";
+    return NextResponse.redirect(canonicalUrl, 308);
+  }
+
   const { pathname } = request.nextUrl;
 
   // فقط مسیرهای ادمین (به جز صفحه ورود و API لاگین/لاگ‌اوت)
@@ -44,5 +66,5 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/admin/:path*", "/api/admin/:path*"],
+  matcher: ["/:path*"],
 };
