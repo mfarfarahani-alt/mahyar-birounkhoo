@@ -96,7 +96,7 @@ export default function RuminationArticle() {
           <section className="rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
             <h2 className="text-2xl font-black text-[#14233e]">مقدمه</h2>
             <p className="mt-4 text-sm leading-9 text-slate-700">آیا تا به حال پیش آمده است که یک اتفاق ناخوشایند را بارها در ذهن خود مرور کنید؟ یا درباره یک اشتباه گذشته آن‌قدر فکر کنید که نتوانید روی کارهای روزمره و درس‌هایتان تمرکز کنید؟</p>
-            <p className="mt-3 text-sm leading-9 text-slate-600">این حالت ممکن است نشانه‌ای از نشخوار فکری باشد؛ الگویی از تفکر که در آن ذهن بارها به موضوعات، نگرانی‌ها یا اتفاقات ناخوشایند بازمی‌گردد، بدون اینکه به نتیجه یا راه‌حل مشخصی برسد.</p>
+            <p className="mt-3 text-sm leading-9 text-slate-600">این حالت ممکن است نشانه‌ای از نشخوار فکری باشد؛ نشخوار فکری، الگویی از تفکر است. در این حالت، ذهن بارها به موضوعات، نگرانی‌ها یا اتفاقات ناخوشایند بازمی‌گردد و به نتیجه مشخصی نمی‌رسد.</p>
             <p className="mt-3 text-sm leading-9 text-slate-600">نشخوار فکری می‌تواند تمرکز، کیفیت خواب، آرامش روانی و عملکرد تحصیلی را تحت تأثیر قرار دهد. در این مقاله با مفهوم نشخوار فکری، دلایل شکل‌گیری آن و راهکارهای مدیریت این افکار آشنا می‌شویم.</p>
           </section>
 
@@ -136,10 +136,10 @@ export default function RuminationArticle() {
 
           <section id="study" className="mt-7 scroll-mt-24 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
             <h2 className="text-2xl font-black text-[#14233e]">تأثیر نشخوار فکری بر درس خواندن و تمرکز</h2>
-            <p className="mt-4 text-sm leading-9 text-slate-600">نشخوار فکری می‌تواند روند مطالعه را دشوار کند. وقتی بخش زیادی از توجه ذهنی صرف مرور اتفاقات گذشته یا نگرانی درباره آینده می‌شود، تمرکز بر مطالب درسی کاهش پیدا می‌کند.</p>
+            <p className="mt-4 text-sm leading-9 text-slate-600">نشخوار فکری می‌تواند روند مطالعه را دشوار کند. وقتی بخش زیادی از توجه ذهنی صرف مرور گذشته یا نگرانی درباره آینده شود، تمرکز بر مطالب درسی کاهش می‌یابد.</p>
             <p className="mt-3 text-sm leading-9 text-slate-600">برخی از پیامدهای احتمالی آن در دوران تحصیل عبارت‌اند از:</p>
             <ul className="mt-3 list-disc space-y-2 pr-6 text-sm leading-8 text-slate-700"><li>کاهش تمرکز هنگام مطالعه</li><li>طولانی شدن زمان انجام تکالیف</li><li>دشواری در به خاطر سپردن مطالب</li><li>کاهش انگیزه برای شروع مطالعه</li><li>نگرانی بیش از حد درباره نتیجه امتحانات</li><li>احساس خستگی ذهنی پس از مطالعه</li></ul>
-            <p className="mt-3 text-sm leading-9 text-slate-600">برای مثال، ممکن است دانش‌آموز هنگام خواندن یک درس، مدام به نتیجه امتحان قبلی فکر کند و نتواند توجه خود را به مطلب فعلی برگرداند.</p>
+            <p className="mt-3 text-sm leading-9 text-slate-600">برای مثال، دانش‌آموز هنگام خواندن درس، ممکن است مدام به نتیجه امتحان قبلی فکر کند. در این شرایط، توجه او از مطلب فعلی منحرف می‌شود.</p>
           </section>
 
           <section id="strategies" className="mt-7 scroll-mt-24 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
@@ -158,15 +158,15 @@ export default function RuminationArticle() {
 
           <section id="help" className="mt-7 scroll-mt-24 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
             <h2 className="text-2xl font-black text-[#14233e]">چه زمانی باید برای نشخوار فکری از مشاور کمک بگیریم؟</h2>
-            <p className="mt-4 text-sm leading-9 text-slate-600">اگر افکار تکرارشونده به شکل مداوم ادامه پیدا کنند و باعث اختلال در عملکرد تحصیلی، روابط اجتماعی، خواب یا آرامش روزانه شوند، بهتر است از روان‌شناس یا مشاور متخصص کمک بگیرید.</p>
+            <p className="mt-4 text-sm leading-9 text-slate-600">اگر افکار تکرارشونده ادامه پیدا کنند، ممکن است عملکرد تحصیلی، روابط اجتماعی، خواب یا آرامش روزانه را مختل کنند. در این شرایط، از روان‌شناس یا مشاور متخصص کمک بگیرید.</p>
             <p className="mt-3 text-sm leading-9 text-slate-600">متخصص می‌تواند با بررسی شرایط فرد، به شناسایی عوامل زمینه‌ای کمک کند و روش‌های مناسب مدیریت افکار را آموزش دهد.</p>
           </section>
 
           <section id="summary" className="mt-7 scroll-mt-24 rounded-3xl bg-[#14233e] p-6 text-white shadow-lg sm:p-9">
             <h2 className="text-2xl font-black text-amber-300">جمع‌بندی</h2>
             <p className="mt-4 text-sm leading-9 text-slate-200">نشخوار فکری به معنای درگیری مکرر ذهن با افکار و نگرانی‌هایی است که معمولاً به نتیجه مشخصی نمی‌رسند. این الگوی فکری می‌تواند تمرکز، آرامش و عملکرد تحصیلی را تحت تأثیر قرار دهد.</p>
-            <p className="mt-3 text-sm leading-9 text-slate-200">شناسایی افکار تکرارشونده، نوشتن نگرانی‌ها، توجه به زمان حال، داشتن برنامه متعادل و کمک گرفتن از افراد متخصص از جمله راهکارهایی هستند که می‌توانند در مدیریت نشخوار فکری مؤثر باشند.</p>
-            <p className="mt-3 text-sm leading-9 text-slate-200">قرار نیست همیشه بتوانیم جلوی ظاهر شدن افکار ناخوشایند را بگیریم؛ اما می‌توانیم به‌تدریج یاد بگیریم که چگونه بدون درگیر شدن طولانی‌مدت با آن‌ها، مسیر زندگی و فعالیت‌های روزانه خود را ادامه دهیم.</p>
+            <p className="mt-3 text-sm leading-9 text-slate-200">برای مدیریت نشخوار فکری، افکار تکرارشونده را شناسایی کنید و نگرانی‌ها را بنویسید. توجه به زمان حال و داشتن برنامه متعادل نیز کمک‌کننده است. در صورت نیاز، از افراد متخصص کمک بگیرید.</p>
+            <p className="mt-3 text-sm leading-9 text-slate-200">قرار نیست همیشه بتوانیم جلوی ظاهر شدن افکار ناخوشایند را بگیریم؛ بااین‌حال، می‌توانیم به‌تدریج شیوه مواجهه با این افکار را یاد بگیریم. بدون درگیری طولانی، مسیر زندگی و فعالیت‌های روزانه خود را ادامه دهیم.</p>
           </section>
           <p className="mt-5 text-xs leading-7 text-slate-500">توجه: این مقاله محتوایی آموزشی و عمومی است و جایگزین ارزیابی، تشخیص یا درمان تخصصی نیست.</p>
           <Link href="/magazines" className="mt-7 inline-flex items-center gap-2 rounded-xl bg-[#14233e] px-5 py-3 text-sm font-bold text-white transition hover:bg-amber-700"><ArrowRight size={17}/> بازگشت به مجلات</Link>
