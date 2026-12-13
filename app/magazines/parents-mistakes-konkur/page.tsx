@@ -77,7 +77,7 @@ export default function ParentsMistakesArticle() {
             <span className="inline-flex items-center gap-1"><Clock3 size={14}/> ۱۰ دقیقه مطالعه</span>
           </div>
           <h1 className="mt-5 max-w-4xl text-3xl font-black leading-[1.7] sm:text-5xl sm:leading-[1.55]">۱۰ اشتباه والدین که ناخواسته به دانش‌آموز کنکوری فشار وارد می‌کند</h1>
-          <p className="mt-5 max-w-3xl text-sm leading-8 text-slate-300 sm:text-base">چگونه بدون فشار آوردن، در حساس‌ترین دوره تحصیلی کنار فرزندمان باشیم و به جای اضطراب، احساس امنیت و انگیزه را تقویت کنیم؟</p>
+          <p className="mt-5 max-w-3xl text-sm leading-8 text-slate-300 sm:text-base">چگونه در حساس‌ترین دوره تحصیلی کنار فرزندمان باشیم؟ چگونه بدون فشار آوردن، احساس امنیت و انگیزه را تقویت کنیم؟</p>
           <div className="mt-8 flex items-center gap-3"><div className="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-400/15 text-amber-300"><GraduationCap size={23}/></div><div><p className="text-sm font-extrabold">مجله آموزشی مهیار بیرون‌خو</p><p className="mt-1 text-xs text-slate-400">راهنمای خانواده و موفقیت تحصیلی</p></div></div>
         </div>
       </header>
@@ -91,9 +91,9 @@ export default function ParentsMistakesArticle() {
 
           <section className="rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
             <h2 className="text-2xl font-black text-[#14233e]">مقدمه</h2>
-            <p className="mt-4 text-sm leading-9 text-slate-700">دوران کنکور یکی از حساس‌ترین دوره‌های تحصیلی دانش‌آموزان است. در این دوران، فرزندان علاوه بر تلاش برای یادگیری و آمادگی در آزمون، با نگرانی‌هایی درباره آینده، نتیجه کنکور، انتخاب رشته و انتظارات اطرافیان روبه‌رو هستند.</p>
-            <p className="mt-3 text-sm leading-9 text-slate-600">در چنین شرایطی، خانواده می‌تواند یکی از مهم‌ترین منابع حمایت و آرامش دانش‌آموز باشد. با این حال، گاهی والدین با وجود نیت خیر و علاقه فراوان به فرزندشان، رفتارهایی انجام می‌دهند که ناخواسته فشار روانی او را افزایش می‌دهد.</p>
-            <p className="mt-3 text-sm leading-9 text-slate-600">برای مثال، مقایسه کردن فرزند با دیگران، پرسیدن مداوم درباره ساعت مطالعه یا تأکید بیش از حد بر رتبه کنکور ممکن است باعث افزایش نگرانی و کاهش انگیزه دانش‌آموز شود. در این مقاله با ۱۰ اشتباه رایج والدین و روش‌های جایگزین آشنا می‌شویم.</p>
+            <p className="mt-4 text-sm leading-9 text-slate-700">دوران کنکور یکی از حساس‌ترین دوره‌های تحصیلی دانش‌آموزان است. در این دوران، فرزندان برای یادگیری و آمادگی در آزمون تلاش می‌کنند. آن‌ها درباره آینده، نتیجه کنکور، انتخاب رشته و انتظارات اطرافیان نیز نگرانی دارند.</p>
+            <p className="mt-3 text-sm leading-9 text-slate-600">در چنین شرایطی، خانواده می‌تواند یکی از مهم‌ترین منابع حمایت و آرامش دانش‌آموز باشد. با این حال، گاهی والدین با نیت خیر و علاقه فراوان رفتارهایی انجام می‌دهند. این رفتارها ممکن است ناخواسته فشار روانی فرزندشان را افزایش دهد.</p>
+            <p className="mt-3 text-sm leading-9 text-slate-600">مقایسه فرزند با دیگران ممکن است نگران‌کننده باشد. پرسیدن مداوم درباره ساعت مطالعه یا تأکید زیاد بر رتبه کنکور نیز انگیزه دانش‌آموز را کاهش می‌دهد. در این مقاله با ۱۰ اشتباه رایج والدین و روش‌های جایگزین آشنا می‌شویم.</p>
           </section>
 
           <section id="mistakes" className="mt-7 scroll-mt-24 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
@@ -122,14 +122,14 @@ export default function ParentsMistakesArticle() {
 
           <section id="counselor" className="mt-7 scroll-mt-24 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
             <h2 className="text-2xl font-black text-[#14233e]">نقش مشاور در بهبود رابطه والدین و دانش‌آموز کنکوری</h2>
-            <p className="mt-4 text-sm leading-9 text-slate-600">مشاور می‌تواند به خانواده کمک کند تا شرایط تحصیلی و روانی دانش‌آموز را بهتر درک کنند و شیوه‌های مؤثرتری برای حمایت از او به کار بگیرند. برخی از زمینه‌های کمک مشاور عبارت‌اند از:</p>
+            <p className="mt-4 text-sm leading-9 text-slate-600">مشاور به خانواده کمک می‌کند شرایط تحصیلی و روانی دانش‌آموز را بهتر درک کنند. سپس می‌توانند شیوه‌های مؤثرتری برای حمایت از او به کار بگیرند. برخی از زمینه‌های کمک مشاور عبارت‌اند از:</p>
             <ul className="mt-4 space-y-3">{counselor.map(x => <li key={x} className="flex gap-2 text-sm leading-8 text-slate-700"><CheckCircle2 className="mt-1 shrink-0 text-emerald-600" size={18}/>{x}</li>)}</ul>
             <p className="mt-4 text-sm leading-8 text-slate-600">در صورت وجود مشکلات جدی عاطفی یا روان‌شناختی، مراجعه به روان‌شناس یا متخصص سلامت روان نیز ضروری است.</p>
           </section>
 
           <section id="summary" className="mt-7 scroll-mt-24 rounded-3xl bg-[#14233e] p-6 text-white shadow-lg sm:p-9">
             <h2 className="text-2xl font-black text-amber-300">جمع‌بندی</h2>
-            <p className="mt-4 text-sm leading-9 text-slate-200">والدین نقش مهمی در تجربه دانش‌آموز از دوران کنکور دارند. گاهی رفتارهایی که با هدف کمک و تشویق انجام می‌شوند، ممکن است ناخواسته باعث افزایش فشار روانی و کاهش انگیزه فرزند شوند. مقایسه کردن، کنترل افراطی، سرزنش، ایجاد ترس درباره آینده و مشروط کردن محبت به نتیجه آزمون از جمله اشتباهاتی هستند که بهتر است والدین از آن‌ها پرهیز کنند.</p>
+            <p className="mt-4 text-sm leading-9 text-slate-200">والدین نقش مهمی در تجربه دانش‌آموز از دوران کنکور دارند. گاهی رفتارهای والدین با هدف کمک و تشویق انجام می‌شوند. بااین‌حال، این رفتارها ممکن است فشار روانی را افزایش دهند و انگیزه فرزند را کاهش دهند. مقایسه کردن، کنترل افراطی و سرزنش از اشتباهات رایج هستند. ایجاد ترس درباره آینده و مشروط کردن محبت به نتیجه آزمون نیز آسیب‌زاست. والدین بهتر است از این رفتارها پرهیز کنند.</p>
             <p className="mt-3 text-sm leading-9 text-slate-200">به یاد داشته باشید که فرزند شما در دوران کنکور فقط به برنامه‌ریزی و امکانات آموزشی نیاز ندارد؛ بلکه به حمایت عاطفی، اعتماد، احترام و احساس امنیت نیز احتیاج دارد. گاهی بهترین کاری که والدین می‌توانند برای موفقیت فرزندشان انجام دهند، کمتر فشار آوردن و بیشتر درک کردن اوست.</p>
           </section>
           <p className="mt-5 text-xs leading-7 text-slate-500">این مقاله محتوایی آموزشی و عمومی است و جایگزین مشاوره تخصصی خانواده یا خدمات سلامت روان نیست.</p>
