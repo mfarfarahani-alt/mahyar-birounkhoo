@@ -62,6 +62,8 @@ jobs:
 
           # One compressed file replaces thousands of individual FTPS transfers.
           tar -czf "release-upload/release-$GITHUB_SHA.tar.gz" -C deploy .
+          gzip -t "release-upload/release-$GITHUB_SHA.tar.gz"
+          tar -tzf "release-upload/release-$GITHUB_SHA.tar.gz" > /dev/null
           cp scripts/upweb-deploy-worker.sh release-upload/scripts/
 
           echo "Compressed release:"
