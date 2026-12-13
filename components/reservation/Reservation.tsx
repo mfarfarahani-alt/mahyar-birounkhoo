@@ -1,8 +1,19 @@
 "use client";
 
 import { useState } from "react";
+import dynamic from "next/dynamic";
 import { Phone, CheckCircle, Send, CalendarDays, Clock } from "lucide-react";
-import DatePicker from "react-multi-date-picker";
+const DatePicker = dynamic(() => import("react-multi-date-picker"), {
+  ssr: false,
+  loading: () => (
+    <input
+      className="site-datepicker-input"
+      placeholder="در حال بارگذاری تقویم..."
+      disabled
+      aria-label="در حال بارگذاری تقویم"
+    />
+  ),
+});
 import persian from "react-date-object/calendars/persian";
 import persian_fa from "react-date-object/locales/persian_fa";
 
@@ -27,6 +38,7 @@ const packages = [
 export default function Reservation() {
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
+  const [datePickerActivated, setDatePickerActivated] = useState(false);
   const [form, setForm] = useState({
     name: "",
     phone: "",
@@ -167,17 +179,43 @@ export default function Reservation() {
             </Field>
 
             <Field label="تاریخ مشاوره *" icon={<CalendarDays size={17} />}>
-              <DatePicker
-                calendar={persian}
-                locale={persian_fa}
-                value={form.date}
-                onChange={(date) => setForm((previous) => ({ ...previous, date: date ? date.format("YYYY/MM/DD") : "" }))}
-                format="YYYY/MM/DD"
-                calendarPosition="bottom-right"
-                minDate={new Date()}
-                inputClass="site-datepicker-input"
-                placeholder="انتخاب تاریخ"
-              />
+              {datePickerActivated ? (
+                <DatePicker
+                  calendar={persian}
+                  locale={persian_fa}
+                  value={form.date}
+                  onChange={(date) => setForm((previous) => ({ ...previous, date: date ? date.format("YYYY/MM/DD") : "" }))}
+                  format="YYYY/MM/DD"
+                  calendarPosition="bottom-right"
+                  minDate={new Date()}
+                  inputClass="site-datepicker-input"
+                  placeholder="انتخاب تاریخ"
+                  render={(value, openCalendar) => (
+                    <input
+                      type="text"
+                      value={form.date || value || ""}
+                      readOnly
+                      autoFocus
+                      onFocus={openCalendar}
+                      onClick={openCalendar}
+                      className="site-datepicker-input"
+                      placeholder="انتخاب تاریخ"
+                      aria-label="انتخاب تاریخ مشاوره"
+                    />
+                  )}
+                />
+              ) : (
+                <input
+                  type="text"
+                  value={form.date}
+                  readOnly
+                  onFocus={() => setDatePickerActivated(true)}
+                  onClick={() => setDatePickerActivated(true)}
+                  className="site-datepicker-input"
+                  placeholder="انتخاب تاریخ"
+                  aria-label="برای انتخاب تاریخ کلیک کنید"
+                />
+              )}
             </Field>
 
             <Field label="ساعت مشاوره *" icon={<Clock size={17} />}>
