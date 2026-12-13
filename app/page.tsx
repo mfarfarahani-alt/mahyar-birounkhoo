@@ -225,10 +225,10 @@ export default async function Home() {
             </h2>
 
             <p className="mt-5 leading-8 text-slate-600">
-              با انجام آزمون‌های خودشناسی،
-              علایق، ویژگی‌های شخصیتی و
-              مسیرهای مناسب تحصیلی و شغلی
-              خود را بهتر بشناسید.
+              با انجام آزمون‌های خودشناسی، علایق، ویژگی‌های شخصیتی و مسیرهای مناسب تحصیلی و شغلی خود را بهتر بشناسید.
+              در این بخش، آزمون‌های هالند، MBTI و استرانگ در دسترس شما قرار دارند. هر آزمون از زاویه‌ای متفاوت به
+              شناخت فردی کمک می‌کند؛ از علایق شغلی و تحصیلی تا ترجیحات شخصیتی و شیوه تصمیم‌گیری. نتایج می‌توانند
+              نقطه شروعی برای گفت‌وگو و بررسی دقیق‌تر مسیر هدایت تحصیلی باشند.
             </p>
 
           </div>
@@ -251,12 +251,12 @@ export default async function Home() {
                 آزمون هالند
               </h3>
 
-              <p className="mt-4 leading-7 text-slate-600">
+              <div className="mt-4 leading-7 text-slate-600">
                 شناخت علایق شغلی و تحصیلی
                 بر اساس الگوی RIASEC و
                 بررسی زمینه‌های مناسب برای
                 ادامه مسیر.
-              </p>
+              </div>
 
               <Link
                 href="/assessments/holland"
@@ -281,11 +281,11 @@ export default async function Home() {
                 آزمون MBTI
               </h3>
 
-              <p className="mt-4 leading-7 text-slate-600">
+              <div className="mt-4 leading-7 text-slate-600">
                 آشنایی با ترجیحات شخصیتی و
                 نحوه تصمیم‌گیری، ارتباط با
                 دیگران و شیوه برخورد با مسائل.
-              </p>
+              </div>
 
               <Link
                 href="/assessments/mbti"
@@ -310,12 +310,12 @@ export default async function Home() {
                 آزمون علایق شغلی استرانگ
               </h3>
 
-              <p className="mt-4 leading-7 text-slate-600">
+              <div className="mt-4 leading-7 text-slate-600">
                 بررسی علایق حرفه‌ای و شغلی
                 و کمک به شناخت زمینه‌های
                 مناسب برای انتخاب رشته و
                 مسیر آینده.
-              </p>
+              </div>
 
               <Link
                 href="/assessments/strong"
@@ -350,11 +350,11 @@ export default async function Home() {
 
           {/* توضیح */}
 
-          <p className="mx-auto mt-8 max-w-3xl text-center text-sm leading-7 text-slate-500">
+          <div className="mx-auto mt-8 max-w-3xl text-center text-sm leading-7 text-slate-500">
             نتایج آزمون‌ها برای استفاده در
             فرایند مشاوره و بررسی‌های بعدی
             در Google Sheet ثبت می‌شوند.
-          </p>
+          </div>
 
         </div>
       </section>
