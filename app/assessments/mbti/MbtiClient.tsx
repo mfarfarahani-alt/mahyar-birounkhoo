@@ -591,9 +591,7 @@ export default function MBTIClient() {
             </div>
 
             <p className="mx-auto mt-6 max-w-2xl text-sm leading-7 text-slate-400">
-              این نتیجه یک ارزیابی اولیه از ترجیحات شخصیتی شماست
-              و نباید به‌تنهایی مبنای انتخاب رشته یا تصمیم‌های
-              مهم تحصیلی و شغلی قرار گیرد.
+              این نتیجه، ارزیابی اولیه‌ای از ترجیحات شخصیتی شماست. آن را به‌تنهایی مبنای انتخاب رشته یا تصمیم‌های مهم تحصیلی و شغلی قرار ندهید.
             </p>
 
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
