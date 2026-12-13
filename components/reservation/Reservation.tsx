@@ -187,7 +187,7 @@ export default function Reservation() {
                   calendar={persian}
                   locale={persian_fa}
                   value={form.date}
-                  onChange={(date) => setForm((previous) => ({ ...previous, date: date ? date.format("YYYY/MM/DD") : "" }))}
+                  onChange={(date) => setForm((previous) => ({ ...previous, date: date && !Array.isArray(date) ? date.format("YYYY/MM/DD") : "" }))}
                   format="YYYY/MM/DD"
                   calendarPosition="bottom-right"
                   minDate={new Date()}
