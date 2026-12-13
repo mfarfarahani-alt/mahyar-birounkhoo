@@ -72,7 +72,7 @@ export default function ComparingChildrenArticle() {
         <Link href="/magazines" className="inline-flex items-center gap-2 text-sm font-bold text-amber-300 transition hover:text-white"><ArrowRight size={17}/> بازگشت به مجلات</Link>
         <div className="mt-8 flex flex-wrap items-center gap-3 text-xs font-bold text-slate-300"><span className="rounded-full border border-amber-300/30 bg-amber-300/10 px-3 py-1.5 text-amber-200">خانواده و کنکور</span><span className="inline-flex items-center gap-1"><Clock3 size={14}/> ۱۰ دقیقه مطالعه</span></div>
         <h1 className="mt-5 max-w-4xl text-3xl font-black leading-[1.7] sm:text-5xl sm:leading-[1.55]">{title}</h1>
-        <p className="mt-5 max-w-3xl text-sm leading-8 text-slate-300 sm:text-base">چرا مقایسه با دیگران می‌تواند اعتمادبه‌نفس و انگیزه دانش‌آموز را کاهش دهد و والدین چگونه می‌توانند بدون مقایسه، حامی پیشرفت فرزندشان باشند؟</p>
+        <p className="mt-5 max-w-3xl text-sm leading-8 text-slate-300 sm:text-base">چرا مقایسه با دیگران ممکن است اعتمادبه‌نفس و انگیزه دانش‌آموز را کاهش دهد؟ والدین چگونه می‌توانند بدون مقایسه، از پیشرفت فرزندشان حمایت کنند؟</p>
         <div className="mt-8 flex items-center gap-3"><div className="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-400/15 text-amber-300"><GraduationCap size={23}/></div><div><p className="text-sm font-extrabold">مجله آموزشی مهیار بیرون‌خو</p><p className="mt-1 text-xs text-slate-400">راهنمای خانواده و موفقیت تحصیلی</p></div></div>
       </div>
     </header>
@@ -81,12 +81,12 @@ export default function ComparingChildrenArticle() {
         <figure className="mb-7 overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm"><img src="/images/comparing-children-with-others.svg" alt="مقایسه کردن فرزند با دیگران و پیامدهای آن برای دانش‌آموز" width="1200" height="675" fetchPriority="high" className="block h-auto w-full object-cover"/><figcaption className="px-5 py-3 text-xs leading-6 text-slate-500">حمایت از مسیر رشد شخصی دانش‌آموز، سازنده‌تر از مقایسه مداوم او با دیگران است.</figcaption></figure>
         <section className="rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
           <h2 className="text-2xl font-black text-[#14233e]">مقدمه</h2>
-          <p className="mt-4 text-sm leading-9 text-slate-700">«ببین دوستت چقدر بیشتر درس می‌خواند!» یا «چرا نمی‌توانی مثل دخترخاله‌ات باشی؟» این جملات برای بسیاری از دانش‌آموزان آشنا هستند. بعضی والدین تصور می‌کنند مقایسه کردن باعث ایجاد انگیزه و تلاش بیشتر می‌شود؛ اما در بسیاری از مواقع، این رفتار نتیجه معکوس دارد و می‌تواند احساس ناکافی بودن، اضطراب و کاهش اعتمادبه‌نفس را به دنبال داشته باشد.</p>
-          <p className="mt-3 text-sm leading-9 text-slate-600">به‌خصوص در دوران کنکور که دانش‌آموز با فشارهای درسی و نگرانی درباره آینده روبه‌رو است، مقایسه شدن با دوستان، هم‌کلاسی‌ها یا اعضای خانواده می‌تواند فشار روانی بیشتری ایجاد کند. در این مقاله دلایل و پیامدهای این رفتار و راه‌های تقویت انگیزه بدون مقایسه را بررسی می‌کنیم.</p>
+          <p className="mt-4 text-sm leading-9 text-slate-700">«ببین دوستت چقدر بیشتر درس می‌خواند!» یا «چرا نمی‌توانی مثل دخترخاله‌ات باشی؟» این جملات برای بسیاری از دانش‌آموزان آشنا هستند. بعضی والدین تصور می‌کنند مقایسه کردن باعث ایجاد انگیزه و تلاش بیشتر می‌شود؛ اما این رفتار در بسیاری از مواقع نتیجه معکوس دارد. ممکن است احساس ناکافی بودن، اضطراب و کاهش اعتمادبه‌نفس ایجاد کند.</p>
+          <p className="mt-3 text-sm leading-9 text-slate-600">در دوران کنکور، دانش‌آموز با فشارهای درسی و نگرانی درباره آینده روبه‌رو است. مقایسه با دوستان، هم‌کلاسی‌ها یا اعضای خانواده می‌تواند فشار روانی را بیشتر کند. در این مقاله دلایل و پیامدهای این رفتار و راه‌های تقویت انگیزه بدون مقایسه را بررسی می‌کنیم.</p>
         </section>
         <section id="why" className="mt-7 scroll-mt-24 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
           <h2 className="text-2xl font-black text-[#14233e]">چرا والدین فرزند خود را با دیگران مقایسه می‌کنند؟</h2>
-          <p className="mt-4 text-sm leading-9 text-slate-600">بسیاری از والدین با هدف کمک به پیشرفت فرزندشان دست به مقایسه می‌زنند. نگرانی درباره آینده تحصیلی، انتظارات بالا، تجربه‌های شخصی والدین، رقابت‌های خانوادگی و اجتماعی و شناخت ناکافی از تفاوت‌های فردی از دلایل رایج این رفتار هستند.</p>
+          <p className="mt-4 text-sm leading-9 text-slate-600">بسیاری از والدین با هدف کمک به پیشرفت فرزندشان دست به مقایسه می‌زنند. نگرانی درباره آینده تحصیلی و انتظارات بالا از دلایل رایج این رفتار هستند. تجربه‌های شخصی والدین، رقابت‌های خانوادگی و شناخت ناکافی از تفاوت‌های فردی نیز نقش دارند.</p>
           <p className="mt-3 text-sm leading-9 text-slate-600">نگرانی والدین قابل درک است؛ اما مقایسه کردن راه مناسبی برای تبدیل نگرانی به انگیزه نیست. هر دانش‌آموز شرایط، توانایی‌ها، علایق و سرعت یادگیری متفاوتی دارد.</p>
         </section>
         <section id="effects" className="mt-7 scroll-mt-24 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
@@ -95,8 +95,8 @@ export default function ComparingChildrenArticle() {
         </section>
         <section id="exam" className="mt-7 scroll-mt-24 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
           <h2 className="text-2xl font-black text-[#14233e]">چرا مقایسه کردن در دوران کنکور آسیب بیشتری دارد؟</h2>
-          <p className="mt-4 text-sm leading-9 text-slate-600">دوران کنکور برای بسیاری از دانش‌آموزان با رقابت، آزمون‌های متعدد و نگرانی درباره آینده همراه است. دانش‌آموز همین حالا هم با معیارهایی مانند درصد آزمون، رتبه و ساعت مطالعه روبه‌روست. اگر خانواده نیز به جای حمایت به این مقایسه‌ها دامن بزند، خانه که باید محیطی امن و آرام باشد، به منبع دیگری از فشار تبدیل می‌شود.</p>
-          <p className="mt-3 text-sm leading-9 text-slate-600">برای مثال، وقتی دانش‌آموز از نتیجه نامطلوب یک آزمون آزمایشی ناراحت است، شنیدن «دوستت رتبه خیلی بهتری آورده» کمکی به حل مشکل نمی‌کند. بهتر است درباره علت نتیجه، نقاط ضعف و راهکارهای بهبود گفت‌وگو کنید.</p>
+          <p className="mt-4 text-sm leading-9 text-slate-600">دوران کنکور برای بسیاری از دانش‌آموزان با رقابت، آزمون‌های متعدد و نگرانی درباره آینده همراه است. دانش‌آموز همین حالا هم با معیارهایی مانند درصد آزمون، رتبه و ساعت مطالعه روبه‌روست. اگر خانواده به جای حمایت، این مقایسه‌ها را ادامه دهد، خانه نیز به منبع فشار تبدیل می‌شود. درحالی‌که خانه باید محیطی امن و آرام باشد.</p>
+          <p className="mt-3 text-sm leading-9 text-slate-600">برای مثال، دانش‌آموز ممکن است از نتیجه یک آزمون آزمایشی ناراحت باشد. شنیدن جمله «دوستت رتبه خیلی بهتری آورده» مشکل را حل نمی‌کند. بهتر است درباره علت نتیجه، نقاط ضعف و راهکارهای بهبود گفت‌وگو کنید.</p>
         </section>
         <section id="solutions" className="mt-7 scroll-mt-24 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
           <div className="flex items-center gap-3"><HeartHandshake className="text-amber-600" size={25}/><h2 className="text-2xl font-black text-[#14233e]">به جای مقایسه کردن فرزند با دیگران چه کار کنیم؟</h2></div>
@@ -109,22 +109,22 @@ export default function ComparingChildrenArticle() {
         </section>
         <section id="self" className="mt-7 scroll-mt-24 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
           <h2 className="text-2xl font-black text-[#14233e]">اگر فرزندمان خودش را با دیگران مقایسه می‌کند، چه کنیم؟</h2>
-          <p className="mt-4 text-sm leading-9 text-slate-600">گاهی حتی بدون دخالت والدین، دانش‌آموز خودش را با دوستان، هم‌کلاسی‌ها یا افراد موفق مقایسه می‌کند. در این شرایط، احساس او را جدی بگیرید و به جای سرزنش، کمک کنید نگاه واقع‌بینانه‌تری به مسیر خودش داشته باشد.</p>
+          <p className="mt-4 text-sm leading-9 text-slate-600">گاهی حتی بدون دخالت والدین، دانش‌آموز خودش را با دوستان، هم‌کلاسی‌ها یا افراد موفق مقایسه می‌کند. در این شرایط، احساس او را جدی بگیرید. به جای سرزنش، کمک کنید مسیر خود را واقع‌بینانه‌تر ببیند.</p>
           <ul className="mt-4 space-y-3">{selfCompare.map(x=><li key={x} className="flex gap-2 text-sm leading-8 text-slate-700"><CheckCircle2 size={18} className="mt-1 shrink-0 text-emerald-600"/>{x}</li>)}</ul>
           <div className="mt-5 rounded-2xl border-r-4 border-amber-400 bg-amber-50 p-4 text-sm leading-8 text-slate-700">اگر فرزندتان بگوید «همه دوستانم از من بهتر هستند»، می‌توانید بگویید: «می‌فهمم که وقتی عملکرد دیگران را می‌بینی ممکن است نگران شوی. بیا با هم وضعیت خودت را بررسی کنیم و ببینیم برای بهتر شدن چه کارهایی می‌توانیم انجام دهیم.»</div>
         </section>
         <section className="mt-7 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
           <h2 className="text-2xl font-black text-[#14233e]">آیا تشویق کردن با مقایسه کردن تفاوت دارد؟</h2>
           <p className="mt-4 text-sm leading-9 text-slate-600">بله. تشویق کردن یعنی توجه به تلاش، پیشرفت و توانایی‌های فرد؛ اما مقایسه کردن معمولاً ارزش عملکرد او را با عملکرد شخص دیگری می‌سنجد. برای مثال، «این بار توانستی برنامه‌ات را منظم‌تر اجرا کنی» بر پیشرفت خود دانش‌آموز تمرکز دارد؛ در حالی که «بالاخره توانستی مثل دوستت درس بخوانی» موفقیت او را همچنان به فرد دیگری وابسته می‌کند.</p>
-          <p className="mt-3 text-sm leading-9 text-slate-600">والدین بهتر است به جای ایجاد رقابت دائمی، فضایی فراهم کنند که دانش‌آموز بتواند بدون ترس از قضاوت برای بهتر شدن تلاش کند.</p>
+          <p className="mt-3 text-sm leading-9 text-slate-600">والدین به جای ایجاد رقابت دائمی، فضای امنی فراهم کنند. دانش‌آموز باید بتواند بدون ترس از قضاوت برای پیشرفت تلاش کند.</p>
         </section>
         <section id="counselor" className="mt-7 scroll-mt-24 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
           <h2 className="text-2xl font-black text-[#14233e]">نقش مشاور تحصیلی در کاهش مقایسه و فشار خانواده</h2>
-          <p className="mt-4 text-sm leading-9 text-slate-600">مشاور تحصیلی می‌تواند با بررسی عملکرد درسی، نقاط قوت و ضعف و شرایط فردی دانش‌آموز به خانواده کمک کند وضعیت واقعی او را بشناسند و انتظارات منطقی‌تری داشته باشند. تعیین اهداف متناسب و گفت‌وگو درباره مسیر پیشرفت، خانواده را از تمرکز صرف بر رتبه و عملکرد دیگران دور می‌کند.</p>
+          <p className="mt-4 text-sm leading-9 text-slate-600">مشاور تحصیلی عملکرد درسی، نقاط قوت و ضعف و شرایط فردی دانش‌آموز را بررسی می‌کند. این بررسی به خانواده کمک می‌کند وضعیت واقعی او را بشناسند و انتظارات منطقی‌تری داشته باشند. تعیین اهداف متناسب و گفت‌وگو درباره مسیر پیشرفت، خانواده را از تمرکز صرف بر رتبه و عملکرد دیگران دور می‌کند.</p>
         </section>
         <section id="summary" className="mt-7 scroll-mt-24 rounded-3xl bg-[#14233e] p-6 text-white shadow-lg sm:p-9">
           <h2 className="text-2xl font-black text-amber-300">جمع‌بندی</h2>
-          <p className="mt-4 text-sm leading-9 text-slate-200">مقایسه کردن فرزند با دیگران، حتی اگر با نیت تشویق انجام شود، ممکن است اعتمادبه‌نفس دانش‌آموز را کاهش دهد، اضطراب او را افزایش دهد و رابطه عاطفی خانواده را تحت تأثیر قرار دهد. هر دانش‌آموز مسیر متفاوتی برای رشد و موفقیت دارد؛ بنابراین بهتر است پیشرفت او را نسبت به گذشته خودش ارزیابی کنید.</p>
+          <p className="mt-4 text-sm leading-9 text-slate-200">مقایسه فرزند با دیگران، حتی با نیت تشویق، ممکن است اعتمادبه‌نفس او را کاهش دهد. این رفتار می‌تواند اضطراب دانش‌آموز را افزایش دهد و رابطه عاطفی خانواده را تحت تأثیر قرار دهد. هر دانش‌آموز مسیر متفاوتی برای رشد و موفقیت دارد؛ بنابراین بهتر است پیشرفت او را نسبت به گذشته خودش ارزیابی کنید.</p>
           <p className="mt-3 text-sm font-bold leading-9 text-white">فرزند شما برای پیشرفت کردن به یک رقیب دائمی در خانه نیاز ندارد؛ او به خانواده‌ای نیاز دارد که تلاش‌هایش را ببیند، توانایی‌هایش را باور کند و در مسیر رشد همراهش باشد.</p>
         </section>
         <p className="mt-6 rounded-2xl border border-amber-100 bg-amber-50/70 p-5 text-xs leading-7 text-slate-600">این مقاله محتوایی آموزشی و عمومی است و جایگزین مشاوره تخصصی خانواده یا خدمات سلامت روان نیست.</p>
