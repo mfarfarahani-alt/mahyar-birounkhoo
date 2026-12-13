@@ -59,7 +59,7 @@ export default function MagazinesPage() {
               ارزش هر تست در کنکور چقدر است؟
             </h2>
             <p className="mt-3 text-sm leading-8 text-slate-600">
-              با اهمیت شناخت ارزش تست‌ها و نقش آن در مدیریت زمان، انتخاب هوشمندانه تست‌ها و طراحی استراتژی شخصی برای آزمون آشنا شوید.
+              اهمیت شناخت ارزش تست‌ها را بیاموزید. نقش این شناخت در مدیریت زمان و انتخاب هوشمندانه تست‌ها را بررسی کنید. سپس برای آزمون، استراتژی شخصی طراحی کنید.
             </p>
             <span className="mt-6 inline-flex items-center gap-2 text-sm font-black text-amber-700">
               مطالعه مقاله <ArrowLeft size={17} className="transition group-hover:-translate-x-1"/>
@@ -109,7 +109,7 @@ export default function MagazinesPage() {
               چگونه با فرزند کنکوری خود صحبت کنیم؟ ۱۵ جمله‌ای که والدین بهتر است به کار ببرند
             </h2>
             <p className="mt-3 text-sm leading-8 text-slate-600">
-              با ۱۵ جمله حمایتگرانه و نکات مهم گفت‌وگو آشنا شوید تا به جای افزایش استرس، آرامش و اعتماد را در رابطه با فرزند کنکوری تقویت کنید.
+              با ۱۵ جمله حمایتگرانه و نکات مهم گفت‌وگو آشنا شوید. از این راه، به جای افزایش استرس، آرامش و اعتماد را در رابطه با فرزند کنکوری تقویت می‌کنید.
             </p>
             <span className="mt-6 inline-flex items-center gap-2 text-sm font-black text-amber-700">
               مطالعه مقاله <ArrowLeft size={17} className="transition group-hover:-translate-x-1"/>
@@ -249,7 +249,7 @@ export default function MagazinesPage() {
               مدیریت زمان چیست؟ ۱۲ راهکار کاربردی برای مدیریت بهتر زمان در درس خواندن
             </h2>
             <p className="mt-3 text-sm leading-8 text-slate-600">
-              با روش‌های هدف‌گذاری، اولویت‌بندی، پومودورو و برنامه‌ریزی واقع‌بینانه آشنا شوید و یاد بگیرید چگونه زمان مطالعه، استراحت و فعالیت‌های روزانه را بهتر مدیریت کنید.
+              روش‌های هدف‌گذاری، اولویت‌بندی، پومودورو و برنامه‌ریزی واقع‌بینانه را بیاموزید. سپس مدیریت زمان مطالعه، استراحت و فعالیت‌های روزانه را بهتر انجام دهید.
             </p>
             <span className="mt-6 inline-flex items-center gap-2 text-sm font-black text-amber-700">
               مطالعه مقاله <ArrowLeft size={17} className="transition group-hover:-translate-x-1"/>
