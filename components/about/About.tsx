@@ -74,13 +74,10 @@ export default function About() {
               <strong className="font-bold">مشاور تحصیلی</strong> با بیش از ۸ سال سابقه در مدارس مطرح تهران.
               دارای مدرک تخصصی زبان و مشاور رسمی آموزش و پرورش.
               متخصص در هدایت تحصیلی، برنامه‌ریزی درسی، مدیریت اضطراب
-              امتحان و انتخاب رشته.
-            </p>
-
-            <p className="mt-4 leading-9 text-slate-600">
-              با رویکردی مبتنی بر شناخت توانمندی‌ها و علایق
+              امتحان و انتخاب رشته. با رویکردی مبتنی بر شناخت توانمندی‌ها و علایق
               دانش‌آموزان، مسیر موفقیت تحصیلی و شغلی آن‌ها را هموار
-              می‌کنم.
+              می‌کنم. همچنین روند مطالعه و نتایج آزمون‌ها بررسی می‌شود
+              تا برنامه در صورت نیاز اصلاح شود.
             </p>
 
             {/* ویژگی‌ها */}
@@ -97,9 +94,9 @@ export default function About() {
                     برنامه‌ریزی شخصی
                   </h3>
 
-                  <p className="mt-1 text-sm leading-7 text-slate-500">
+                  <span className="mt-1 block text-sm leading-7 text-slate-500">
                     متناسب با سطح و شرایط هر دانش‌آموز
-                  </p>
+                  </span>
                 </div>
               </div>
 
@@ -114,9 +111,9 @@ export default function About() {
                     پیگیری مستمر
                   </h3>
 
-                  <p className="mt-1 text-sm leading-7 text-slate-500">
+                  <span className="mt-1 block text-sm leading-7 text-slate-500">
                     بررسی روند مطالعه و اصلاح مسیر
-                  </p>
+                  </span>
                 </div>
               </div>
 
@@ -131,9 +128,9 @@ export default function About() {
                     تحلیل آزمون
                   </h3>
 
-                  <p className="mt-1 text-sm leading-7 text-slate-500">
+                  <span className="mt-1 block text-sm leading-7 text-slate-500">
                     بررسی نقاط قوت و ضعف دانش‌آموز
-                  </p>
+                  </span>
                 </div>
               </div>
 
@@ -148,9 +145,9 @@ export default function About() {
                     هدف‌گذاری
                   </h3>
 
-                  <p className="mt-1 text-sm leading-7 text-slate-500">
+                  <span className="mt-1 block text-sm leading-7 text-slate-500">
                     حرکت مرحله‌به‌مرحله به سمت هدف
-                  </p>
+                  </span>
                 </div>
               </div>
 
