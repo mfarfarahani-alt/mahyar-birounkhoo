@@ -95,8 +95,8 @@ function Counter({
   }, [end, duration]);
 
   return (
-    
-    className={`
+    <span
+      className={`
         inline-block
         font-black
         tracking-tight
