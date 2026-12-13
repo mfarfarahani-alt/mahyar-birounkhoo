@@ -98,9 +98,9 @@ export default function TimeManagementArticle() {
           <section className="rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
             <div className="grid items-start gap-5 sm:grid-cols-[minmax(0,1fr)_240px]">
               <div>
-                <p className="text-base leading-9 text-slate-700">آیا برای شما هم پیش آمده است که در طول روز کارهای زیادی برای انجام دادن داشته باشید، اما در پایان روز احساس کنید به بیشتر آن‌ها نرسیده‌اید؟ آیا گاهی ساعت‌ها درس می‌خوانید، ولی همچنان از برنامه مطالعاتی خود عقب هستید؟</p>
+                <p className="text-base leading-9 text-slate-700">آیا در طول روز کارهای زیادی برای انجام دارید؟ آیا در پایان روز احساس می‌کنید به بیشتر آن‌ها نرسیده‌اید؟ آیا گاهی ساعت‌ها درس می‌خوانید، ولی همچنان از برنامه مطالعاتی خود عقب هستید؟</p>
                 <p className="mt-4 text-sm leading-9 text-slate-600">یکی از دلایل این مشکل می‌تواند نداشتن مهارت کافی در مدیریت زمان باشد. مدیریت زمان به معنای استفاده آگاهانه و هدفمند از زمان برای انجام فعالیت‌های مهم و رسیدن به اهداف است.</p>
-                <p className="mt-4 text-sm leading-9 text-slate-600">این مهارت به دانش‌آموزان و داوطلبان کنکور کمک می‌کند تا بین مطالعه، استراحت، فعالیت‌های شخصی و سایر مسئولیت‌های روزانه تعادل برقرار کنند. در این مقاله با مفهوم مدیریت زمان، اهمیت آن در موفقیت تحصیلی و راهکارهای کاربردی برای برنامه‌ریزی بهتر آشنا می‌شویم.</p>
+                <p className="mt-4 text-sm leading-9 text-slate-600">این مهارت به دانش‌آموزان و داوطلبان کنکور کمک می‌کند. آن‌ها می‌توانند میان مطالعه، استراحت و فعالیت‌های روزانه تعادل برقرار کنند. در این مقاله با مفهوم مدیریت زمان، اهمیت آن در موفقیت تحصیلی و راهکارهای کاربردی برای برنامه‌ریزی بهتر آشنا می‌شویم.</p>
               </div>
               <figure className="mx-auto w-full max-w-[240px] overflow-hidden rounded-2xl border border-slate-100 bg-slate-50"><img src="/images/time-management.svg" alt="مدیریت زمان و برنامه‌ریزی مطالعه؛ ۱۲ راهکار کاربردی" width="1200" height="675" className="block h-auto w-full object-cover"/><figcaption className="px-3 py-2 text-center text-xs text-slate-500">برنامه‌ریزی، تمرکز و استفاده بهتر از زمان</figcaption></figure>
             </div>
@@ -108,20 +108,20 @@ export default function TimeManagementArticle() {
 
           <section id="definition" className="mt-7 scroll-mt-24 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
             <h2 className="text-2xl font-black text-[#14233e]">مدیریت زمان چیست؟</h2>
-            <p className="mt-4 text-sm leading-9 text-slate-600">مدیریت زمان مجموعه‌ای از مهارت‌ها و روش‌هاست که به فرد کمک می‌کند فعالیت‌های خود را اولویت‌بندی کند و زمان مشخصی را به هرکدام اختصاص دهد.</p>
+            <p className="mt-4 text-sm leading-9 text-slate-600">مدیریت زمان مجموعه‌ای از مهارت‌ها و روش‌هاست. این مهارت به فرد کمک می‌کند فعالیت‌های خود را اولویت‌بندی کند و برای هرکدام زمان مشخصی بگذارد.</p>
             <p className="mt-3 text-sm leading-9 text-slate-600">مدیریت زمان به این معنا نیست که تمام ساعات روز را به کار و مطالعه اختصاص دهیم؛ بلکه هدف آن استفاده بهتر از زمان، کاهش اتلاف وقت و ایجاد تعادل میان فعالیت‌های مختلف زندگی است.</p>
-            <p className="mt-3 text-sm leading-9 text-slate-600">برای مثال، دانش‌آموزی که برنامه مشخصی برای مطالعه، انجام تکالیف، استراحت و مرور درس‌ها دارد، معمولاً بهتر می‌تواند فعالیت‌های روزانه خود را کنترل کند.</p>
+            <p className="mt-3 text-sm leading-9 text-slate-600">برای مثال، دانش‌آموزی را در نظر بگیرید که برای مطالعه، تکالیف و استراحت برنامه دارد. چنین دانش‌آموزی معمولاً فعالیت‌های روزانه خود را بهتر مدیریت می‌کند.</p>
           </section>
 
           <section id="importance" className="mt-7 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
             <h2 className="text-2xl font-black text-[#14233e]">چرا مدیریت زمان در دوران تحصیل اهمیت دارد؟</h2>
-            <p className="mt-3 text-sm leading-8 text-slate-600">مدیریت زمان یکی از مهارت‌های مهم برای موفقیت تحصیلی است. دانش‌آموزانی که از زمان خود به شکل اصولی استفاده می‌کنند، معمولاً فرصت بیشتری برای یادگیری، تمرین و مرور مطالب خواهند داشت.</p>
+            <p className="mt-3 text-sm leading-8 text-slate-600">مدیریت زمان یکی از مهارت‌های مهم برای موفقیت تحصیلی است. دانش‌آموزان با مدیریت اصولی زمان، فرصت بیشتری برای یادگیری و تمرین دارند. آن‌ها می‌توانند مطالب را نیز بهتر مرور کنند.</p>
             <div className="mt-5 space-y-4">{reasons.map(([t,b],i)=><div key={t} className="flex gap-4 border-b border-slate-100 pb-4 last:border-0"><span className="text-lg font-black text-amber-600">{i+1}.</span><div><h3 className="font-extrabold text-slate-800">{t}</h3><p className="mt-1 text-sm leading-8 text-slate-600">{b}</p></div></div>)}</div>
           </section>
 
           <section id="waste" className="mt-7 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
             <h2 className="text-2xl font-black text-[#14233e]">دلایل اصلی اتلاف وقت چیست؟</h2>
-            <p className="mt-3 text-sm leading-8 text-slate-600">پیش از یادگیری روش‌های مدیریت زمان، بهتر است عواملی را بشناسیم که باعث می‌شوند زمان زیادی را بدون پیشرفت قابل توجه از دست بدهیم.</p>
+            <p className="mt-3 text-sm leading-8 text-slate-600">پیش از یادگیری روش‌های مدیریت زمان، عوامل اتلاف وقت را بشناسیم. این عوامل باعث می‌شوند زمان زیادی بدون پیشرفت قابل توجه از دست برود.</p>
             <div className="mt-5 space-y-4">{wastes.map(([t,b],i)=><div key={t} className="rounded-2xl bg-slate-50 p-4"><h3 className="font-extrabold text-slate-800">{i+1}. {t}</h3><p className="mt-2 text-sm leading-8 text-slate-600">{b}</p></div>)}</div>
           </section>
 
