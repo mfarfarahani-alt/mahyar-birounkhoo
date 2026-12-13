@@ -174,7 +174,7 @@ export default async function ArticlePage({ params }: Props) {
             <h1 className="text-2xl font-black leading-relaxed text-white sm:text-3xl">
               {article.title}
             </h1>
-            <p className="mt-4 text-sm text-slate-400">{article.authors}</p>
+            <div className="mt-4 text-sm text-slate-400">{article.authors}</div>
           </header>
 
           {/* پخش صوتی مقاله */}
@@ -201,10 +201,10 @@ export default async function ArticlePage({ params }: Props) {
                 کمک می‌کند تا درک بهتری از احساسات دیگران داشته باشند و در تعاملات
                 دیجیتال خود رفتارهای مثبت‌تری را اتخاذ کنند.
               </p>
-              <p className="mt-4 text-sm text-slate-400">
+              <div className="mt-4 text-sm text-slate-400">
                 <strong className="text-slate-300">واژگان کلیدی:</strong> دیجیتال،
                 همدلی، مشاوره، متوسطه
-              </p>
+              </div>
             </section>
 
             <section>
@@ -288,9 +288,9 @@ export default async function ArticlePage({ params }: Props) {
               <h2 className="mb-4 text-xl font-black text-amber-400">
                 چارچوب نظری
               </h2>
-              <p className="mb-4">
+              <div className="mb-4">
                 این برنامه بر اساس چندین نظریه روان‌شناختی و اجتماعی طراحی شده است:
-              </p>
+              </div>
               <ul className="list-disc space-y-3 pr-6">
                 <li>
                   <strong className="text-white">نظریه همدلی (Empathy Theory):</strong>{" "}
@@ -331,33 +331,33 @@ export default async function ArticlePage({ params }: Props) {
                   <h3 className="mb-2 font-bold text-white">
                     الف) جلسات آموزشی
                   </h3>
-                  <p className="text-sm leading-7 text-slate-300">
+                  <div className="text-sm leading-7 text-slate-300">
                     محتوا: همدلی، قلدری آنلاین، مسئولیت‌پذیری دیجیتال و مهارت‌های
                     ارتباطی. روش‌ها: بحث گروهی، شبیه‌سازی و بازی‌های آموزشی.
-                  </p>
+                  </div>
                 </div>
                 <div className="rounded-xl border border-white/10 bg-white/5 p-5">
                   <h3 className="mb-2 font-bold text-white">ب) کارگاه‌های عملی</h3>
-                  <p className="text-sm leading-7 text-slate-300">
+                  <div className="text-sm leading-7 text-slate-300">
                     تمرین مهارت‌های همدلی و ارتباطی از طریق فعالیت‌های گروهی و
                     نقش‌آفرینی.
-                  </p>
+                  </div>
                 </div>
                 <div className="rounded-xl border border-white/10 bg-white/5 p-5">
                   <h3 className="mb-2 font-bold text-white">
                     ج) جلسات مشاوره فردی
                   </h3>
-                  <p className="text-sm leading-7 text-slate-300">
+                  <div className="text-sm leading-7 text-slate-300">
                     ارائه مشاوره تخصصی به دانش‌آموزانی که نیاز به حمایت بیشتری
                     دارند.
-                  </p>
+                  </div>
                 </div>
                 <div className="rounded-xl border border-white/10 bg-white/5 p-5">
                   <h3 className="mb-2 font-bold text-white">د) فعالیت‌های گروهی</h3>
-                  <p className="text-sm leading-7 text-slate-300">
+                  <div className="text-sm leading-7 text-slate-300">
                     پروژه‌های مشترک و کارهای داوطلبانه برای تقویت همکاری و احساس
                     تعلق.
-                  </p>
+                  </div>
                 </div>
               </div>
             </section>
@@ -392,9 +392,9 @@ export default async function ArticlePage({ params }: Props) {
               <h2 className="mb-4 text-xl font-black text-amber-400">
                 ارزیابی برنامه
               </h2>
-              <p className="mb-4">
+              <div className="mb-4">
                 برای سنجش اثربخشی برنامه می‌توان از روش‌های زیر استفاده کرد:
-              </p>
+              </div>
               <ul className="list-disc space-y-2 pr-6">
                 <li>
                   پرسشنامه‌های استاندارد قبل و بعد از اجرای برنامه برای سنجش
@@ -423,12 +423,12 @@ export default async function ArticlePage({ params }: Props) {
             </section>
 
             <div className="mt-12 rounded-2xl border border-amber-400/30 bg-amber-400/5 p-6 text-center">
-              <p className="text-sm leading-7 text-slate-200">
+              <div className="text-sm leading-7 text-slate-200">
                 این مقاله توسط{" "}
                 <strong className="text-amber-400">مهیار بیرون‌خو</strong> و
                 همکاران در دانشگاه فرهنگیان چمران تهران نگاشته شده است. برای دریافت
                 مشاوره تخصصی کنکور و برنامه‌ریزی تحصیلی با ما در ارتباط باشید.
-              </p>
+              </div>
               <Link
                 href="/#contact"
                 className="mt-4 inline-block rounded-lg bg-amber-500 px-6 py-3 text-sm font-bold text-[#0a1224] transition hover:bg-amber-400"
