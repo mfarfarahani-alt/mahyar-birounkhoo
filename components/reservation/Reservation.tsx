@@ -3,6 +3,9 @@
 import { useState } from "react";
 import dynamic from "next/dynamic";
 import { Phone, CheckCircle, Send, CalendarDays, Clock } from "lucide-react";
+import persian from "react-date-object/calendars/persian";
+import persian_fa from "react-date-object/locales/persian_fa";
+
 const DatePicker = dynamic(() => import("react-multi-date-picker"), {
   ssr: false,
   loading: () => (
@@ -14,8 +17,6 @@ const DatePicker = dynamic(() => import("react-multi-date-picker"), {
     />
   ),
 });
-import persian from "react-date-object/calendars/persian";
-import persian_fa from "react-date-object/locales/persian_fa";
 
 const GOOGLE_SCRIPT_URL =
   "https://script.google.com/macros/s/AKfycbwqdva3YX0BihDGOj_g0JRLUj_UmzKObvAKU1iIk5YGn0LbEF3XkI1yAfsTDlIpfnAWGg/exec";
