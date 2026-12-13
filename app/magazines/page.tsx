@@ -39,8 +39,33 @@ export default function MagazinesPage() {
             <p className="text-sm font-bold text-amber-700">تازه‌ترین مطالب</p>
             <h2 className="mt-1 text-2xl font-black text-[#14233e]">از مجله مهیار بخوانید</h2>
           </div>
-          <span className="rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-slate-500">۸ مقاله منتشرشده</span>
+          <span className="rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-slate-500">۹ مقاله منتشرشده</span>
         </div>
+
+        <Link
+          href="/magazines/arzesh-har-test-konkur"
+          className="group mt-6 grid overflow-hidden rounded-[1.75rem] border border-slate-100 bg-white shadow-lg shadow-slate-200/50 transition duration-300 hover:-translate-y-1 hover:shadow-xl md:grid-cols-[0.9fr_1.1fr]"
+        >
+          <div className="relative flex min-h-64 items-center justify-center overflow-hidden bg-gradient-to-br from-[#101d35] via-[#213a60] to-[#345477] p-5">
+            <img src="/images/arzesh-har-test-konkur.jpg" alt="جدول ارزش هر تست در کنکور" width="1189" height="1280" className="relative z-10 block h-auto max-h-80 w-auto max-w-full rounded-2xl object-contain shadow-2xl ring-1 ring-white/20" />
+            <span className="absolute bottom-7 right-7 rounded-full bg-[#101d35]/85 px-3 py-1.5 text-xs font-bold text-amber-200 backdrop-blur">کنکور و راهبرد آزمون</span>
+          </div>
+          <div className="flex flex-col justify-center p-6 sm:p-9">
+            <div className="flex flex-wrap items-center gap-3 text-xs font-bold text-slate-400">
+              <span className="rounded-full bg-amber-50 px-3 py-1.5 text-amber-800">مهارت‌های آزمون</span>
+              <span className="inline-flex items-center gap-1"><Clock3 size={14}/> مقاله آموزشی</span>
+            </div>
+            <h2 className="mt-4 text-2xl font-black leading-[1.7] text-[#14233e] transition group-hover:text-amber-700 sm:text-3xl">
+              ارزش هر تست در کنکور چقدر است؟
+            </h2>
+            <p className="mt-3 text-sm leading-8 text-slate-600">
+              با اهمیت شناخت ارزش تست‌ها و نقش آن در مدیریت زمان، انتخاب هوشمندانه تست‌ها و طراحی استراتژی شخصی برای آزمون آشنا شوید.
+            </p>
+            <span className="mt-6 inline-flex items-center gap-2 text-sm font-black text-amber-700">
+              مطالعه مقاله <ArrowLeft size={17} className="transition group-hover:-translate-x-1"/>
+            </span>
+          </div>
+        </Link>
 
         <Link
           href="/magazines/zarayeb-emtehanat-nahayi"
