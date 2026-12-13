@@ -54,8 +54,10 @@ export default function Contact() {
         </h2>
 
         <p className="mx-auto mt-4 max-w-xl text-sm leading-8 text-slate-300 md:text-base">
-          برای مشاوره تحصیلی و کنکور می‌توانید از طریق شماره زیر تماس بگیرید
-          یا در پیام‌رسان‌ها پیام بگذارید.
+          برای مشاوره تحصیلی و کنکور می‌توانید از طریق شماره تماس زیر ارتباط بگیرید یا در پیام‌رسان‌ها پیام بگذارید.
+          اگر ترجیح می‌دهید درخواست خود را ثبت کنید، فرم رزرو مشاوره در صفحه اصلی امکان وارد کردن اطلاعات تماس،
+          پایه، رشته، شهر و زمان مورد نظر را فراهم می‌کند. همچنین از طریق همین بخش می‌توانید شماره تماس را کپی کنید
+          یا به پیام‌رسان‌های بله و تلگرام بروید.
         </p>
 
         {/* Phone card */}
@@ -77,9 +79,9 @@ export default function Contact() {
             </span>
           </a>
 
-          <p className="mt-3 text-xs text-slate-400">
+          <span className="mt-3 block text-xs text-slate-400">
             با یک لمس روی شماره، تماس برقرار می‌شود
-          </p>
+          </span>
 
           {/* actions */}
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
