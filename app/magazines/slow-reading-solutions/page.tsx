@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     description: "با علت‌های کندخوانی، ۱۲ راهکار کاربردی و برنامه تمرینی ۷ روزه برای بهبود سرعت مطالعه و درک مطلب آشنا شوید.",
     url: "/magazines/slow-reading-solutions",
     type: "article",
-    images: ["/image/slow-reading-solutions.jpg"],
+    images: ["/image/کندخوانی.jpg"],
   },
 };
 
@@ -93,7 +93,7 @@ export default function SlowReadingArticle() {
       </header>
 
       <div className="relative mx-auto -mt-6 max-w-5xl px-5 sm:px-8">
-        <img src="/image/slow-reading-solutions.jpg" alt="کندخوانی چیست؟ راهکارهای مؤثر برای افزایش سرعت مطالعه دانش‌آموزان" width="1536" height="864" className="h-auto w-full rounded-3xl object-cover shadow-xl ring-1 ring-slate-200" />
+        <img src="/image/کندخوانی.jpg" alt="کندخوانی چیست؟ راهکارهای مؤثر برای افزایش سرعت مطالعه دانش‌آموزان" width="1536" height="864" className="h-auto w-full rounded-3xl object-cover shadow-xl ring-1 ring-slate-200" />
       </div>
 
       <div className="mx-auto grid max-w-5xl gap-8 px-5 pt-8 sm:px-8 lg:grid-cols-[minmax(0,1fr)_250px] lg:gap-10">
