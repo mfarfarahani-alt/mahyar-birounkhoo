@@ -12,7 +12,6 @@ export const metadata: Metadata = {
     description: "۱۲ روش کاربردی برای افزایش سرعت مطالعه همراه با حفظ درک مطلب و یادگیری بهتر.",
     url: "/magazines/speed-reading-techniques",
     type: "article",
-    images: ["/images/speed-reading-techniques.jpg"],
   },
 };
 
@@ -57,10 +56,6 @@ export default function SpeedReadingArticle() {
           <div className="mt-8 flex items-center gap-3"><div className="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-400/15 text-amber-300"><GraduationCap size={23}/></div><div><p className="text-sm font-extrabold">مجله آموزشی مهیار بیرون‌خو</p><p className="mt-1 text-xs text-slate-400">راهنمای مطالعه و برنامه‌ریزی تحصیلی</p></div></div>
         </div>
       </header>
-
-      <div className="relative mx-auto -mt-6 max-w-5xl px-5 sm:px-8">
-        <img src="/images/speed-reading-techniques.jpg" alt="تندخوانی؛ ۱۲ تکنیک کاربردی برای افزایش سرعت مطالعه" width="1536" height="864" className="h-auto w-full rounded-3xl object-cover shadow-xl ring-1 ring-slate-200" />
-      </div>
 
       <div className="mx-auto max-w-5xl px-5 pt-8 sm:px-8">
         <article className="space-y-7">
