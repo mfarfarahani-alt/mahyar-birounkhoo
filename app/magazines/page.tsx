@@ -47,7 +47,7 @@ export default function MagazinesPage() {
           className="group mt-6 grid overflow-hidden rounded-[1.75rem] border border-slate-100 bg-white shadow-lg shadow-slate-200/50 transition duration-300 hover:-translate-y-1 hover:shadow-xl md:grid-cols-[0.9fr_1.1fr]"
         >
           <div className="relative flex min-h-64 items-center justify-center overflow-hidden bg-gradient-to-br from-[#101d35] via-[#213a60] to-[#345477] p-5">
-            <img src="/images/speed-reading-techniques.jpg" alt="تندخوانی چیست؟ ۱۲ تکنیک کاربردی برای افزایش سرعت مطالعه" width="1536" height="864" className="relative z-10 block h-auto w-full rounded-2xl object-cover shadow-2xl ring-1 ring-white/20" />
+            <div className="relative z-10 flex min-h-48 w-full max-w-[420px] flex-col items-center justify-center rounded-2xl border border-white/15 bg-[#172b4c]/80 p-6 text-center shadow-2xl"><span className="text-4xl font-black text-amber-300">Speed Reading</span><span className="mt-4 text-xl font-black leading-9 text-white">۱۲ تکنیک کاربردی تندخوانی</span><span className="mt-2 text-sm leading-7 text-slate-200">افزایش سرعت مطالعه و یادگیری بهتر</span></div>
             <span className="absolute bottom-7 right-7 rounded-full bg-[#101d35]/85 px-3 py-1.5 text-xs font-bold text-amber-200 backdrop-blur">روش‌های مطالعه و یادگیری</span>
           </div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
