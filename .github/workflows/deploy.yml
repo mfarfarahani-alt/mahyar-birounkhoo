@@ -38,6 +38,25 @@ jobs:
       - name: Build application
         run: npm run build
 
+      - name: Verify restored magazine routes
+        shell: bash
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const manifest = JSON.parse(fs.readFileSync('.next/server/app-paths-manifest.json', 'utf8'));
+          const required = [
+            '/magazines/exam-analysis/page',
+            '/magazines/masir-konkur-honarestani/page',
+          ];
+          for (const route of required) {
+            if (!manifest[route]) {
+              console.error('Missing required route:', route);
+              process.exit(1);
+            }
+            console.log('Verified route:', route);
+          }
+          NODE
+
       - name: Prepare compressed deployment
         shell: bash
         run: |
