@@ -923,6 +923,7 @@ export default function MasirKonkurHonarestaniArticle() {
         <div className="absolute -bottom-24 right-1/3 h-64 w-64 rounded-full bg-blue-400/10 blur-3xl" />
         <div className="relative mx-auto max-w-5xl px-5 pb-12 pt-8 sm:px-8 sm:pb-16 sm:pt-12">
           <Link href="/magazines" className="inline-flex items-center gap-2 text-sm font-bold text-amber-300 hover:text-white"><ArrowRight size={17}/> بازگشت به مجلات</Link>
+          <img src="/images/masir-konkur-honarestani.svg" alt="مسیر دانشگاهی هنرستانی‌ها از مهارت‌آموزی تا انتخاب رشته و ورود به دانشگاه" width="1200" height="675" className="mt-7 block h-auto max-h-[390px] w-full rounded-3xl border border-white/10 object-cover shadow-2xl" />
           <div className="mt-8 flex flex-wrap items-center gap-3 text-xs font-bold text-slate-300">
             <span className="rounded-full border border-amber-300/30 bg-amber-300/10 px-3 py-1.5 text-amber-200">کنکور و دانشگاه</span>
             <span className="inline-flex items-center gap-1"><Clock3 size={14}/> ۱۲ دقیقه مطالعه</span>
