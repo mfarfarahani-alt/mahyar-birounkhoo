@@ -66,7 +66,9 @@ jobs:
           mkdir -p deploy/.next release-upload/scripts asset-upload/images
           # Upload only the new magazine cover; preserve all other hosted public assets.
           cp public/images/art-entrance-exam.webp asset-upload/images/
+          cp public/images/how-to-talk-to-concours-student.svg asset-upload/images/
           test -s asset-upload/images/art-entrance-exam.webp
+          test -s asset-upload/images/how-to-talk-to-concours-student.svg
 
           cp -a .next/standalone/. deploy/
           mkdir -p deploy/.next/static
