@@ -145,6 +145,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.6,
     },
     {
+      url: `${BASE_URL}/magazines/art-entrance-exam`,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/final-exam-archive`,
       changeFrequency: "monthly",
       priority: 0.7,
