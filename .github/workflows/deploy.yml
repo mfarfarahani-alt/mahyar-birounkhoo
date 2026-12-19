@@ -69,6 +69,8 @@ jobs:
           cp public/images/how-to-talk-to-concours-student.svg asset-upload/images/
           cp public/images/parents-mistakes-konkur.svg asset-upload/images/
           cp public/images/rumination-study.svg asset-upload/images/
+          cp public/images/slow-reading-cover.svg asset-upload/images/
+          test -s asset-upload/images/slow-reading-cover.svg
           cp public/images/masir-konkur-honarestani-cover.svg asset-upload/images/
           test -s asset-upload/images/masir-konkur-honarestani-cover.svg
           test -s asset-upload/images/art-entrance-exam.webp
