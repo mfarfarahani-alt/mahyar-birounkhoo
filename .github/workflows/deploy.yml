@@ -62,8 +62,11 @@ jobs:
         run: |
           set -euo pipefail
 
-          rm -rf deploy release-upload
-          mkdir -p deploy/.next release-upload/scripts
+          rm -rf deploy release-upload asset-upload
+          mkdir -p deploy/.next release-upload/scripts asset-upload/images
+          # Upload only the new magazine cover; preserve all other hosted public assets.
+          cp public/images/art-entrance-exam.webp asset-upload/images/
+          test -s asset-upload/images/art-entrance-exam.webp
 
           cp -a .next/standalone/. deploy/
           mkdir -p deploy/.next/static
@@ -119,3 +122,20 @@ jobs:
             **/.git*/**
             .htaccess
             nodevenv/**
+
+      - name: Upload the new magazine cover without touching other public assets
+        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_HOST }}
+          port: ${{ secrets.FTP_PORT }}
+          protocol: ftps
+          security: loose
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          local-dir: ./asset-upload/
+          server-dir: ./public/
+          state-name: .github-actions-art-image-state.json
+          dangerous-clean-slate: false
+          timeout: 600000
+          log-level: standard
