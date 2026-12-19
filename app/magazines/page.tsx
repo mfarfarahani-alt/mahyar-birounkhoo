@@ -378,7 +378,7 @@ export default function MagazinesPage() {
           className="group mt-6 grid overflow-hidden rounded-[1.75rem] border border-slate-100 bg-white shadow-lg shadow-slate-200/50 transition duration-300 hover:-translate-y-1 hover:shadow-xl md:grid-cols-[0.9fr_1.1fr]"
         >
           <div className="relative aspect-[16/9] min-h-64 w-full overflow-hidden bg-gradient-to-br from-[#101d35] via-[#213a60] to-[#345477]">
-            <img src="/images/masir-konkur-honarestani.svg?v=2" alt="تصویر مسیر کنکور هنرستانی‌ها و ورود به دانشگاه" width="1200" height="675" className="absolute inset-0 block h-full w-full object-cover" />
+            <img src="/images/masir-konkur-honarestani-cover.svg" alt="تصویر مسیر کنکور هنرستانی‌ها و ورود به دانشگاه" width="1200" height="675" className="absolute inset-0 block h-full w-full object-cover" />
             <span className="absolute bottom-5 right-5 z-10 rounded-full bg-[#101d35]/90 px-3 py-1.5 text-xs font-bold text-amber-200 shadow-lg">هنرستان و دانشگاه</span>
           </div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
