@@ -377,9 +377,9 @@ export default function MagazinesPage() {
           href="/magazines/masir-konkur-honarestani"
           className="group mt-6 grid overflow-hidden rounded-[1.75rem] border border-slate-100 bg-white shadow-lg shadow-slate-200/50 transition duration-300 hover:-translate-y-1 hover:shadow-xl md:grid-cols-[0.9fr_1.1fr]"
         >
-          <div className="relative flex min-h-64 items-center justify-center overflow-hidden bg-gradient-to-br from-[#101d35] via-[#213a60] to-[#345477] p-4">
-            <img src="/images/masir-konkur-honarestani.svg" alt="مسیر دانشگاهی هنرستانی‌ها از مهارت‌آموزی تا انتخاب رشته و ورود به دانشگاه" width="1200" height="675" className="relative z-10 block h-auto max-h-80 w-full rounded-2xl object-cover shadow-2xl ring-1 ring-white/20" />
-            <span className="absolute bottom-7 right-7 rounded-full bg-[#101d35]/85 px-3 py-1.5 text-xs font-bold text-amber-200 backdrop-blur">هنرستان و دانشگاه</span>
+          <div className="relative aspect-[16/9] min-h-64 w-full overflow-hidden bg-gradient-to-br from-[#101d35] via-[#213a60] to-[#345477]">
+            <img src="/images/masir-konkur-honarestani.svg?v=2" alt="تصویر مسیر کنکور هنرستانی‌ها و ورود به دانشگاه" width="1200" height="675" className="absolute inset-0 block h-full w-full object-cover" />
+            <span className="absolute bottom-5 right-5 z-10 rounded-full bg-[#101d35]/90 px-3 py-1.5 text-xs font-bold text-amber-200 shadow-lg">هنرستان و دانشگاه</span>
           </div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex flex-wrap items-center gap-3 text-xs font-bold text-slate-400">
