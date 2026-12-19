@@ -325,8 +325,12 @@ export default function MagazinesPage() {
 
         <Link
           href="/magazines/slow-reading-solutions"
-          className="group mt-6 overflow-hidden rounded-[1.75rem] border border-slate-100 bg-white shadow-lg shadow-slate-200/50 transition duration-300 hover:-translate-y-1 hover:shadow-xl"
+          className="group mt-6 grid overflow-hidden rounded-[1.75rem] border border-slate-100 bg-white shadow-lg shadow-slate-200/50 transition duration-300 hover:-translate-y-1 hover:shadow-xl md:grid-cols-[0.9fr_1.1fr]"
         >
+          <div className="relative flex min-h-64 items-center justify-center overflow-hidden bg-gradient-to-br from-[#101d35] via-[#213a60] to-[#345477] p-5">
+            <img src="/images/slow-reading.jpg" alt="کندخوانی چیست؟ راهکارهای مؤثر برای افزایش سرعت مطالعه دانش‌آموزان" width="1536" height="1024" className="relative z-10 block h-auto max-h-80 w-full rounded-2xl object-cover shadow-2xl ring-1 ring-white/20" />
+            <span className="absolute bottom-7 right-7 rounded-full bg-[#101d35]/85 px-3 py-1.5 text-xs font-bold text-amber-200 backdrop-blur">روش‌های مطالعه و یادگیری</span>
+          </div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex flex-wrap items-center gap-3 text-xs font-bold text-slate-400">
               <span className="rounded-full bg-amber-50 px-3 py-1.5 text-amber-800">مهارت‌های مطالعه</span>
