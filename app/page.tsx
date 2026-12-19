@@ -1,4 +1,5 @@
 import HomeNews from "@/components/home/HomeNews";
+import MagazinesCarousel from "@/components/home/MagazinesCarousel";
 import Hero from "@/components/home/Hero";
 import About from "@/components/about/About";
 import ExamCountdown from "@/components/home/ExamCountdown";
@@ -201,6 +202,12 @@ export default async function Home() {
          ===================================================== */}
 
       <HomeNews />
+
+      {/* =====================================================
+          مجلات و مقاله‌های آموزشی (نمایش چرخشی همه مطالب)
+         ===================================================== */}
+
+      <MagazinesCarousel />
 
       {/* =====================================================
           آزمون‌های خودشناسی
