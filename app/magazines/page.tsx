@@ -377,12 +377,8 @@ export default function MagazinesPage() {
           href="/magazines/masir-konkur-honarestani"
           className="group mt-6 grid overflow-hidden rounded-[1.75rem] border border-slate-100 bg-white shadow-lg shadow-slate-200/50 transition duration-300 hover:-translate-y-1 hover:shadow-xl md:grid-cols-[0.9fr_1.1fr]"
         >
-          <div className="relative flex min-h-64 items-center justify-center overflow-hidden bg-gradient-to-br from-[#101d35] via-[#213a60] to-[#345477] p-5">
-            <div className="relative z-10 flex min-h-48 w-full max-w-[420px] flex-col items-center justify-center rounded-2xl border border-white/15 bg-[#172b4c]/80 p-6 text-center shadow-2xl">
-              <span className="text-3xl font-black text-amber-300">University Path</span>
-              <span className="mt-4 text-xl font-black leading-9 text-white">مسیر دانشگاهی هنرستانی‌ها</span>
-              <span className="mt-2 text-sm leading-7 text-slate-200">کنکور هنر، کاردانی ویژه و راه‌های ادامه تحصیل</span>
-            </div>
+          <div className="relative flex min-h-64 items-center justify-center overflow-hidden bg-gradient-to-br from-[#101d35] via-[#213a60] to-[#345477] p-4">
+            <img src="/images/masir-konkur-honarestani.svg" alt="مسیر دانشگاهی هنرستانی‌ها از مهارت‌آموزی تا انتخاب رشته و ورود به دانشگاه" width="1200" height="675" className="relative z-10 block h-auto max-h-80 w-full rounded-2xl object-cover shadow-2xl ring-1 ring-white/20" />
             <span className="absolute bottom-7 right-7 rounded-full bg-[#101d35]/85 px-3 py-1.5 text-xs font-bold text-amber-200 backdrop-blur">هنرستان و دانشگاه</span>
           </div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
