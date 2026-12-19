@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101d35"/><stop offset="1" stop-color="#294b70"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe29a"/><stop offset="1" stop-color="#e9a928"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#071326" flood-opacity=".35"/></filter>
+</defs>
+<rect width="1200" height="675" rx="38" fill="url(#bg)"/>
+<circle cx="1030" cy="95" r="180" fill="#6d91b5" opacity=".12"/><circle cx="120" cy="610" r="220" fill="#e9a928" opacity=".08"/>
+<path d="M75 515 C255 390 350 505 495 350 S760 220 1070 100" fill="none" stroke="#f4c65f" stroke-width="9" stroke-linecap="round" stroke-dasharray="2 24" opacity=".8"/>
+<g filter="url(#shadow)">
+ <rect x="95" y="130" width="350" height="400" rx="28" fill="#f8fafc"/>
+ <rect x="122" y="160" width="296" height="24" rx="12" fill="#e7edf5"/>
+ <rect x="122" y="205" width="296" height="175" rx="18" fill="#dce8f4"/>
+ <path d="M150 345 L225 255 L282 310 L330 240 L390 345Z" fill="#7898b6"/>
+ <path d="M150 345 L225 285 L265 330 L320 275 L390 345Z" fill="#294b70"/>
+ <path d="M145 410h245M145 442h205M145 474h230" stroke="#b8c7d8" stroke-width="12" stroke-linecap="round"/>
+ <rect x="475" y="350" width="220" height="165" rx="24" fill="#fff" transform="rotate(-7 475 350)"/>
+ <rect x="500" y="380" width="170" height="16" rx="8" fill="#e9a928" transform="rotate(-7 500 380)"/>
+ <circle cx="555" cy="450" r="43" fill="#e9a928"/><circle cx="555" cy="450" r="19" fill="#fff"/>
+ <path d="M605 485l48-70" stroke="#294b70" stroke-width="12" stroke-linecap="round"/>
+ <rect x="740" y="270" width="335" height="230" rx="28" fill="#fff" opacity=".97"/>
+ <rect x="775" y="305" width="265" height="155" rx="18" fill="#e8eef5"/>
+ <path d="M800 430l70-70 55 42 65-78 35 33v63z" fill="#86a4bf"/>
+ <path d="M800 430l70-45 55 25 65-60 35 30v50z" fill="#315777"/>
+ <path d="M795 480h220" stroke="#d4dce6" stroke-width="10" stroke-linecap="round"/>
+</g>
+<g transform="translate(840 65)" filter="url(#shadow)">
+ <path d="M0 65L160 0l160 65-160 65z" fill="#f2c65d"/>
+ <path d="M55 90v65c65 48 145 48 210 0V90l-105 43z" fill="#d99c27"/>
+ <path d="M320 65v105" stroke="#f4d17c" stroke-width="9"/>
+ <circle cx="320" cy="183" r="13" fill="#f4d17c"/>
+</g>
+<g fill="#f4c65f">
+ <circle cx="510" cy="135" r="10"/><circle cx="690" cy="175" r="7"/><circle cx="1100" cy="535" r="9"/>
+</g>
+<g fill="#fff" opacity=".92">
+ <text x="600" y="585" text-anchor="middle" font-family="Vazirmatn,Arial,sans-serif" font-size="35" font-weight="700">مسیر دانشگاهی هنرستانی‌ها</text>
+ <text x="600" y="630" text-anchor="middle" font-family="Vazirmatn,Arial,sans-serif" font-size="20">از مهارت‌آموزی تا انتخاب رشته و ورود به دانشگاه</text>
+</g>
+</svg>
