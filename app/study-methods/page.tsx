@@ -1,0 +1,45 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+import { ArrowLeft, BookOpen, FlaskConical } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "روش مطالعه دروس کنکور",
+  description: "راهنمای روش مطالعه دروس کنکور؛ آموزش اصولی، برنامه‌ریزی، تست‌زنی و مرور برای یادگیری مؤثر.",
+  alternates: { canonical: "/study-methods" },
+};
+
+export default function StudyMethodsPage() {
+  return (
+    <main dir="rtl" className="min-h-screen bg-[#f7f8fb] pb-16">
+      <section className="relative overflow-hidden bg-[#101d35] text-white">
+        <div className="absolute -left-20 -top-24 h-72 w-72 rounded-full bg-amber-400/10 blur-3xl" />
+        <div className="relative mx-auto max-w-6xl px-5 py-14 sm:px-8 sm:py-20">
+          <p className="text-sm font-bold text-amber-300">ابزار کنکور</p>
+          <h1 className="mt-4 text-3xl font-black leading-[1.7] sm:text-5xl">روش مطالعه</h1>
+          <p className="mt-4 max-w-2xl text-sm leading-8 text-slate-300 sm:text-base">
+            راهنماهای کاربردی برای یادگیری عمیق، تمرین هدفمند، تحلیل آزمون و مرور اصولی درس‌های کنکور.
+          </p>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-5 pt-10 sm:px-8">
+        <div className="mb-6">
+          <h2 className="text-2xl font-black text-[#14233e]">راهنمای درس‌ها</h2>
+          <p className="mt-2 text-sm leading-7 text-slate-600">برای مشاهده راهنمای کامل، درس موردنظر را انتخاب کنید.</p>
+        </div>
+        <Link href="/study-methods/chemistry" className="group grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
+          <div className="relative min-h-56 overflow-hidden bg-[#0c2638]">
+            <img src="https://s6.uupload.ir/files/file_000000008e1c8210a55116c6e611401c_oa03z.jpg" alt="دیمیتری مندلیف؛ راهنمای روش مطالعه شیمی" className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
+          </div>
+          <div className="flex flex-col justify-center p-6 sm:p-9">
+            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-amber-700"><FlaskConical size={25}/></div>
+            <p className="mt-5 text-xs font-bold text-amber-700">درس تخصصی ریاضی و تجربی</p>
+            <h3 className="mt-2 text-2xl font-black text-[#14233e]">روش مطالعه شیمی</h3>
+            <p className="mt-3 text-sm leading-8 text-slate-600">راهنمای جامع مطالعه مفهومی، محاسبات، تست آموزشی و زمان‌دار، راهبرد هر پایه و تحلیل تست‌های شیمی.</p>
+            <span className="mt-5 inline-flex items-center gap-2 text-sm font-black text-[#14233e] group-hover:text-amber-700">مشاهده راهنما <ArrowLeft size={17}/></span>
+          </div>
+        </Link>
+      </section>
+    </main>
+  );
+}
