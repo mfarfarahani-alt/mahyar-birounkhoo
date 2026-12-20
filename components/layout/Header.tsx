@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Menu, X, Phone, ChevronDown, Percent, Timer, BookOpen, FlaskConical } from "lucide-react";
+import { Menu, X, Phone, ChevronDown, Percent, Timer, BookOpen } from "lucide-react";
 import { useState } from "react";
 
 const menuItems = [
