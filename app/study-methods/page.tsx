@@ -92,8 +92,8 @@ export default function StudyMethodsPage() {
         </Link>
 
         <Link href="/study-methods/geology" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="flex min-h-56 items-center justify-center overflow-hidden bg-gradient-to-br from-teal-950 via-emerald-900 to-slate-800 text-emerald-200">
-            <div className="flex h-28 w-28 items-center justify-center rounded-full border border-emerald-200/30 bg-white/5"><Mountain size={58}/></div>
+          <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
+            <img src="https://s6.uupload.ir/files/file_0000000001cc82109adceebb2d5a38c0_2x1pr.jpg" alt="راهنمای جامع روش مطالعه زمین‌شناسی" className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
           </div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-teal-50 text-teal-700"><Mountain size={25}/></div>
