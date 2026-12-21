@@ -117,6 +117,19 @@ export default function StudyMethodsPage() {
           </div>
         </Link>
 
+        <Link href="/study-methods/logic-philosophy" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
+          <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
+            <img src="https://s6.uupload.ir/files/منطق_و_فلسفه_مطالعه_کنکور_۱۴۰۵_55a3b.jpg" alt="راهنمای جامع روش مطالعه منطق و فلسفه کنکور انسانی" className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
+          </div>
+          <div className="flex flex-col justify-center p-6 sm:p-9">
+            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-indigo-50 text-indigo-700"><BookOpen size={25}/></div>
+            <p className="mt-5 text-xs font-bold text-indigo-700">درس تخصصی علوم انسانی</p>
+            <h3 className="mt-2 text-2xl font-black text-[#14233e]">روش مطالعه منطق و فلسفه</h3>
+            <p className="mt-3 text-sm leading-8 text-slate-600">راهنمای منطق دهم، فلسفه یازدهم و دوازدهم؛ شامل بودجه‌بندی ۲۳۵ سؤال، روش مطالعه، تست‌زنی و مرور.</p>
+            <span className="mt-5 inline-flex items-center gap-2 text-sm font-black text-[#14233e] group-hover:text-indigo-700">مشاهده راهنما <ArrowLeft size={17}/></span>
+          </div>
+        </Link>
+
         <Link href="/study-methods/sociology" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
           <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
             <img src="https://s6.uupload.ir/files/جامعه_شناسی؛_جامعه_و_آموزشiranian_content_ncs5q.jpg" alt="راهنمای جامع روش مطالعه جامعه‌شناسی کنکور انسانی" className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
