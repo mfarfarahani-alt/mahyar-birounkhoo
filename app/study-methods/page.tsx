@@ -260,6 +260,19 @@ export default function StudyMethodsPage() {
             <span className="mt-5 inline-flex items-center gap-2 text-sm font-black text-[#14233e] group-hover:text-amber-700">مشاهده راهنما <ArrowLeft size={17}/></span>
           </div>
         </Link>
+
+        <Link href="/study-methods/health-hygiene" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
+          <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
+            <img src="https://s6.uupload.ir/files/file_00000000fb7082108d72da84957049e7_fcfuz.jpg" alt="راهنمای جامع روش مطالعه سلامت و بهداشت پایه دوازدهم" className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
+          </div>
+          <div className="flex flex-col justify-center p-6 sm:p-9">
+            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-amber-700"><BookOpen size={25}/></div>
+            <p className="mt-5 text-xs font-bold text-amber-700">درس عمومی امتحانات نهایی</p>
+            <h3 className="mt-2 text-2xl font-black text-[#14233e]">راهنمای جامع روش مطالعه سلامت و بهداشت</h3>
+            <p className="mt-3 text-sm leading-8 text-slate-600">ویژه پایه دوازدهم و تمامی رشته‌ها؛ شامل ۶ فصل و ۱۴ درس، روش مطالعه، پاسخ‌گویی تشریحی، بارم‌بندی و برنامه مرور ۱۰ روزه.</p>
+            <span className="mt-5 inline-flex items-center gap-2 text-sm font-black text-[#14233e] group-hover:text-amber-700">مشاهده راهنما <ArrowLeft size={17}/></span>
+          </div>
+        </Link>
       </section>
     </main>
   );
