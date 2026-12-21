@@ -77,6 +77,19 @@ export default function StudyMethodsPage() {
           <div className="relative min-h-56 overflow-hidden bg-[#101d35]"><img src="https://s6.uupload.ir/files/file_0000000029148210b81a3015db4bc9c7_o166j.jpg" alt="گوتفرید ویلهلم لایبنیتس؛ راهنمای روش مطالعه حسابان" className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" /></div>
           <div className="flex flex-col justify-center p-6 sm:p-9"><div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-amber-700"><Calculator size={25}/></div><p className="mt-5 text-xs font-bold text-amber-700">درس تخصصی رشته ریاضی و فیزیک</p><h3 className="mt-2 text-2xl font-black text-[#14233e]">روش مطالعه حسابان</h3><p className="mt-3 text-sm leading-8 text-slate-600">راهنمای ریاضی دهم، حسابان یازدهم و دوازدهم؛ شامل فصل‌بندی، حد، مشتق، تمرین، تست‌زنی و تحلیل خطا.</p><span className="mt-5 inline-flex items-center gap-2 text-sm font-black text-[#14233e] group-hover:text-amber-700">مشاهده راهنما <ArrowLeft size={17}/></span></div>
         </Link>
+
+        <Link href="/study-methods/biology" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
+          <div className="relative min-h-56 overflow-hidden bg-[#123326]">
+            <img src="https://s6.uupload.ir/files/file_000000002f64820a886ccbdca4fe016b_m0y80.jpg" alt="راهنمای جامع روش مطالعه زیست‌شناسی کنکور ۱۴۰۵" className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
+          </div>
+          <div className="flex flex-col justify-center p-6 sm:p-9">
+            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-700"><BookOpen size={25}/></div>
+            <p className="mt-5 text-xs font-bold text-emerald-700">درس تخصصی علوم تجربی</p>
+            <h3 className="mt-2 text-2xl font-black text-[#14233e]">روش مطالعه زیست‌شناسی</h3>
+            <p className="mt-3 text-sm leading-8 text-slate-600">راهنمای جامع زیست دهم، یازدهم و دوازدهم؛ شامل مطالعه متن، تحلیل شکل‌ها، مفاهیم ترکیبی، تست‌زنی و مرور فعال.</p>
+            <span className="mt-5 inline-flex items-center gap-2 text-sm font-black text-[#14233e] group-hover:text-emerald-700">مشاهده راهنما <ArrowLeft size={17}/></span>
+          </div>
+        </Link>
       </section>
     </main>
   );
