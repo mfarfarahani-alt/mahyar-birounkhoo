@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowLeft, BookOpen, FlaskConical, Atom, Calculator, Shapes, Network, ChartNoAxesCombined } from "lucide-react";
+import { ArrowLeft, BookOpen, FlaskConical, Atom, Calculator, Shapes, Network, ChartNoAxesCombined, Mountain } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "روش مطالعه دروس کنکور",
@@ -88,6 +88,19 @@ export default function StudyMethodsPage() {
             <h3 className="mt-2 text-2xl font-black text-[#14233e]">روش مطالعه زیست‌شناسی</h3>
             <p className="mt-3 text-sm leading-8 text-slate-600">راهنمای جامع زیست دهم، یازدهم و دوازدهم؛ شامل مطالعه متن، تحلیل شکل‌ها، مفاهیم ترکیبی، تست‌زنی و مرور فعال.</p>
             <span className="mt-5 inline-flex items-center gap-2 text-sm font-black text-[#14233e] group-hover:text-emerald-700">مشاهده راهنما <ArrowLeft size={17}/></span>
+          </div>
+        </Link>
+
+        <Link href="/study-methods/geology" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
+          <div className="flex min-h-56 items-center justify-center overflow-hidden bg-gradient-to-br from-teal-950 via-emerald-900 to-slate-800 text-emerald-200">
+            <div className="flex h-28 w-28 items-center justify-center rounded-full border border-emerald-200/30 bg-white/5"><Mountain size={58}/></div>
+          </div>
+          <div className="flex flex-col justify-center p-6 sm:p-9">
+            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-teal-50 text-teal-700"><Mountain size={25}/></div>
+            <p className="mt-5 text-xs font-bold text-teal-700">درس مشترک علوم تجربی و ریاضی</p>
+            <h3 className="mt-2 text-2xl font-black text-[#14233e]">روش مطالعه زمین‌شناسی</h3>
+            <p className="mt-3 text-sm leading-8 text-slate-600">راهنمای جامع زمین‌شناسی یازدهم؛ شامل فصل‌بندی، مفاهیم علمی، شکل‌ها و نقشه‌ها، تست‌زنی و مرور.</p>
+            <span className="mt-5 inline-flex items-center gap-2 text-sm font-black text-[#14233e] group-hover:text-teal-700">مشاهده راهنما <ArrowLeft size={17}/></span>
           </div>
         </Link>
       </section>
