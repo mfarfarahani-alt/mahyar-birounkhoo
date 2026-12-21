@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowLeft, BookOpen, FlaskConical, Atom, Calculator, Shapes } from "lucide-react";
+import { ArrowLeft, BookOpen, FlaskConical, Atom, Calculator, Shapes, Network } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "روش مطالعه دروس کنکور",
