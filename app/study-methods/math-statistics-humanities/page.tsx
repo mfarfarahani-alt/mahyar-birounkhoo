@@ -22,12 +22,12 @@ const tableClass="w-full min-w-[420px] text-right text-sm";
 function DataTable({ headers, rows }: { headers: string[]; rows: string[][] }) {
   return <div className="overflow-x-auto rounded-2xl border border-slate-200"><table className={tableClass}><thead className="bg-[#14233e] text-white"><tr>{headers.map(h=><th key={h} className="px-4 py-3">{h}</th>)}</tr></thead><tbody>{rows.map((row,i)=><tr key={i} className={i%2===0?"bg-slate-50":"bg-white"}>{row.map((v,j)=>j===0?<th key={j} className="px-4 py-3 font-bold text-slate-800">{v}</th>:<td key={j} className="px-4 py-3">{v}</td>)}</tr>)}</tbody></table></div>;
 }
-const chapters = [
+const chapters: [string, [string, string][]][] = [
 ["ریاضی و آمار ۱؛ دهم", [["۱","عبارت‌های جبری"],["۲","معادله درجه دوم"],["۳","تابع"],["۴","کار با داده‌های آماری"],["۵","نمایش داده‌ها"]]],
 ["ریاضی و آمار ۲؛ یازدهم", [["۱","آشنایی با منطق و استدلال ریاضی"],["۲","تابع"],["۳","آمار"]]],
 ["ریاضی و آمار ۳؛ دوازدهم", [["۱","آمار و احتمال"],["۲","الگوهای خطی"],["۳","الگوهای غیرخطی"]]]
 ];
-const topics = [
+const topics: [string, [string, string][]][] = [
 ["دهم؛ ریاضی و آمار ۱",[
 ["عبارت‌های جبری و معادله درجه دوم","اتحادها: (a+b)²=a²+2ab+b²، (a−b)²=a²−2ab+b² و (a+b)(a−b)=a²−b². اتحاد را از معادله تشخیص دهید؛ اتحاد همواره برقرار است. برای تجزیه، عامل مشترک و تفاضل دو مربع را تمرین کنید. مثال: (x+3)²=x²+6x+9 و x²−25=(x−5)(x+5)."],
 ["عبارت‌های گویا","مخرج نباید صفر شود؛ ابتدا مقدارهای غیرمجاز را تعیین و سپس صورت و مخرج را تجزیه کنید. فقط عامل مشترک قابل حذف است، نه جمله‌های جداشده با جمع یا تفریق. در (x²−9)/(x−3)، عبارت ساده‌شده x+3 است، اما شرط x≠3 باقی می‌ماند."],
