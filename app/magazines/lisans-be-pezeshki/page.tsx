@@ -25,8 +25,8 @@ const resources = [
 ];
 const languageRows = [["MHLE","۵۰"],["MSRT","۵۰"],["MCHE","۵۰"],["IELTS Academic","۵"],["TOEFL iBT","۶۰"],["TOEFL PBT","۴۸۰"],["TOLIMO","۴۸۰"],["MELAB","۷۰"]];
 const weekly = [["شنبه","فیزیولوژی و مرور"],["یکشنبه","علوم تشریح"],["دوشنبه","بیوشیمی و تست"],["سه‌شنبه","میکروب‌شناسی و ایمنی‌شناسی"],["چهارشنبه","اپیدمیولوژی و خدمات سلامت"],["پنجشنبه","روان‌شناسی و تفکر نقاد"],["جمعه","آزمون جامع، تحلیل و مرور هفتگی"]];
-function DataTable({ rows, headers }: { rows: string[][]; headers: [string,string] }) {
-  return <div className="mt-4 overflow-x-auto rounded-2xl border border-slate-200"><table className="w-full min-w-[280px] text-sm"><thead className="bg-slate-100 text-slate-800"><tr>{headers.map(x=><th key={x} className="px-4 py-3 text-right font-extrabold">{x}</th>)}</tr></thead><tbody>{rows.map((r,i)=><tr key={r[0]} className={i%2?"bg-slate-50":"bg-white"}><td className="border-t border-slate-100 px-4 py-3 text-slate-700">{r[0]}</td><td className="border-t border-slate-100 px-4 py-3 font-semibold text-slate-700">{r[1]}</td></tr>)}</tbody></table></div>;
+function DataTable({ rows, headers }: { rows: string[][]; headers: string[] }) {
+  return <div className="mt-4 overflow-x-auto rounded-2xl border border-slate-200"><table className="w-full min-w-[280px] text-sm"><thead className="bg-slate-100 text-slate-800"><tr>{headers.map(x=><th key={x} className="px-4 py-3 text-right font-extrabold">{x}</th>)}</tr></thead><tbody>{rows.map((r,i)=><tr key={r[0]} className={i%2?"bg-slate-50":"bg-white"}>{r.map((cell,j)=><td key={j} className="border-t border-slate-100 px-4 py-3 text-slate-700">{cell}</td>)}</tr>)}</tbody></table></div>;
 }
 function Section({ title, children, id }: { title: string; children: React.ReactNode; id?: string }) {
   return <section id={id} className="mt-7 scroll-mt-24 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9"><h2 className="text-xl font-black leading-9 text-[#14233e] sm:text-2xl">{title}</h2><div className="mt-4 space-y-3 text-sm leading-9 text-slate-600">{children}</div></section>;
