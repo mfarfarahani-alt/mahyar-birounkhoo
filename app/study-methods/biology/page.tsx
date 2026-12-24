@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowRight, BookOpen, Clock3, GraduationCap, Leaf } from "lucide-react";
 
-const imageUrl = "https://s6.uupload.ir/files/file_000000002f64820a886ccbdca4fe016b_m0y80.jpg";
+const imageUrl = "https://s6.uupload.ir/files/file_000000002f64820a886ccbdca4fe016b_9608239980232_kzm2c.jpg";
 
 export const metadata: Metadata = {
   title: "روش مطالعه زیست‌شناسی کنکور ۱۴۰۵ | راهنمای جامع",
