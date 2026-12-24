@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "راهنمای جامع روش مطالعه اقتصاد برای کنکور انسانی",
     description: "راهنمای مرحله‌به‌مرحله مطالعه اقتصاد، تست‌زنی، مرور و تحلیل آزمون ویژه داوطلبان علوم انسانی.",
-    images: [{ url: "https://s6.uupload.ir/files/اقتصاد_با_آدام_اسمیت_روش_مطالعه_اصولی_fywx1.jpg", width: 1200, height: 800, alt: "آدام اسمیت؛ راهنمای روش مطالعه اقتصاد" }],
+    images: [{ url: "https://s6.uupload.ir/files/اقتصاد_با_آدام_اسمیت_روش_مطالعه_اصولی_garvq.png", width: 1200, height: 800, alt: "آدام اسمیت؛ راهنمای روش مطالعه اقتصاد" }],
   },
 };
 
@@ -54,7 +54,7 @@ export default function EconomicsStudyMethodPage() {
    <p className="mt-5 max-w-3xl text-sm leading-8 text-slate-300 sm:text-base">ویژه داوطلبان کنکور علوم انسانی | نظام آموزشی جدید | ۱۴۰۵</p>
    <div className="mt-8 flex items-center gap-3"><div className="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-400/15 text-amber-300"><GraduationCap size={23}/></div><div><p className="text-sm font-extrabold">راهنمای آموزشی مهیار بیرون‌خو</p><p className="mt-1 text-xs text-slate-400">تهیه‌شده برای بخش مشاوره تحصیلی سایت مهیار</p></div></div>
   </div></header>
-  <div className="relative mx-auto -mt-6 max-w-5xl px-5"><img src="https://s6.uupload.ir/files/اقتصاد_با_آدام_اسمیت_روش_مطالعه_اصولی_fywx1.jpg" alt="آدام اسمیت؛ راهنمای جامع روش مطالعه اقتصاد" width="1200" height="800" fetchPriority="high" className="h-auto max-h-[560px] w-full rounded-3xl object-cover shadow-xl ring-1 ring-slate-200"/></div>
+  <div className="relative mx-auto -mt-6 max-w-5xl px-5"><img src="https://s6.uupload.ir/files/اقتصاد_با_آدام_اسمیت_روش_مطالعه_اصولی_garvq.png" alt="آدام اسمیت؛ راهنمای جامع روش مطالعه اقتصاد" width="1200" height="800" fetchPriority="high" className="h-auto max-h-[560px] w-full rounded-3xl object-cover shadow-xl ring-1 ring-slate-200"/></div>
   <div className="mx-auto grid max-w-5xl gap-8 px-5 pt-8 sm:px-8 lg:grid-cols-[minmax(0,1fr)_250px] lg:gap-10"><article className="min-w-0">
    <Section id="intro" title="۱. شناخت درس اقتصاد"><p>اقتصاد از درس‌های اختصاصی رشته علوم انسانی است و یادگیری موفق آن به ترکیب درک مفاهیم، تسلط بر متن کتاب، تحلیل نمودارها و حل مسئله نیاز دارد. بنابراین مطالعه صرفاً حفظی، روش مناسبی برای کسب نتیجه مطلوب نیست.</p><p className="font-bold text-[#14233e]">چهار مهارت اصلی موردنیاز:</p><ul className="list-disc space-y-1 pr-6"><li>یادگیری مفاهیم و اصطلاحات اقتصادی</li><li>تسلط بر متن، مثال‌ها، فعالیت‌ها و جزئیات کتاب درسی</li><li>حل مسائل و تحلیل نمودارها و جدول‌ها</li><li>تشخیص دام‌های تستی و مدیریت زمان</li></ul></Section>
    <Section id="chapters" title="۲. ساختار محتوایی کتاب اقتصاد"><p>در نسخه اولیه این راهنما، محتوای کتاب به چهار محور آموزشی تقسیم شده است. پیش از انتشار عمومی، عنوان فصل‌ها و درس‌ها باید با فایل PDF رسمیِ چاپ مورد استفاده داوطلب در سال تحصیلی ۱۴۰۵ تطبیق داده شود؛ زیرا تغییر چاپ یا اصلاح کتاب می‌تواند در عنوان‌ها و محدوده مباحث اثر بگذارد.</p>{chapters.map(([a,b])=><div key={a} className="rounded-2xl border border-slate-100 p-4"><h3 className="font-black text-[#14233e]">{a}</h3><p className="mt-1">{b}</p></div>)}</Section>
