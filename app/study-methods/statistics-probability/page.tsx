@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowRight, BookOpen, Clock3, GraduationCap, ChartNoAxesCombined } from "lucide-react";
 
-const imageUrl = "https://s6.uupload.ir/files/file_0000000009348210a44eaf7f35df78fc_rkwiy.jpg";
+const imageUrl = "https://s6.uupload.ir/files/file_0000000009348210a44eaf7f35df78fc_4ew3b.jpg";
 export const metadata: Metadata = {
   title: "روش مطالعه آمار و احتمال کنکور ۱۴۰۵ | راهنمای جامع",
   description: "راهنمای جامع آمار و احتمال یازدهم؛ مبانی ریاضیات، منطق و مجموعه‌ها، احتمال، آمار توصیفی و آمار استنباطی.",
