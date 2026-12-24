@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowRight, BookOpen, Clock3, GraduationCap, Network, Calculator } from "lucide-react";
 
-const imageUrl = "https://s6.uupload.ir/files/file_000000006af8820a922c1091cdd5e13b_nctq5.jpg";
+const imageUrl = "https://s6.uupload.ir/files/file_000000006af8820a922c1091cdd5e13b_x6j2z.jpg";
 export const metadata: Metadata = {
   title: "روش مطالعه ریاضیات گسسته کنکور ۱۴۰۵ | راهنمای جامع",
   description: "راهنمای جامع ریاضیات گسسته دوازدهم؛ نظریه اعداد، بخش‌پذیری، هم‌نهشتی، گراف و مدل‌سازی، ترکیبیات و روش‌های شمارش.",
