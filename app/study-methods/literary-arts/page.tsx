@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowRight, BookOpen, Clock3, GraduationCap } from "lucide-react";
 
-const cover = "https://s6.uupload.ir/files/persian_literary_arts_educational_banner_9xo17.jpg";
+const cover = "https://s6.uupload.ir/files/persian_literary_arts_educational_banner_g1k4b.png";
 export const metadata: Metadata = {
   title: "راهنمای جامع روش مطالعه علوم و فنون ادبی کنکور انسانی ۱۴۰۵",
   description: "بودجه‌بندی علوم و فنون ادبی دهم، یازدهم و دوازدهم؛ تاریخ ادبیات، آرایه‌ها، عروض، قافیه و قرابت معنایی.",
