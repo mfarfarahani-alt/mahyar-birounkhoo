@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101d35"/><stop offset="1" stop-color="#345477"/></linearGradient><radialGradient id="glow"><stop stop-color="#fbbf24" stop-opacity=".35"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/><circle cx="160" cy="90" r="330" fill="url(#glow)"/><circle cx="1060" cy="620" r="360" fill="url(#glow)"/>
+<g fill="none" stroke="#fbbf24" stroke-opacity=".35" stroke-width="4"><circle cx="930" cy="310" r="150"/><circle cx="930" cy="310" r="105"/><circle cx="930" cy="310" r="58"/><path d="M930 130v-42M930 532v-42M750 310h-42M1152 310h-42"/></g>
+<g fill="#f8fafc" text-anchor="middle" font-family="Tahoma,Arial,sans-serif"><text x="590" y="205" font-size="44" font-weight="700">چگونه برنامه‌ریزی درسی</text><text x="590" y="292" font-size="62" font-weight="900" fill="#fbbf24">شخصی‌سازی‌شده</text><text x="590" y="375" font-size="54" font-weight="700">داشته باشیم؟</text><text x="590" y="470" font-size="27" fill="#cbd5e1">برنامه‌ای متناسب با توانایی‌ها، اهداف و سبک زندگی</text></g>
+<rect x="345" y="520" width="490" height="5" rx="3" fill="#fbbf24" opacity=".8"/>
+</svg>
