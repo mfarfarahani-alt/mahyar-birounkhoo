@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowRight, Clock3, GraduationCap, Calculator } from "lucide-react";
 
-const imageUrl = "https://s6.uupload.ir/files/file_000000004c248210ad09b1ccc82a2e01_2yui8.jpg";
+const imageUrl = "https://s6.uupload.ir/files/file_000000004c248210ad09b1ccc82a2e01_esesr.jpg";
 
 export const metadata: Metadata = {
   title: "روش مطالعه ریاضی و آمار انسانی کنکور ۱۴۰۵ | راهنمای جامع",
