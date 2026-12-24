@@ -126,7 +126,7 @@ export default function PersonalizedStudyPlanningArticle() {
         <article className="min-w-0 space-y-6">
           <section className="rounded-3xl border border-slate-100 bg-white p-6 shadow-sm sm:p-9">
             <div className="mb-5 overflow-hidden rounded-2xl bg-slate-100">
-              <img src="/images/personalized-study-planning.svg" alt="چگونه برنامه‌ریزی درسی شخصی‌سازی‌شده داشته باشیم؟" className="block h-auto w-full" width="1200" height="675"/>
+              <img src="https://s6.uupload.ir/files/img_20261225_012349_270_pnru6.jpg" alt="چگونه برنامه‌ریزی درسی شخصی‌سازی‌شده داشته باشیم؟" className="block h-auto w-full" width="1200" height="675"/>
             </div>
             <p className="text-xs font-bold text-slate-400">تصویر شاخص مقاله</p>
           </section>
