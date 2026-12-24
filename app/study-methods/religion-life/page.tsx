@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowRight, ArrowLeft, BookOpen, Clock3, GraduationCap } from "lucide-react";
 
-const imageUrl = "https://s6.uupload.ir/files/file_000000007f5c821084cfa3777fc9f75b_(1)_l15m5.jpg";
+const imageUrl = "https://s6.uupload.ir/files/file_000000007f5c821084cfa3777fc9f75b_cmxza.jpg";
 export const metadata: Metadata = {
   title: "راهنمای جامع مطالعه دین و زندگی امتحان نهایی | انسانی، ریاضی و تجربی",
   description: "راهنمای مطالعه تشریحی دین و زندگی برای رشته‌های انسانی، ریاضی و تجربی؛ فصل‌بندی جداگانه کتاب‌ها، آیات و روایات، پاسخ‌نویسی و برنامه مرور.",
