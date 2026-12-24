@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowRight, ArrowLeft, BookOpen, Clock3, GraduationCap } from "lucide-react";
 
-const imageUrl = "https://s6.uupload.ir/files/file_000000000ec0821098fd3ef6e44d7294_zu7n4.jpg";
+const imageUrl = "https://s6.uupload.ir/files/file_000000000ec0821098fd3ef6e44d7294_p4hyh.jpg";
 export const metadata: Metadata = {
  title: "راهنمای جامع روش مطالعه هویت اجتماعی دوازدهم | امتحان نهایی",
  description: "راهنمای مطالعه هویت اجتماعی پایه دوازدهم؛ فصل‌بندی ۱۰ درس، مفاهیم مقایسه‌ای، پاسخ‌گویی تشریحی، بارم‌بندی و برنامه ۱۰ روزه.",
