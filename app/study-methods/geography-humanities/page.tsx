@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowRight, ArrowLeft, BookOpen, Clock3, GraduationCap } from "lucide-react";
 
-const imageUrl = "https://s6.uupload.ir/files/file_00000000089c8212bf9dfa643d3a4ba9_b3cpf.jpg";
+const imageUrl = "https://s6.uupload.ir/files/file_00000000089c8212bf9dfa643d3a4ba9_ay5l6.jpg";
 export const metadata: Metadata = {
   title: "راهنمای جامع روش مطالعه جغرافیا انسانی دهم تا دوازدهم | امتحان نهایی",
   description: "راهنمای جغرافیای انسانی دهم، یازدهم و دوازدهم؛ فصل‌بندی کتاب‌ها، نقشه‌خوانی، تحلیل نمودار، پاسخ‌گویی تشریحی و برنامه مرور ۱۵ روزه.",
