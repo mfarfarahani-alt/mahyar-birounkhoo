@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowRight, BookOpen, Clock3, GraduationCap } from "lucide-react";
 
-const cover = "https://s6.uupload.ir/files/منطق_و_فلسفه_مطالعه_کنکور_۱۴۰۵_55a3b.jpg";
+const cover = "https://s6.uupload.ir/files/منطق_و_فلسفه_مطالعه_کنکور_۱۴۰۵_mumra.png";
 export const metadata: Metadata = {
   title: "راهنمای جامع روش مطالعه منطق و فلسفه کنکور انسانی ۱۴۰۵",
   description: "راهنمای منطق دهم، فلسفه یازدهم و دوازدهم؛ بودجه‌بندی ۲۳۵ سؤال، روش مطالعه، تست‌زنی و مرور.",
