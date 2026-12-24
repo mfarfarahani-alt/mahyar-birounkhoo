@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowRight, ArrowLeft, BookOpen, Clock3, GraduationCap } from "lucide-react";
 
-const imageUrl = "https://s6.uupload.ir/files/file_000000001a4882109c4b2a34d7c83b14_cjbj7.jpg";
+const imageUrl = "https://s6.uupload.ir/files/file_000000001a4882109c4b2a34d7c83b14_iqolo.jpg";
 export const metadata: Metadata = {
   title: "راهنمای جامع روش مطالعه زبان انگلیسی | Vision 1، 2 و 3",
   description: "راهنمای مطالعه زبان انگلیسی دهم، یازدهم و دوازدهم؛ واژگان، گرامر، Reading، Listening، Writing و آمادگی امتحان نهایی.",
