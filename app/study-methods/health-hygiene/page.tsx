@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowRight, ArrowLeft, BookOpen, Clock3, GraduationCap } from "lucide-react";
 
-const imageUrl = "https://s6.uupload.ir/files/file_00000000fb7082108d72da84957049e7_fcfuz.jpg";
+const imageUrl = "https://s6.uupload.ir/files/file_00000000fb7082108d72da84957049e7_nljri.jpg";
 export const metadata: Metadata = {
   title: "راهنمای جامع روش مطالعه سلامت و بهداشت دوازدهم | امتحان نهایی",
   description: "راهنمای مطالعه سلامت و بهداشت پایه دوازدهم؛ فصل‌بندی ۶ فصل و ۱۴ درس، روش مطالعه، پاسخ‌گویی تشریحی، بارم‌بندی و برنامه مرور ۱۰ روزه.",
