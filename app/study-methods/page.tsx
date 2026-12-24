@@ -28,7 +28,9 @@ export default function StudyMethodsPage() {
           <p className="mt-2 text-sm leading-7 text-slate-600">برای مشاهده راهنمای کامل، درس موردنظر را انتخاب کنید.</p>
         </div>
         <Link href="/study-methods/chemistry" className="group grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/file_000000008e1c8210a55116c6e611401c_oa03z.jpg" alt="راهنمای تصویری روش مطالعه شیمی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
+          <div className="relative min-h-56 overflow-hidden bg-[#0c2638]">
+            <img src="https://s6.uupload.ir/files/file_000000008e1c8210a55116c6e611401c_oa03z.jpg" alt="راهنمای تصویری روش مطالعه شیمی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/>
+          </div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-amber-700"><FlaskConical size={25}/></div>
             <p className="mt-5 text-xs font-bold text-amber-700">درس تخصصی ریاضی و تجربی</p>
@@ -39,7 +41,9 @@ export default function StudyMethodsPage() {
         </Link>
 
         <Link href="/study-methods/physics" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/file_000000001f708210a6452b13ec18503f_vah64.jpg" alt="راهنمای تصویری روش مطالعه فیزیک" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
+          <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
+            <img src="https://s6.uupload.ir/files/file_000000001f708210a6452b13ec18503f_vah64.jpg" alt="راهنمای تصویری روش مطالعه فیزیک" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/>
+          </div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-sky-50 text-sky-700"><Atom size={25}/></div>
             <p className="mt-5 text-xs font-bold text-sky-700">درس تخصصی ریاضی و تجربی</p>
@@ -50,27 +54,27 @@ export default function StudyMethodsPage() {
         </Link>
 
         <Link href="/study-methods/math" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/file_0000000045d0820ab0024224d1ee87a7_c09h1.jpg" alt="راهنمای تصویری روش مطالعه ریاضی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
+          <div className="relative min-h-56 overflow-hidden bg-[#101d35]"><img src="https://s6.uupload.ir/files/file_0000000045d0820ab0024224d1ee87a7_c09h1.jpg" alt="راهنمای تصویری روش مطالعه ریاضی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
           <div className="flex flex-col justify-center p-6 sm:p-9"><div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-amber-700"><Calculator size={25}/></div><p className="mt-5 text-xs font-bold text-amber-700">درس تخصصی علوم تجربی</p><h3 className="mt-2 text-2xl font-black text-[#14233e]">روش مطالعه ریاضی</h3><p className="mt-3 text-sm leading-8 text-slate-600">راهنمای جامع فصل‌بندی ریاضی تجربی، آموزش مفهومی، حل تمرین، تست‌زنی، مرور و تحلیل آزمون.</p><span className="mt-5 inline-flex items-center gap-2 text-sm font-black text-[#14233e] group-hover:text-amber-700">مشاهده راهنما <ArrowLeft size={17}/></span></div>
         </Link>
 
         <Link href="/study-methods/statistics-probability" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/file_0000000009348210a44eaf7f35df78fc_rkwiy.jpg" alt="راهنمای تصویری روش مطالعه آمار و احتمال" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
+          <div className="relative min-h-56 overflow-hidden bg-[#101d35]"><img src="https://s6.uupload.ir/files/file_0000000009348210a44eaf7f35df78fc_rkwiy.jpg" alt="راهنمای تصویری روش مطالعه آمار و احتمال" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
           <div className="flex flex-col justify-center p-6 sm:p-9"><div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-700"><ChartNoAxesCombined size={25}/></div><p className="mt-5 text-xs font-bold text-emerald-700">درس تخصصی پایه یازدهم ریاضی و فیزیک</p><h3 className="mt-2 text-2xl font-black text-[#14233e]">روش مطالعه آمار و احتمال</h3><p className="mt-3 text-sm leading-8 text-slate-600">راهنمای آمار و احتمال یازدهم؛ شامل منطق و مجموعه‌ها، احتمال شرطی و استقلال، آمار توصیفی و آمار استنباطی.</p><span className="mt-5 inline-flex items-center gap-2 text-sm font-black text-[#14233e] group-hover:text-emerald-700">مشاهده راهنما <ArrowLeft size={17}/></span></div>
         </Link>
 
         <Link href="/study-methods/discrete-math" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/file_000000006af8820a922c1091cdd5e13b_nctq5.jpg" alt="راهنمای تصویری روش مطالعه ریاضی گسسته" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
+          <div className="relative min-h-56 overflow-hidden bg-[#101d35]"><img src="https://s6.uupload.ir/files/file_000000006af8820a922c1091cdd5e13b_nctq5.jpg" alt="راهنمای تصویری روش مطالعه ریاضی گسسته" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
           <div className="flex flex-col justify-center p-6 sm:p-9"><div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-indigo-50 text-indigo-700"><Network size={25}/></div><p className="mt-5 text-xs font-bold text-indigo-700">درس تخصصی رشته ریاضی و فیزیک</p><h3 className="mt-2 text-2xl font-black text-[#14233e]">روش مطالعه ریاضی گسسته</h3><p className="mt-3 text-sm leading-8 text-slate-600">راهنمای گسسته دوازدهم؛ شامل نظریه اعداد، بخش‌پذیری، هم‌نهشتی، گراف و مدل‌سازی و ترکیبیات.</p><span className="mt-5 inline-flex items-center gap-2 text-sm font-black text-[#14233e] group-hover:text-indigo-700">مشاهده راهنما <ArrowLeft size={17}/></span></div>
         </Link>
 
         <Link href="/study-methods/geometry" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/file_00000000f000820ab95793c7034f20d1_zsq1p.jpg" alt="راهنمای تصویری روش مطالعه هندسه" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
+          <div className="relative min-h-56 overflow-hidden bg-[#101d35]"><img src="https://s6.uupload.ir/files/file_00000000f000820ab95793c7034f20d1_zsq1p.jpg" alt="راهنمای تصویری روش مطالعه هندسه" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
           <div className="flex flex-col justify-center p-6 sm:p-9"><div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-amber-700"><Shapes size={25}/></div><p className="mt-5 text-xs font-bold text-amber-700">درس تخصصی رشته ریاضی و فیزیک</p><h3 className="mt-2 text-2xl font-black text-[#14233e]">روش مطالعه هندسه</h3><p className="mt-3 text-sm leading-8 text-slate-600">راهنمای هندسه دهم، یازدهم و دوازدهم؛ شامل استدلال، اثبات، تشابه، دایره، ماتریس، مقاطع مخروطی و بردارها.</p><span className="mt-5 inline-flex items-center gap-2 text-sm font-black text-[#14233e] group-hover:text-amber-700">مشاهده راهنما <ArrowLeft size={17}/></span></div>
         </Link>
 
         <Link href="/study-methods/hesaban" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/file_0000000029148210b81a3015db4bc9c7_o166j.jpg" alt="راهنمای تصویری روش مطالعه حسابان" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
+          <div className="relative min-h-56 overflow-hidden bg-[#101d35]"><img src="https://s6.uupload.ir/files/file_0000000029148210b81a3015db4bc9c7_o166j.jpg" alt="راهنمای تصویری روش مطالعه حسابان" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
           <div className="flex flex-col justify-center p-6 sm:p-9"><div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-amber-700"><Calculator size={25}/></div><p className="mt-5 text-xs font-bold text-amber-700">درس تخصصی رشته ریاضی و فیزیک</p><h3 className="mt-2 text-2xl font-black text-[#14233e]">روش مطالعه حسابان</h3><p className="mt-3 text-sm leading-8 text-slate-600">راهنمای ریاضی دهم، حسابان یازدهم و دوازدهم؛ شامل فصل‌بندی، حد، مشتق، تمرین، تست‌زنی و تحلیل خطا.</p><span className="mt-5 inline-flex items-center gap-2 text-sm font-black text-[#14233e] group-hover:text-amber-700">مشاهده راهنما <ArrowLeft size={17}/></span></div>
         </Link>
 
@@ -151,7 +155,9 @@ export default function StudyMethodsPage() {
           </div>
         </Link>
         <Link href="/study-methods/math-statistics-humanities" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/file_000000004c248210ad09b1ccc82a2e01_2yui8.jpg" alt="راهنمای تصویری روش مطالعه ریاضی و آمار انسانی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
+          <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
+            <img src="https://s6.uupload.ir/files/file_000000004c248210ad09b1ccc82a2e01_2yui8.jpg" alt="راهنمای تصویری روش مطالعه ریاضی و آمار انسانی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/>
+          </div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-amber-700"><Calculator size={25}/></div>
             <p className="mt-5 text-xs font-bold text-amber-700">درس تخصصی علوم انسانی</p>
@@ -162,7 +168,9 @@ export default function StudyMethodsPage() {
         </Link>
 
         <Link href="/study-methods/religion-life" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/file_000000007f5c821084cfa3777fc9f75b_(1)_l15m5.jpg" alt="راهنمای تصویری روش مطالعه دین و زندگی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
+          <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
+            <img src="https://s6.uupload.ir/files/file_000000007f5c821084cfa3777fc9f75b_(1)_l15m5.jpg" alt="راهنمای تصویری روش مطالعه دین و زندگی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/>
+          </div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-amber-700"><BookOpen size={25}/></div>
             <p className="mt-5 text-xs font-bold text-amber-700">درس عمومی امتحانات نهایی</p>
@@ -173,7 +181,9 @@ export default function StudyMethodsPage() {
         </Link>
 
         <Link href="/study-methods/arabic" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/file_0000000044088210862ffecafcd9fee9_tcxd1.jpg" alt="راهنمای تصویری روش مطالعه عربی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
+          <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
+            <img src="https://s6.uupload.ir/files/file_0000000044088210862ffecafcd9fee9_tcxd1.jpg" alt="راهنمای تصویری روش مطالعه عربی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/>
+          </div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-amber-700"><BookOpen size={25}/></div>
             <p className="mt-5 text-xs font-bold text-amber-700">درس عمومی امتحانات نهایی</p>
@@ -184,7 +194,9 @@ export default function StudyMethodsPage() {
         </Link>
 
         <Link href="/study-methods/persian-language" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/file_0000000008d082108f00fd7351fbf78e_lf9ys.jpg" alt="راهنمای تصویری روش مطالعه زبان و ادبیات فارسی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
+          <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
+            <img src="https://s6.uupload.ir/files/file_0000000008d082108f00fd7351fbf78e_lf9ys.jpg" alt="راهنمای تصویری روش مطالعه زبان و ادبیات فارسی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/>
+          </div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-amber-700"><BookOpen size={25}/></div>
             <p className="mt-5 text-xs font-bold text-amber-700">درس عمومی امتحانات نهایی</p>
@@ -197,7 +209,9 @@ export default function StudyMethodsPage() {
 
 
         <Link href="/study-methods/social-identity" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/file_000000000ec0821098fd3ef6e44d7294_zu7n4.jpg" alt="راهنمای تصویری روش مطالعه هویت اجتماعی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
+          <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
+            <img src="https://s6.uupload.ir/files/file_000000000ec0821098fd3ef6e44d7294_zu7n4.jpg" alt="راهنمای تصویری روش مطالعه هویت اجتماعی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/>
+          </div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-amber-700"><BookOpen size={25}/></div>
             <p className="mt-5 text-xs font-bold text-amber-700">درس عمومی امتحانات نهایی</p>
@@ -208,7 +222,9 @@ export default function StudyMethodsPage() {
         </Link>
 
         <Link href="/study-methods/english" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/file_000000001a4882109c4b2a34d7c83b14_cjbj7.jpg" alt="راهنمای تصویری روش مطالعه زبان انگلیسی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
+          <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
+            <img src="https://s6.uupload.ir/files/file_000000001a4882109c4b2a34d7c83b14_cjbj7.jpg" alt="راهنمای تصویری روش مطالعه زبان انگلیسی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/>
+          </div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-amber-700"><BookOpen size={25}/></div>
             <p className="mt-5 text-xs font-bold text-amber-700">درس عمومی امتحانات نهایی</p>
@@ -230,7 +246,9 @@ export default function StudyMethodsPage() {
         </Link>
 
         <Link href="/study-methods/geography-humanities" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/file_00000000089c8212bf9dfa643d3a4ba9_b3cpf.jpg" alt="راهنمای تصویری روش مطالعه جغرافیا" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
+          <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
+            <img src="https://s6.uupload.ir/files/file_00000000089c8212bf9dfa643d3a4ba9_b3cpf.jpg" alt="راهنمای تصویری روش مطالعه جغرافیا" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/>
+          </div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-amber-700"><BookOpen size={25}/></div>
             <p className="mt-5 text-xs font-bold text-amber-700">درس تخصصی علوم انسانی</p>
@@ -241,7 +259,9 @@ export default function StudyMethodsPage() {
         </Link>
 
         <Link href="/study-methods/health-hygiene" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/file_00000000fb7082108d72da84957049e7_fcfuz.jpg" alt="راهنمای تصویری روش مطالعه سلامت و بهداشت" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
+          <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
+            <img src="https://s6.uupload.ir/files/file_00000000fb7082108d72da84957049e7_fcfuz.jpg" alt="راهنمای تصویری روش مطالعه سلامت و بهداشت" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/>
+          </div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-amber-700"><BookOpen size={25}/></div>
             <p className="mt-5 text-xs font-bold text-amber-700">درس عمومی امتحانات نهایی</p>
