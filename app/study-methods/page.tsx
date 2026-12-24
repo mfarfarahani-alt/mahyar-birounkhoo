@@ -156,7 +156,7 @@ export default function StudyMethodsPage() {
         </Link>
         <Link href="/study-methods/math-statistics-humanities" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
           <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
-            <img src="https://s6.uupload.ir/files/file_000000004c248210ad09b1ccc82a2e01_2yui8.jpg" alt="راهنمای تصویری روش مطالعه ریاضی و آمار انسانی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/>
+            <img src="https://s6.uupload.ir/files/file_000000004c248210ad09b1ccc82a2e01_esesr.jpg" alt="راهنمای تصویری روش مطالعه ریاضی و آمار انسانی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/>
           </div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-amber-700"><Calculator size={25}/></div>
@@ -223,7 +223,7 @@ export default function StudyMethodsPage() {
 
         <Link href="/study-methods/english" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
           <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
-            <img src="https://s6.uupload.ir/files/file_000000001a4882109c4b2a34d7c83b14_cjbj7.jpg" alt="راهنمای تصویری روش مطالعه زبان انگلیسی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/>
+            <img src="https://s6.uupload.ir/files/file_000000001a4882109c4b2a34d7c83b14_iqolo.jpg" alt="راهنمای تصویری روش مطالعه زبان انگلیسی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/>
           </div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-amber-700"><BookOpen size={25}/></div>
