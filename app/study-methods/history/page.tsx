@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowRight, BookOpen, Clock3, GraduationCap } from "lucide-react";
 
-const cover = "https://s6.uupload.ir/files/persian_history_study_guide_poster_l77c7.jpg";
+const cover = "https://s6.uupload.ir/files/persian_history_study_guide_poster_gmwm0.png";
 export const metadata: Metadata = {
   title: "روش مطالعه تاریخ کنکور انسانی ۱۴۰۵ | بودجه‌بندی سه پایه",
   description: "راهنمای جامع تاریخ کنکور انسانی؛ بودجه‌بندی تاریخ دهم، یازدهم و دوازدهم، درس‌های پرتکرار، روش مطالعه و برنامه هفتگی.",
