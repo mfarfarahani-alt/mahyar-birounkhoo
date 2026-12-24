@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowRight, BookOpen, Clock3, GraduationCap } from "lucide-react";
 
-const imageUrl = "https://s6.uupload.ir/files/file_0000000008d082108f00fd7351fbf78e_lf9ys.jpg";
+const imageUrl = "https://s6.uupload.ir/files/file_0000000008d082108f00fd7351fbf78e_2rxb5.jpg";
 export const metadata: Metadata = {
   title: "راهنمای جامع زبان و ادبیات فارسی برای امتحانات نهایی | فارسی ۱، ۲ و ۳",
   description: "راهنمای مطالعه فارسی دهم، یازدهم و دوازدهم؛ قلمرو زبانی، ادبی و فکری، معنی و مفهوم، دستور، آرایه‌ها و پاسخ‌نویسی تشریحی.",
