@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowRight, BookOpen, Clock3, GraduationCap } from "lucide-react";
 
-const imageUrl = "https://s6.uupload.ir/files/file_0000000044088210862ffecafcd9fee9_tcxd1.jpg";
+const imageUrl = "https://s6.uupload.ir/files/file_0000000044088210862ffecafcd9fee9_7x1zg.jpg";
 export const metadata: Metadata = {
   title: "راهنمای جامع روش مطالعه عربی برای امتحانات نهایی | عربی دهم، یازدهم و دوازدهم",
   description: "راهنمای مطالعه عربی، زبان قرآن ۱، ۲ و ۳ برای رشته‌های انسانی، ریاضی و تجربی؛ واژگان، ترجمه، قواعد، درک مطلب و پاسخ‌نویسی تشریحی.",
