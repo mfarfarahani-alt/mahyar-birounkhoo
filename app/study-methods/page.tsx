@@ -79,9 +79,7 @@ export default function StudyMethodsPage() {
         </Link>
 
         <Link href="/study-methods/biology" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-[#123326]">
-            <div role="img" aria-label="راهنمای جامع روش مطالعه زیست‌شناسی کنکور ۱۴۰۵" className="absolute inset-0 flex items-center justify-center overflow-hidden bg-gradient-to-br from-[#101d35] via-[#203b61] to-[#31577a] p-6 text-center"><div className="absolute -left-12 -top-12 h-44 w-44 rounded-full border-[18px] border-white/5"/><div className="absolute -bottom-16 -right-10 h-52 w-52 rounded-full bg-amber-300/10 blur-2xl"/><div className="relative z-10 mx-auto flex h-full w-full max-w-md flex-col items-center justify-center rounded-2xl border border-white/15 bg-white/[0.06] px-6 py-7 shadow-xl backdrop-blur-sm"><span className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl border border-amber-300/30 bg-amber-300/10 text-2xl text-amber-200">✦</span><span className="text-xs font-bold tracking-wide text-amber-200">راهنمای جامع روش مطالعه</span><span className="mt-3 text-lg font-black leading-8 text-white sm:text-xl">راهنمای جامع روش مطالعه زیست‌شناسی کنکور ۱۴۰۵</span><span className="mt-4 h-1 w-16 rounded-full bg-amber-300/80"/></div></div>
-          </div>
+          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/file_000000002f64820a886ccbdca4fe016b_9608239980232_kzm2c.jpg" alt="راهنمای جامع روش مطالعه زیست‌شناسی کنکور ۱۴۰۵" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-700"><BookOpen size={25}/></div>
             <p className="mt-5 text-xs font-bold text-emerald-700">درس تخصصی علوم تجربی</p>
@@ -92,9 +90,7 @@ export default function StudyMethodsPage() {
         </Link>
 
         <Link href="/study-methods/economics" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
-            <div role="img" aria-label="آدام اسمیت؛ راهنمای روش مطالعه اقتصاد" className="absolute inset-0 flex items-center justify-center overflow-hidden bg-gradient-to-br from-[#101d35] via-[#203b61] to-[#31577a] p-6 text-center"><div className="absolute -left-12 -top-12 h-44 w-44 rounded-full border-[18px] border-white/5"/><div className="absolute -bottom-16 -right-10 h-52 w-52 rounded-full bg-amber-300/10 blur-2xl"/><div className="relative z-10 mx-auto flex h-full w-full max-w-md flex-col items-center justify-center rounded-2xl border border-white/15 bg-white/[0.06] px-6 py-7 shadow-xl backdrop-blur-sm"><span className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl border border-amber-300/30 bg-amber-300/10 text-2xl text-amber-200">✦</span><span className="text-xs font-bold tracking-wide text-amber-200">راهنمای جامع روش مطالعه</span><span className="mt-3 text-lg font-black leading-8 text-white sm:text-xl">آدام اسمیت؛ راهنمای روش مطالعه اقتصاد</span><span className="mt-4 h-1 w-16 rounded-full bg-amber-300/80"/></div></div>
-          </div>
+          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/اقتصاد_با_آدام_اسمیت_روش_مطالعه_اصولی_garvq.png" alt="آدام اسمیت؛ راهنمای روش مطالعه اقتصاد" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-amber-700"><BookOpen size={25}/></div>
             <p className="mt-5 text-xs font-bold text-amber-700">درس تخصصی علوم انسانی</p>
@@ -105,9 +101,7 @@ export default function StudyMethodsPage() {
         </Link>
 
         <Link href="/study-methods/psychology" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
-            <div role="img" aria-label="ویلیام جیمز؛ راهنمای روش مطالعه روان‌شناسی" className="absolute inset-0 flex items-center justify-center overflow-hidden bg-gradient-to-br from-[#101d35] via-[#203b61] to-[#31577a] p-6 text-center"><div className="absolute -left-12 -top-12 h-44 w-44 rounded-full border-[18px] border-white/5"/><div className="absolute -bottom-16 -right-10 h-52 w-52 rounded-full bg-amber-300/10 blur-2xl"/><div className="relative z-10 mx-auto flex h-full w-full max-w-md flex-col items-center justify-center rounded-2xl border border-white/15 bg-white/[0.06] px-6 py-7 shadow-xl backdrop-blur-sm"><span className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl border border-amber-300/30 bg-amber-300/10 text-2xl text-amber-200">✦</span><span className="text-xs font-bold tracking-wide text-amber-200">راهنمای جامع روش مطالعه</span><span className="mt-3 text-lg font-black leading-8 text-white sm:text-xl">ویلیام جیمز؛ راهنمای روش مطالعه روان‌شناسی</span><span className="mt-4 h-1 w-16 rounded-full bg-amber-300/80"/></div></div>
-          </div>
+          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/william_james_psychology_study_poster_hwpla.png" alt="ویلیام جیمز؛ راهنمای روش مطالعه روان‌شناسی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-violet-50 text-violet-700"><BookOpen size={25}/></div>
             <p className="mt-5 text-xs font-bold text-violet-700">درس تخصصی علوم انسانی</p>
@@ -118,9 +112,7 @@ export default function StudyMethodsPage() {
         </Link>
 
         <Link href="/study-methods/logic-philosophy" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
-            <div role="img" aria-label="راهنمای جامع روش مطالعه منطق و فلسفه کنکور انسانی" className="absolute inset-0 flex items-center justify-center overflow-hidden bg-gradient-to-br from-[#101d35] via-[#203b61] to-[#31577a] p-6 text-center"><div className="absolute -left-12 -top-12 h-44 w-44 rounded-full border-[18px] border-white/5"/><div className="absolute -bottom-16 -right-10 h-52 w-52 rounded-full bg-amber-300/10 blur-2xl"/><div className="relative z-10 mx-auto flex h-full w-full max-w-md flex-col items-center justify-center rounded-2xl border border-white/15 bg-white/[0.06] px-6 py-7 shadow-xl backdrop-blur-sm"><span className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl border border-amber-300/30 bg-amber-300/10 text-2xl text-amber-200">✦</span><span className="text-xs font-bold tracking-wide text-amber-200">راهنمای جامع روش مطالعه</span><span className="mt-3 text-lg font-black leading-8 text-white sm:text-xl">راهنمای جامع روش مطالعه منطق و فلسفه کنکور انسانی</span><span className="mt-4 h-1 w-16 rounded-full bg-amber-300/80"/></div></div>
-          </div>
+          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/منطق_و_فلسفه_مطالعه_کنکور_۱۴۰۵_mumra.png" alt="راهنمای جامع منطق و فلسفه کنکور انسانی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-indigo-50 text-indigo-700"><BookOpen size={25}/></div>
             <p className="mt-5 text-xs font-bold text-indigo-700">درس تخصصی علوم انسانی</p>
@@ -131,9 +123,7 @@ export default function StudyMethodsPage() {
         </Link>
 
         <Link href="/study-methods/sociology" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
-            <div role="img" aria-label="راهنمای جامع روش مطالعه جامعه‌شناسی کنکور انسانی" className="absolute inset-0 flex items-center justify-center overflow-hidden bg-gradient-to-br from-[#101d35] via-[#203b61] to-[#31577a] p-6 text-center"><div className="absolute -left-12 -top-12 h-44 w-44 rounded-full border-[18px] border-white/5"/><div className="absolute -bottom-16 -right-10 h-52 w-52 rounded-full bg-amber-300/10 blur-2xl"/><div className="relative z-10 mx-auto flex h-full w-full max-w-md flex-col items-center justify-center rounded-2xl border border-white/15 bg-white/[0.06] px-6 py-7 shadow-xl backdrop-blur-sm"><span className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl border border-amber-300/30 bg-amber-300/10 text-2xl text-amber-200">✦</span><span className="text-xs font-bold tracking-wide text-amber-200">راهنمای جامع روش مطالعه</span><span className="mt-3 text-lg font-black leading-8 text-white sm:text-xl">راهنمای جامع روش مطالعه جامعه‌شناسی کنکور انسانی</span><span className="mt-4 h-1 w-16 rounded-full bg-amber-300/80"/></div></div>
-          </div>
+          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/جامعه_شناسی؛_جامعه_و_آموزشiranian_content_fui5j.png" alt="راهنمای جامع روش مطالعه جامعه‌شناسی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-violet-50 text-violet-700"><BookOpen size={25}/></div>
             <p className="mt-5 text-xs font-bold text-violet-700">درس تخصصی علوم انسانی</p>
@@ -144,9 +134,7 @@ export default function StudyMethodsPage() {
         </Link>
 
         <Link href="/study-methods/literary-arts" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
-            <div role="img" aria-label="راهنمای جامع علوم و فنون ادبی کنکور انسانی ۱۴۰۵" className="absolute inset-0 flex items-center justify-center overflow-hidden bg-gradient-to-br from-[#101d35] via-[#203b61] to-[#31577a] p-6 text-center"><div className="absolute -left-12 -top-12 h-44 w-44 rounded-full border-[18px] border-white/5"/><div className="absolute -bottom-16 -right-10 h-52 w-52 rounded-full bg-amber-300/10 blur-2xl"/><div className="relative z-10 mx-auto flex h-full w-full max-w-md flex-col items-center justify-center rounded-2xl border border-white/15 bg-white/[0.06] px-6 py-7 shadow-xl backdrop-blur-sm"><span className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl border border-amber-300/30 bg-amber-300/10 text-2xl text-amber-200">✦</span><span className="text-xs font-bold tracking-wide text-amber-200">راهنمای جامع روش مطالعه</span><span className="mt-3 text-lg font-black leading-8 text-white sm:text-xl">راهنمای جامع علوم و فنون ادبی کنکور انسانی ۱۴۰۵</span><span className="mt-4 h-1 w-16 rounded-full bg-amber-300/80"/></div></div>
-          </div>
+          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/persian_literary_arts_educational_banner_g1k4b.png" alt="راهنمای جامع علوم و فنون ادبی کنکور انسانی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-rose-50 text-rose-700"><BookOpen size={25}/></div>
             <p className="mt-5 text-xs font-bold text-rose-700">درس تخصصی علوم انسانی</p>
@@ -157,9 +145,7 @@ export default function StudyMethodsPage() {
         </Link>
 
         <Link href="/study-methods/geology" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
-            <div role="img" aria-label="راهنمای جامع روش مطالعه زمین‌شناسی" className="absolute inset-0 flex items-center justify-center overflow-hidden bg-gradient-to-br from-[#101d35] via-[#203b61] to-[#31577a] p-6 text-center"><div className="absolute -left-12 -top-12 h-44 w-44 rounded-full border-[18px] border-white/5"/><div className="absolute -bottom-16 -right-10 h-52 w-52 rounded-full bg-amber-300/10 blur-2xl"/><div className="relative z-10 mx-auto flex h-full w-full max-w-md flex-col items-center justify-center rounded-2xl border border-white/15 bg-white/[0.06] px-6 py-7 shadow-xl backdrop-blur-sm"><span className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl border border-amber-300/30 bg-amber-300/10 text-2xl text-amber-200">✦</span><span className="text-xs font-bold tracking-wide text-amber-200">راهنمای جامع روش مطالعه</span><span className="mt-3 text-lg font-black leading-8 text-white sm:text-xl">راهنمای جامع روش مطالعه زمین‌شناسی</span><span className="mt-4 h-1 w-16 rounded-full bg-amber-300/80"/></div></div>
-          </div>
+          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/file_0000000001cc82109adceebb2d5a38c0_10263786867146_ekoeb.jpg" alt="راهنمای جامع روش مطالعه زمین‌شناسی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-teal-50 text-teal-700"><Mountain size={25}/></div>
             <p className="mt-5 text-xs font-bold text-teal-700">درس مشترک علوم تجربی و ریاضی</p>
@@ -249,9 +235,7 @@ export default function StudyMethodsPage() {
         </Link>
 
         <Link href="/study-methods/history" className="group mt-5 grid overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[minmax(0,1fr)_1.1fr]">
-          <div className="relative min-h-56 overflow-hidden bg-[#101d35]">
-            <div role="img" aria-label="راهنمای جامع تاریخ؛ روش مطالعه و بودجه‌بندی کنکور انسانی" className="absolute inset-0 flex items-center justify-center overflow-hidden bg-gradient-to-br from-[#101d35] via-[#203b61] to-[#31577a] p-6 text-center"><div className="absolute -left-12 -top-12 h-44 w-44 rounded-full border-[18px] border-white/5"/><div className="absolute -bottom-16 -right-10 h-52 w-52 rounded-full bg-amber-300/10 blur-2xl"/><div className="relative z-10 mx-auto flex h-full w-full max-w-md flex-col items-center justify-center rounded-2xl border border-white/15 bg-white/[0.06] px-6 py-7 shadow-xl backdrop-blur-sm"><span className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl border border-amber-300/30 bg-amber-300/10 text-2xl text-amber-200">✦</span><span className="text-xs font-bold tracking-wide text-amber-200">راهنمای جامع روش مطالعه</span><span className="mt-3 text-lg font-black leading-8 text-white sm:text-xl">راهنمای جامع تاریخ؛ روش مطالعه و بودجه‌بندی کنکور انسانی</span><span className="mt-4 h-1 w-16 rounded-full bg-amber-300/80"/></div></div>
-          </div>
+          <div className="relative min-h-56 overflow-hidden bg-slate-100"><img src="https://s6.uupload.ir/files/persian_history_study_guide_poster_gmwm0.png" alt="راهنمای جامع روش مطالعه تاریخ کنکور انسانی" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/></div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-amber-700"><BookOpen size={25}/></div>
             <p className="mt-5 text-xs font-bold text-amber-700">درس تخصصی علوم انسانی</p>
