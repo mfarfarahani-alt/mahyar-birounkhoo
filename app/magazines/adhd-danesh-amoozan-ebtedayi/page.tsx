@@ -35,7 +35,7 @@ export default function ADHDPrimaryStudentsArticle() {
       <div className="mx-auto max-w-5xl px-5 pt-8 sm:px-8">
         <article className="min-w-0">
           <figure className="overflow-hidden rounded-3xl border border-slate-100 bg-white p-3 shadow-sm sm:p-5">
-            <img src="https://s6.uupload.ir/files/file_00000000bb44920a86d880d66e3efa56_47h5q.png" alt="اختلال نقص توجه و بیش‌فعالی ADHD در دانش‌آموزان ابتدایی" width="1200" height="675" className="block h-auto w-full rounded-2xl object-cover"/>
+            <img src="https://s6.uupload.ir/files/file_0000000015e09210b1af8fad564a6090_3rhkq.png" alt="اختلال نقص توجه و بیش‌فعالی ADHD در دانش‌آموزان ابتدایی" width="1200" height="675" className="block h-auto w-full rounded-2xl object-cover"/>
             <figcaption className="px-2 pt-3 text-center text-xs leading-7 text-slate-500">مقاله آموزشی و تخصصی برای معلمان، مشاوران مدارس و والدین</figcaption>
           </figure>
 
