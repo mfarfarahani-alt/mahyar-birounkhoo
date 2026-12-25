@@ -47,7 +47,7 @@ export default function MagazinesPage() {
           className="group mt-6 grid overflow-hidden rounded-[1.75rem] border border-slate-100 bg-white shadow-lg shadow-slate-200/50 transition duration-300 hover:-translate-y-1 hover:shadow-xl md:grid-cols-[0.9fr_1.1fr]"
         >
           <div className="relative min-h-64 overflow-hidden bg-[#101d35]">
-            <img src="https://s6.uupload.ir/files/file_00000000bb44920a86d880d66e3efa56_47h5q.png" alt="اختلال نقص توجه و بیش‌فعالی ADHD در دانش‌آموزان ابتدایی" width="1200" height="675" className="absolute inset-0 z-10 block h-full w-full object-cover" />
+            <img src="https://s6.uupload.ir/files/file_0000000015e09210b1af8fad564a6090_3rhkq.png" alt="اختلال نقص توجه و بیش‌فعالی ADHD در دانش‌آموزان ابتدایی" width="1200" height="675" className="absolute inset-0 z-10 block h-full w-full object-cover" />
             <span className="absolute bottom-7 right-7 z-20 rounded-full bg-[#101d35]/85 px-3 py-1.5 text-xs font-bold text-amber-200 backdrop-blur">آموزش و روان‌شناسی کودک</span>
           </div>
           <div className="flex flex-col justify-center p-6 sm:p-9">
