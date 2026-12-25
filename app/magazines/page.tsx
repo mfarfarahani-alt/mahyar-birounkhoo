@@ -39,8 +39,33 @@ export default function MagazinesPage() {
             <p className="text-sm font-bold text-amber-700">تازه‌ترین مطالب</p>
             <h2 className="mt-1 text-2xl font-black text-[#14233e]">از مجله مهیار بخوانید</h2>
           </div>
-          <span className="rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-slate-500">۱۸ مقاله منتشرشده</span>
+          <span className="rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-slate-500">۱۹ مقاله منتشرشده</span>
         </div>
+
+        <Link
+          href="/magazines/ikhtelalat-yadgiri-ebtedayi"
+          className="group mt-6 grid overflow-hidden rounded-[1.75rem] border border-slate-100 bg-white shadow-lg shadow-slate-200/50 transition duration-300 hover:-translate-y-1 hover:shadow-xl md:grid-cols-[0.9fr_1.1fr]"
+        >
+          <div className="relative min-h-64 overflow-hidden bg-[#101d35]">
+            <img src="https://s6.uupload.ir/files/file_00000000bb44920a86d880d66e3efa56_47h5q.png" alt="اختلالات یادگیری در دانش‌آموزان ابتدایی؛ خواندن، نوشتن و ریاضی" width="1200" height="675" className="absolute inset-0 z-10 block h-full w-full object-cover" />
+            <span className="absolute bottom-7 right-7 z-20 rounded-full bg-[#101d35]/85 px-3 py-1.5 text-xs font-bold text-amber-200 backdrop-blur">آموزش و روان‌شناسی یادگیری</span>
+          </div>
+          <div className="flex flex-col justify-center p-6 sm:p-9">
+            <div className="flex flex-wrap items-center gap-3 text-xs font-bold text-slate-400">
+              <span className="rounded-full bg-amber-50 px-3 py-1.5 text-amber-800">اختلالات یادگیری</span>
+              <span className="inline-flex items-center gap-1"><Clock3 size={14}/> مقاله تخصصی آموزشی</span>
+            </div>
+            <h2 className="mt-4 text-2xl font-black leading-[1.7] text-[#14233e] transition group-hover:text-amber-700 sm:text-3xl">
+              اختلالات یادگیری در دانش‌آموزان ابتدایی؛ شناخت اختلال خواندن، نوشتن و ریاضی
+            </h2>
+            <p className="mt-3 text-sm leading-8 text-slate-600">
+              راهنمای شناخت نشانه‌ها، تفاوت اختلال با ضعف درسی، فرایند ارزیابی در مدرسه و راهکارهای آموزشی برای حمایت از دانش‌آموزان.
+            </p>
+            <span className="mt-6 inline-flex items-center gap-2 text-sm font-black text-amber-700">
+              مطالعه مقاله <ArrowLeft size={17} className="transition group-hover:-translate-x-1"/>
+            </span>
+          </div>
+        </Link>
 
         <Link
           href="/magazines/personalized-study-planning"
