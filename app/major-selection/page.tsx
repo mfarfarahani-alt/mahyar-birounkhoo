@@ -28,6 +28,9 @@ export const metadata: Metadata = {
     "آزمون MBTI",
     "مهیار بیرون‌خو",
   ],
+  alternates: {
+    canonical: "/major-selection",
+  },
   openGraph: {
     title: "انتخاب رشته کنکور | هدایت تحصیلی اصولی | مهیار بیرون‌خو",
     description:
