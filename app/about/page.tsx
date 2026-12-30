@@ -14,6 +14,9 @@ export const metadata = {
   title: "درباره من | مهیار بیرون‌خو",
   description:
     "مشاور تحصیلی و شغلی، مدرس مهارت‌های آموزشی، با بیش از ۸ سال سابقه در مدارس مطرح تهران.",
+  alternates: {
+    canonical: "/about",
+  },
 };
 
 const education = [
