@@ -5,6 +5,9 @@ export const metadata: Metadata = {
   title: "افتخارات | مهیار بیرون‌خو",
   description:
     "نمونه نتایج و افتخارات پذیرفته‌شدگان با حفظ حریم خصوصی دانش‌آموزان",
+  alternates: {
+    canonical: "/students",
+  },
 };
 
 export default function StudentsPage() {
