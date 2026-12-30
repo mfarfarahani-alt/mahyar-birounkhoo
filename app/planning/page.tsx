@@ -24,6 +24,9 @@ export const metadata: Metadata = {
     "برنامه شخصی کنکور",
     "مهیار بیرون‌خو",
   ],
+  alternates: {
+    canonical: "/planning",
+  },
   openGraph: {
     title: "برنامه‌ریزی کنکور ۱۴۰۶ | برنامه شخصی و اصولی | مهیار بیرون‌خو",
     description:
