@@ -306,7 +306,7 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: "/files/final-exams/grade-11/Mordad-05-Arabi2-J \\(1\\).pdf",
+        source: "/files/final-exams/grade-11/Mordad-05-Arabi2-J \(1\).pdf",
         headers: [
           {
             key: "Link",
@@ -324,7 +324,7 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: "/files/final-exams/grade-11/Mordad-05-Hendese2-J \\(1\\).pdf",
+        source: "/files/final-exams/grade-11/Mordad-05-Hendese2-J \(1\).pdf",
         headers: [
           {
             key: "Link",
@@ -351,7 +351,7 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: "/files/final-exams/grade-11/Mordad-05-Zaban2-J \\(1\\).pdf",
+        source: "/files/final-exams/grade-11/Mordad-05-Zaban2-J \(1\).pdf",
         headers: [
           {
             key: "Link",
