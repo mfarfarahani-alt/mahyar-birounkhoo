@@ -12,13 +12,13 @@ mkdir -p "$ARCHIVE_DIR" "$WORK_DIR"
 exec 9>"$LOCK_FILE"
 flock -n 9 || { echo "Another deployment worker is running."; exit 1; }
 
-for tool in tar gzip cp mv find grep cat sed sha256sum awk sort head cut; do
+for tool in tar gzip cp mv find grep cat sed sha256sum awk sort head tail cut; do
   command -v "$tool" >/dev/null 2>&1 || { echo "ERROR: required command not found: $tool"; exit 1; }
 done
 
 # Reassemble a chunked release only after the final manifest has arrived.
 # The workflow uploads the worker first, then all chunks, and the manifest last.
-MANIFEST="$(find "$INBOX" -maxdepth 1 -type f -name 'release-*.tar.gz.manifest' -printf '%T@ %p\\n' | sort -nr | head -n 1 | cut -d' ' -f2-)"
+MANIFEST="$(find "$INBOX" -maxdepth 1 -type f -name 'release-*.tar.gz.manifest' -print | sort | tail -n 1)"
 if [[ -n "${MANIFEST:-}" ]]; then
   RELEASE="$(sed -n 's/^RELEASE=//p' "$MANIFEST" | head -n 1)"
   PARTS="$(sed -n 's/^PARTS=//p' "$MANIFEST" | head -n 1)"
@@ -30,7 +30,7 @@ if [[ -n "${MANIFEST:-}" ]]; then
     exit 1
   fi
 
-  ASSEMBLED="$WORK_DIR/$RELEASE.assembling.$"
+  ASSEMBLED="$WORK_DIR/$RELEASE.assembling.${BASHPID}"
   : > "$ASSEMBLED"
   for ((i=0; i<PARTS; i++)); do
     printf -v PART_SUFFIX '%03d' "$i"
@@ -59,7 +59,7 @@ if [[ -n "${MANIFEST:-}" ]]; then
   echo "Verified and reassembled chunked release: $RELEASE"
 fi
 
-ARCHIVE="$(find "$INBOX" -maxdepth 1 -type f -name 'release-*.tar.gz' -printf '%T@ %p\n' | sort -nr | head -n 1 | cut -d' ' -f2-)"
+ARCHIVE="$(find "$INBOX" -maxdepth 1 -type f -name 'release-*.tar.gz' -print | sort | tail -n 1)"
 [[ -n "${ARCHIVE:-}" ]] || { echo "No pending release archive found."; exit 0; }
 RELEASE="$(basename "$ARCHIVE")"
 [[ "$(cat "$STATE_FILE" 2>/dev/null || true)" != "$RELEASE" ]] || { echo "Release already installed: $RELEASE"; exit 0; }
