@@ -23,7 +23,7 @@ if [[ -n "${MANIFEST:-}" ]]; then
   RELEASE="$(sed -n 's/^RELEASE=//p' "$MANIFEST" | head -n 1)"
   PARTS="$(sed -n 's/^PARTS=//p' "$MANIFEST" | head -n 1)"
   EXPECTED_SHA="$(sed -n 's/^SHA256=//p' "$MANIFEST" | head -n 1)"
-  if [[ ! "$RELEASE" =~ ^release-[A-Fa-f0-9]+\\.tar\\.gz$ ]] ||
+  if [[ ! "$RELEASE" =~ ^release-[A-Fa-f0-9]+\.tar\.gz$ ]] ||
      [[ ! "$PARTS" =~ ^[1-9][0-9]{0,2}$ ]] ||
      [[ ! "$EXPECTED_SHA" =~ ^[A-Fa-f0-9]{64}$ ]]; then
     echo "ERROR: invalid chunk manifest: $(basename "$MANIFEST")"
