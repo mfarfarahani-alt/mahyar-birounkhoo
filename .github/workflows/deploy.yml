@@ -63,7 +63,7 @@ jobs:
           set -euo pipefail
 
           rm -rf deploy release-upload asset-upload
-          mkdir -p deploy/.next release-upload/scripts asset-upload/images
+          mkdir -p deploy/.next release-upload/chunks release-upload/manifest release-upload/worker asset-upload/images
           # Upload only the new magazine cover; preserve all other hosted public assets.
           cp public/images/art-entrance-exam.webp asset-upload/images/
           cp public/images/how-to-talk-to-concours-student.svg asset-upload/images/
@@ -91,14 +91,21 @@ jobs:
           test -d deploy/node_modules
           test -d deploy/.next/static
 
-          # One compressed file replaces thousands of individual FTPS transfers.
-          tar -czf "release-upload/release-$GITHUB_SHA.tar.gz" -C deploy .
-          gzip -t "release-upload/release-$GITHUB_SHA.tar.gz"
-          tar -tzf "release-upload/release-$GITHUB_SHA.tar.gz" > /dev/null
-          cp scripts/upweb-deploy-worker.sh release-upload/scripts/
+          # Build one archive, then split it into small FTPS-friendly pieces.
+          ARCHIVE="release-upload/release-$GITHUB_SHA.tar.gz"
+          tar -czf "$ARCHIVE" -C deploy .
+          gzip -t "$ARCHIVE"
+          tar -tzf "$ARCHIVE" > /dev/null
+          split -b 4m -d -a 3 "$ARCHIVE" "release-upload/chunks/release-$GITHUB_SHA.tar.gz.part."
+          PARTS="$(find release-upload/chunks -maxdepth 1 -type f -name '*.part.*' | wc -l | tr -d ' ')"
+          SHA256="$(sha256sum "$ARCHIVE" | awk '{print $1}')"
+          printf 'RELEASE=release-%s.tar.gz\\nPARTS=%s\\nSHA256=%s\\n' "$GITHUB_SHA" "$PARTS" "$SHA256" > "release-upload/manifest/release-$GITHUB_SHA.tar.gz.manifest"
+          rm -f "$ARCHIVE"
+          cp scripts/upweb-deploy-worker.sh release-upload/worker/upweb-deploy-worker.sh
 
-          echo "Compressed release:"
-          ls -lh release-upload/release-*.tar.gz
+          echo "Chunked release:"
+          ls -lh release-upload/chunks/
+          cat "release-upload/manifest/release-$GITHUB_SHA.tar.gz.manifest"
 
       - name: Upload deployment artifact
         uses: actions/upload-artifact@v4
@@ -109,8 +116,8 @@ jobs:
           include-hidden-files: true
           retention-days: 7
 
-      # Deploy only from main, never from pull-request builds.
-      - name: Upload release to Upweb over FTPS
+      # Update the server-side worker before sending the chunked release.
+      - name: Upload chunk-aware deployment worker
         if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
@@ -120,17 +127,48 @@ jobs:
           security: loose
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          local-dir: ./release-upload/
-          server-dir: ./
-          state-name: .github-actions-release-state.json
+          local-dir: ./release-upload/worker/
+          server-dir: ./scripts/
+          state-name: .github-actions-worker-state.json
           dangerous-clean-slate: false
           timeout: 600000
           log-level: standard
-          exclude: |
-            **/.git*
-            **/.git*/**
-            .htaccess
-            nodevenv/**
+
+      # Upload each small chunk first. The server worker ignores chunks until the manifest arrives.
+      - name: Upload release chunks to Upweb over FTPS
+        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_HOST }}
+          port: ${{ secrets.FTP_PORT }}
+          protocol: ftps
+          security: loose
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          local-dir: ./release-upload/chunks/
+          server-dir: ./
+          state-name: .github-actions-release-chunks-state.json
+          dangerous-clean-slate: false
+          timeout: 600000
+          log-level: standard
+
+      # Publish the manifest last. This is the signal for the cPanel worker to assemble and install.
+      - name: Publish verified release manifest
+        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_HOST }}
+          port: ${{ secrets.FTP_PORT }}
+          protocol: ftps
+          security: loose
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          local-dir: ./release-upload/manifest/
+          server-dir: ./
+          state-name: .github-actions-release-manifest-state.json
+          dangerous-clean-slate: false
+          timeout: 600000
+          log-level: standard
 
       - name: Upload the new magazine cover without touching other public assets
         if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')

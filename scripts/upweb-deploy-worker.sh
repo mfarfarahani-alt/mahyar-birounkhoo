@@ -12,9 +12,52 @@ mkdir -p "$ARCHIVE_DIR" "$WORK_DIR"
 exec 9>"$LOCK_FILE"
 flock -n 9 || { echo "Another deployment worker is running."; exit 1; }
 
-for tool in tar gzip cp mv find grep; do
+for tool in tar gzip cp mv find grep cat sed sha256sum awk sort head cut; do
   command -v "$tool" >/dev/null 2>&1 || { echo "ERROR: required command not found: $tool"; exit 1; }
 done
+
+# Reassemble a chunked release only after the final manifest has arrived.
+# The workflow uploads the worker first, then all chunks, and the manifest last.
+MANIFEST="$(find "$INBOX" -maxdepth 1 -type f -name 'release-*.tar.gz.manifest' -printf '%T@ %p\\n' | sort -nr | head -n 1 | cut -d' ' -f2-)"
+if [[ -n "${MANIFEST:-}" ]]; then
+  RELEASE="$(sed -n 's/^RELEASE=//p' "$MANIFEST" | head -n 1)"
+  PARTS="$(sed -n 's/^PARTS=//p' "$MANIFEST" | head -n 1)"
+  EXPECTED_SHA="$(sed -n 's/^SHA256=//p' "$MANIFEST" | head -n 1)"
+  if [[ ! "$RELEASE" =~ ^release-[A-Fa-f0-9]+\\.tar\\.gz$ ]] ||
+     [[ ! "$PARTS" =~ ^[1-9][0-9]{0,2}$ ]] ||
+     [[ ! "$EXPECTED_SHA" =~ ^[A-Fa-f0-9]{64}$ ]]; then
+    echo "ERROR: invalid chunk manifest: $(basename "$MANIFEST")"
+    exit 1
+  fi
+
+  ASSEMBLED="$WORK_DIR/$RELEASE.assembling.$"
+  : > "$ASSEMBLED"
+  for ((i=0; i<PARTS; i++)); do
+    printf -v PART_SUFFIX '%03d' "$i"
+    PART="$INBOX/$RELEASE.part.$PART_SUFFIX"
+    if [[ ! -s "$PART" ]]; then
+      rm -f "$ASSEMBLED"
+      echo "Waiting for release chunk $((i + 1))/$PARTS: $(basename "$PART")"
+      exit 1
+    fi
+    cat -- "$PART" >> "$ASSEMBLED"
+  done
+
+  ACTUAL_SHA="$(sha256sum "$ASSEMBLED" | awk '{print $1}')"
+  if [[ "$ACTUAL_SHA" != "$EXPECTED_SHA" ]]; then
+    rm -f "$ASSEMBLED"
+    echo "ERROR: assembled release checksum mismatch; no live files changed."
+    exit 1
+  fi
+
+  mv -f -- "$ASSEMBLED" "$INBOX/$RELEASE"
+  for ((i=0; i<PARTS; i++)); do
+    printf -v PART_SUFFIX '%03d' "$i"
+    rm -f -- "$INBOX/$RELEASE.part.$PART_SUFFIX"
+  done
+  rm -f -- "$MANIFEST"
+  echo "Verified and reassembled chunked release: $RELEASE"
+fi
 
 ARCHIVE="$(find "$INBOX" -maxdepth 1 -type f -name 'release-*.tar.gz' -printf '%T@ %p\n' | sort -nr | head -n 1 | cut -d' ' -f2-)"
 [[ -n "${ARCHIVE:-}" ]] || { echo "No pending release archive found."; exit 0; }
