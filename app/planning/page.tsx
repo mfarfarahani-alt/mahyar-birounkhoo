@@ -68,9 +68,25 @@ const benefits = [
   "پیگیری مستمر توسط مشاور",
 ];
 
+const howToJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  name: "مراحل طراحی برنامه شخصی کنکور",
+  description:
+    "فرایند چهارمرحله‌ای طراحی برنامه مطالعه متناسب با سطح درسی، هدف و زمان دانش‌آموز.",
+  inLanguage: "fa-IR",
+  url: "https://www.mahyar-bironkhu.ir/planning",
+  step: steps.map((item, index) => ({
+    "@type": "HowToStep",
+    position: index + 1,
+    name: item.title,
+    text: item.text,
+  })),
+};
+
 export default function PlanningPage() {
   return (
-    <main dir="rtl" className="bg-gradient-to-b from-slate-50 via-white to-slate-50">
+    <main dir="rtl" className="bg-gradient-to-b from-slate-50 via-white to-slate-50">\n      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToJsonLd) }} />
       {/* Hero */}
       <section className="relative overflow-hidden bg-[#0F172A] px-5 py-16 md:py-20">
         <div className="absolute -right-40 -top-40 h-96 w-96 rounded-full bg-blue-700/20 blur-3xl" />
