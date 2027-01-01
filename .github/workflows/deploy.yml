@@ -96,7 +96,7 @@ jobs:
           tar -czf "$ARCHIVE" -C deploy .
           gzip -t "$ARCHIVE"
           tar -tzf "$ARCHIVE" > /dev/null
-          split -b 4m -d -a 3 "$ARCHIVE" "release-upload/chunks/release-$GITHUB_SHA.tar.gz.part."
+          split -b 512k -d -a 3 "$ARCHIVE" "release-upload/chunks/release-$GITHUB_SHA.tar.gz.part."
           PARTS="$(find release-upload/chunks -maxdepth 1 -type f -name '*.part.*' | wc -l | tr -d ' ')"
           SHA256="$(sha256sum "$ARCHIVE" | awk '{print $1}')"
           printf 'RELEASE=release-%s.tar.gz\nPARTS=%s\nSHA256=%s\n' "$GITHUB_SHA" "$PARTS" "$SHA256" > "release-upload/manifest/release-$GITHUB_SHA.tar.gz.manifest"
