@@ -9,6 +9,7 @@ import Reviews from "@/components/reviews/Reviews";
 import Contact from "@/components/contact/Contact";
 import Link from "next/link";
 import type { Metadata } from "next";
+import HomeFaq from "@/components/home/HomeFaq";
 
 type NewsItem = {
   id: string;
@@ -186,6 +187,9 @@ export default async function Home() {
          ===================================================== */}
 
       <Services />
+
+      {/* پاسخ به پرسش‌های متداول درباره خدمات مشاوره */}
+      <HomeFaq />
 
       {/* =====================================================
           رتبه‌های برتر (فعلاً غیرفعال - در حال اصلاح)
